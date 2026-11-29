@@ -1,0 +1,1237 @@
+{
+ "edition": {
+  "date": "Sunday, 29 November 2026",
+  "iso": "2026-11-29",
+  "place": "Cairo",
+  "preparedFor": "Prepared for Abdelrahman · EGP base",
+  "cutoffBadge": "Latest EGX close: Thu 26 Nov",
+  "update": {
+   "stage": "Pre-open",
+   "n": 1,
+   "at": "09:22",
+   "ts": "2026-11-29T09:22:07+02:00"
+  }
+ },
+ "notes": {
+  "cutoff": "Data cut-off: this edition covers Thursday evening to Sunday morning, before the EGX opens at 10:00. The latest EGX close is Thursday 26 November. Wall Street and oil are Friday 27 November closes. The OPEC+ meeting takes place on Sunday, after this edition. Gold prices in EGP are Banky's Sunday prices. Bullish and bearish tags are directional reads of the news, not trade recommendations.",
+  "unverified": "Not verified and therefore left out: Thursday's EGX index levels (only a summary of EnterpriseAM's Sunday page gives the EGX30 at 50,312, which does not match a 0.5% fall from Wednesday's 50,538.66), so the index cards show Wednesday's closes; a CBE dollar rate for Sunday (54.77 buy and 54.91 sell appear only in that summary); Banky's EGP gold change for Sunday, which the page shows as zero for every item; the share of Hormuz oil traffic lost, cited in a linked article we did not open.",
+  "sourcesFoot": "All 21 StockAnalysis pages opened on Sunday morning and show Thursday 26 November as the latest session.",
+  "previous": "Nothing new today."
+ },
+ "previous": [
+  {
+   "date": "Saturday, 28 November 2026",
+   "items": [
+    "Wall Street posts its best week since April 2025: the S&P 500 rises 5.6% and the Nasdaq 6.68% after Friday's AI-led rebound → calmer global markets support emerging-market flows before the EGX reopens on Sunday.",
+    "OPEC+ reaches an agreement in principle to keep output targets unchanged in the first quarter of 2027, sources tell Reuters → no extra supply keeps oil firm and Egypt's import bill high.",
+    "The US disables a 15th merchant ship trying to breach its Iran blockade, and Gulf allies condemn Houthi attacks on Saudi Arabia → shipping risk in the Gulf and Red Sea stays high.",
+    "Misr Life's institutional book closes; the final IPO price is due on Saturday and trading around 3 December → pricing will show demand for the year's largest state listing."
+   ]
+  },
+  {
+   "date": "Friday, 27 November 2026",
+   "items": [
+    "A drone or missile hits Saudi Aramco's 400,000-barrel-a-day Jazan refinery, killing a worker, as Houthi attacks on Saudi energy sites spread → Brent climbs to $96.61, its highest since early November, raising Egypt's fuel import bill.",
+    "OPEC+ is likely to keep its output targets for at least the first quarter of 2027 at Sunday's meeting, sources tell Reuters → no extra supply keeps oil prices firm.",
+    "China's CSI 300 jumps 3.5% on Friday after Beijing pledges more market support; Seoul's Kospi rises 4.1% → a calmer Asia supports emerging-market risk appetite.",
+    "The EGX30 falls 0.5% on Thursday as Telecom Egypt drops 2.4%, while Orascom Construction rebounds 3.5% → foreigners are net buyers, but turnover stays 40.9% below average."
+   ]
+  },
+  {
+   "date": "Thursday, 26 November 2026",
+   "items": [
+    "Suez Canal revenue doubles to $593 mn so far in November, from $295 mn a year earlier, as major shipping lines return → more dollar income eases pressure on the pound and the current account.",
+    "Orascom Construction closes its OCI deal, issuing 97.2 mn new shares, but misses its 24 November listing date → the enlarged company's new shares still await admission to the EGX and ADX.",
+    "US core PCE inflation rises to 3.3%, the highest since November 2023, and markets price a December Fed hike at 98% → higher US rates keep pressure on emerging-market flows and the pound.",
+    "The EGX30 falls 0.68% to 50,538.66 as local investors sell; the pound weakens to 54.76 per dollar at the CBE → turnover stays thin at EGP 6.2 bn, 43.3% below the 90-day average."
+   ]
+  },
+  {
+   "date": "Wednesday, 25 November 2026",
+   "items": [
+    "The Saudi-led coalition strikes Yemen's Hodeidah port, and the Houthis threaten all Saudi Red Sea ports, including Jeddah → a wider Red Sea war raises the risk to Suez Canal traffic and Egypt's shipping costs.",
+    "The AI sell-off returns: Seoul's Kospi falls 6.16% and Taiwan 4.94% on Wednesday after the Nasdaq drops 1.5% → doubts over AI returns and new US tariff threats weigh on global risk appetite.",
+    "The EGX30 edges up 0.34% to 50,885.33 as Sidpec jumps 5.4% → the index is still 10.2% below its 6 September peak.",
+    "Retail investors cover only 0.19x of Misr Life's public tranche on day one → the soft start tests demand for the state's biggest listing of the year."
+   ]
+  },
+  {
+   "date": "Tuesday, 24 November 2026",
+   "items": [
+    "The EGX30 rebounds 1.44% to 50,711.96 on Monday and small caps jump 3.41%, recovering part of Sunday's sell-off → every stock in the 21-stock table except Emaar Misr rises as global markets steady.",
+    "Misr Life Insurance opens its IPO book at EGP 12.00 to 13.60 a share, valuing it at EGP 60 to 68 bn → the whole range sits below the EGP 13.82 fair value set by its adviser; trading is due around 3 December.",
+    "Nvidia reinstates Jensen Huang and the Nasdaq jumps 6.5%, its best day since April 2025; Taiwan rises about 9% on Tuesday → the AI trade revives after last week's rout, lifting risk appetite worldwide.",
+    "Brent falls 3.46% to $89.37, its lowest close since 31 August, as Libya restarts the Sharara pipeline → cheaper oil eases Egypt's fuel import bill."
+   ]
+  }
+ ],
+ "top": [
+  {
+   "what": "Misr Life prices its IPO at EGP 12.80 a share, valuing the insurer at EGP 64 bn, as institutions bid 3.42 times the shares on offer",
+   "why": "strong demand for the year's largest state listing supports brokers and the divestment pipeline before trading starts around 3 December.",
+   "ref": "s-misrlife"
+  },
+  {
+   "what": "OPEC+ meets on Sunday and is set to keep output targets unchanged for the first quarter of 2027",
+   "why": "tight supply and Gulf attacks keep oil near $95, a cost for Egypt's fuel imports.",
+   "ref": "s-opec"
+  },
+  {
+   "what": "Houthis claim strikes on Riyadh's airport, the Jazan refinery and Saudi power and gas plants; Saudi air defences intercept missiles",
+   "why": "Red Sea and Gulf risk stays high for shipping and Suez traffic.",
+   "ref": "s-gulf"
+  },
+  {
+   "what": "Wall Street ends its best week since April 2025, with the S&P 500 up 5.6%",
+   "why": "a calmer global backdrop helps the EGX reopen after a volatile week.",
+   "ref": "s-wall"
+  }
+ ],
+ "kpis": [
+  {
+   "hero": true,
+   "k": "Misr Life IPO price",
+   "v": "EGP 12.80",
+   "d": "midpoint of range; values the insurer at EGP 64.0 bn",
+   "c": "",
+   "m": "29 Nov · EnterpriseAM",
+   "flag": {
+    "t": "Priced",
+    "tone": "bull"
+   }
+  },
+  {
+   "hero": true,
+   "k": "Misr Life institutional cover",
+   "v": "3.42x",
+   "d": "about EGP 31.2 bn of orders; retail 1.33x by Thursday",
+   "c": "up",
+   "m": "29 Nov · EnterpriseAM",
+   "flag": {
+    "t": "Strong demand",
+    "tone": "bull"
+   },
+   "mini": {
+    "chart": "c-misrlife",
+    "block": 0
+   }
+  },
+  {
+   "hero": true,
+   "k": "OPEC+ targets, Q1 2027",
+   "v": "Unchanged",
+   "d": "expected at Sunday's meeting, per three sources",
+   "c": "",
+   "m": "27 Nov · Reuters via Investing.com",
+   "flag": {
+    "t": "Supply restraint",
+    "tone": "neu"
+   }
+  },
+  {
+   "hero": true,
+   "k": "Brent, Friday",
+   "v": "$95.44",
+   "d": "-1.2% on the day; about +3% on the week",
+   "c": "dn",
+   "m": "27 Nov · Reuters via Investing.com",
+   "flag": {
+    "t": "First weekly gain in Nov",
+    "tone": "neu"
+   },
+   "mini": {
+    "chart": "c-brent",
+    "block": 0
+   }
+  },
+  {
+   "hero": true,
+   "k": "S&P 500, week to 27 Nov",
+   "v": "+5.6%",
+   "d": "Friday +1.60% to 7,297.49",
+   "c": "up",
+   "m": "27 Nov · Reuters via Investing.com",
+   "flag": {
+    "t": "Best week since Apr 2025",
+    "tone": "bull"
+   }
+  },
+  {
+   "hero": true,
+   "k": "21K gold in Egypt, sell",
+   "v": "EGP 5,810",
+   "d": "buy 5,770; Sunday prices",
+   "c": "",
+   "m": "Sun 29 Nov · Banky",
+   "flag": {
+    "t": "Sunday prices",
+    "tone": "neu"
+   }
+  },
+  {
+   "k": "EGX30, Thursday",
+   "v": "-0.5%",
+   "d": "+20.3% YTD; turnover EGP 6.4 bn",
+   "c": "dn",
+   "m": "Thu 26 Nov · EnterpriseAM"
+  },
+  {
+   "k": "Misr Life proceeds to the seller",
+   "v": "EGP 9.6 bn",
+   "d": "750 mn existing shares, 15%",
+   "c": "",
+   "m": "29 Nov · EnterpriseAM"
+  },
+  {
+   "k": "WTI, Friday settle",
+   "v": "$83.08",
+   "d": "-0.7%; -0.9% on the week",
+   "c": "dn",
+   "m": "27 Nov · Reuters via Investing.com"
+  },
+  {
+   "k": "Dow / Nasdaq, Friday",
+   "v": "50,774.94 / 24,129.50",
+   "d": "+1.18% / +2.31%",
+   "c": "up",
+   "m": "27 Nov · Reuters via Investing.com"
+  },
+  {
+   "k": "EGP/USD (CBE, sell)",
+   "v": "54.76",
+   "d": "buy 54.63",
+   "c": "",
+   "m": "26 Nov · EnterpriseAM"
+  },
+  {
+   "k": "CBE deposit / lending rate",
+   "v": "20% / 21%",
+   "d": "next MPC meeting 17 December",
+   "c": "",
+   "m": "11–26 Nov · EnterpriseAM"
+  },
+  {
+   "k": "Urban inflation, October",
+   "v": "12.7%",
+   "d": "from 13.9%; core 13.1%",
+   "c": "dn",
+   "m": "13 Nov · EnterpriseAM"
+  },
+  {
+   "k": "Net international reserves",
+   "v": "$57.5 bn",
+   "d": "end-October; gold $16.843 bn",
+   "c": "up",
+   "m": "5 Nov · Amwal Al Ghad"
+  },
+  {
+   "k": "364-day T-bill yield",
+   "v": "26.076%",
+   "d": "first auction after the hike",
+   "c": "",
+   "m": "30 Oct · El Balad"
+  },
+  {
+   "k": "Fed funds target",
+   "v": "3.75–4.00%",
+   "d": "next decision 9 Dec",
+   "c": "",
+   "m": "11 Nov · EnterpriseAM"
+  }
+ ],
+ "chartGroups": [
+  {
+   "id": "pulse",
+   "title": "Market pulse",
+   "sub": "How the EGX traded"
+  },
+  {
+   "id": "macro",
+   "title": "Macro pressure",
+   "sub": "Rates, oil, the IMF and the FX cushion"
+  },
+  {
+   "id": "context",
+   "title": "Story context",
+   "sub": "The numbers behind today's stories"
+  }
+ ],
+ "charts": [
+  {
+   "id": "c-misrlife",
+   "group": "pulse",
+   "title": "Misr Life IPO: final price within the range",
+   "sub": "EGP per share",
+   "ref": "s-misrlife",
+   "viz": [
+    {
+     "type": "bullet",
+     "v": 12.8,
+     "display": "EGP 12.80",
+     "ref": 13.6,
+     "refLabel": "Top of range EGP 13.60",
+     "tone": "neu"
+    }
+   ],
+   "cap": "The range was EGP 12.00 to 13.60. The final price values Misr Life at EGP 64.0 bn, about 7.4% below the adviser's fair value.",
+   "source": "EnterpriseAM, 29 Nov"
+  },
+  {
+   "id": "c-egx30",
+   "group": "pulse",
+   "title": "EGX30: daily change, Tuesday to Thursday",
+   "sub": "Per cent, at close",
+   "ref": "s-egx",
+   "viz": [
+    {
+     "type": "diverge",
+     "negLabel": "Down",
+     "posLabel": "Up",
+     "items": [
+      {
+       "l": "Tue 24 Nov",
+       "v": 0.34,
+       "display": "+0.34%"
+      },
+      {
+       "l": "Wed 25 Nov",
+       "v": -0.68,
+       "display": "-0.68%"
+      },
+      {
+       "l": "Thu 26 Nov",
+       "v": -0.5,
+       "display": "-0.5%"
+      }
+     ]
+    }
+   ],
+   "cap": "Closes: 50,885.33 (Tue) and 50,538.66 (Wed). Thursday's level is not verified; its change is EnterpriseAM's rounded figure.",
+   "source": "Amwal Al Ghad, 24–25 Nov; EnterpriseAM, 26 Nov"
+  },
+  {
+   "id": "c-wall",
+   "group": "pulse",
+   "title": "Wall Street's weekly gains",
+   "sub": "Per cent, week to Friday 27 November",
+   "ref": "s-wall",
+   "viz": [
+    {
+     "type": "hbar",
+     "max": 8,
+     "items": [
+      {
+       "l": "Nasdaq Composite",
+       "v": 6.68,
+       "display": "+6.68%",
+       "kind": "hl"
+      },
+      {
+       "l": "S&P 500",
+       "v": 5.6,
+       "display": "+5.6%"
+      },
+      {
+       "l": "Dow Jones",
+       "v": 5.46,
+       "display": "+5.46%"
+      }
+     ]
+    }
+   ],
+   "cap": "The S&P 500's weekly gain is its biggest since April 2025, though it is on track for its worst November since 2008.",
+   "source": "Reuters via Investing.com, 27 Nov"
+  },
+  {
+   "id": "c-brent",
+   "group": "macro",
+   "title": "Brent on Friday against Thursday",
+   "sub": "US dollars per barrel",
+   "ref": "s-opec",
+   "viz": [
+    {
+     "type": "bullet",
+     "v": 95.44,
+     "display": "$95.44",
+     "ref": 96.57,
+     "refLabel": "Thu about $96.57 (derived)",
+     "tone": "neu"
+    }
+   ],
+   "cap": "Thursday's level is derived from Friday's price plus the reported $1.13 fall. The budget's oil assumption is not re-verified today.",
+   "derivedNote": true,
+   "source": "Reuters via Investing.com, 27 Nov"
+  },
+  {
+   "id": "c-rates",
+   "group": "macro",
+   "title": "Egypt's policy rates against bills, inflation and the Fed",
+   "sub": "Per cent, latest",
+   "ref": "s-wall",
+   "viz": [
+    {
+     "type": "hbar",
+     "max": 30,
+     "items": [
+      {
+       "l": "364-day T-bill, first auction after hike",
+       "v": 26.076,
+       "display": "26.08%",
+       "kind": "hl"
+      },
+      {
+       "l": "CBE overnight lending rate",
+       "v": 21,
+       "display": "21%",
+       "kind": "ref"
+      },
+      {
+       "l": "CBE overnight deposit rate",
+       "v": 20,
+       "display": "20%",
+       "kind": "ref"
+      },
+      {
+       "l": "Urban inflation, October",
+       "v": 12.7,
+       "display": "12.7%",
+       "kind": "bear"
+      },
+      {
+       "l": "US fed funds target",
+       "v": 4.0,
+       "from": 3.75,
+       "display": "3.75–4.00%",
+       "kind": "ref"
+      }
+     ]
+    }
+   ],
+   "cap": "The deposit rate sits about 7.3 points above urban inflation (derived).",
+   "derivedNote": true,
+   "source": "El Balad, 30 Oct; EnterpriseAM, 11–26 Nov"
+  },
+  {
+   "id": "c-res",
+   "group": "macro",
+   "title": "Net international reserves and the gold share",
+   "sub": "US dollars, bn, end-October",
+   "ref": "s-egx",
+   "viz": [
+    {
+     "type": "hbar",
+     "max": 60,
+     "items": [
+      {
+       "l": "Net international reserves",
+       "v": 57.5,
+       "display": "$57.5 bn",
+       "kind": "hl"
+      },
+      {
+       "l": "Of which gold",
+       "v": 16.843,
+       "display": "$16.843 bn",
+       "kind": "ref"
+      },
+      {
+       "l": "Other reserves (derived)",
+       "v": 40.657,
+       "display": "$40.657 bn"
+      }
+     ]
+    }
+   ],
+   "cap": "Total reserves are a record, up $152 mn on September; gold reserves fall 3.51% from $17.456 bn. The non-gold residual is derived as total less gold.",
+   "derivedNote": true,
+   "source": "Amwal Al Ghad, 5 Nov"
+  }
+ ],
+ "board": {
+  "bull": [
+   {
+    "n": "EFG Holding",
+    "drv": "Misr Life 3.42x",
+    "r": "EFG Hermes is sole global coordinator of a strongly covered IPO.",
+    "c": "Medium",
+    "ref": "s-misrlife"
+   },
+   {
+    "n": "Brokers and investment banks (sector)",
+    "drv": "IPO demand",
+    "r": "Institutions bid about EGP 31.2 bn for the Misr Life placement.",
+    "c": "Low",
+    "ref": "s-misrlife"
+   },
+   {
+    "n": "Home appliance makers and exporters (sector)",
+    "drv": "Beko adds Whirlpool",
+    "r": "Beko's Egypt plant exports more than 700,000 appliances to 43 countries.",
+    "c": "Low",
+    "ref": "s-invest"
+   }
+  ],
+  "bear": [
+   {
+    "n": "Energy-intensive industry (sector)",
+    "drv": "OPEC+ restraint",
+    "r": "No new supply in early 2027 keeps oil near $95.",
+    "c": "Low",
+    "ref": "s-opec"
+   },
+   {
+    "n": "Shipping and logistics (sector)",
+    "drv": "Houthi attacks",
+    "r": "Strikes on Saudi energy sites and a mine hit in Hormuz keep shipping risk high.",
+    "c": "Low",
+    "ref": "s-gulf"
+   }
+  ]
+ },
+ "chains": [
+  {
+   "t": "Misr Life demand to market depth",
+   "steps": [
+    "institutions bid 3.42 times the placement",
+    "the IPO prices at EGP 12.80",
+    "a EGP 64 bn insurer lists around 3 December",
+    "liquidity and foreign interest rise"
+   ],
+   "so": "Bullish for brokers and the state IPO pipeline."
+  },
+  {
+   "t": "OPEC+ restraint to Egypt's fuel bill",
+   "steps": [
+    "OPEC+ keeps targets unchanged",
+    "Gulf attacks keep supply at risk",
+    "Brent stays near $95",
+    "Egypt's fuel imports stay costly"
+   ],
+   "so": "Bearish for the budget and energy-heavy industry."
+  },
+  {
+   "t": "Saudi-Houthi war to the Red Sea",
+   "steps": [
+    "the Houthis hit Saudi energy sites",
+    "the coalition strikes back in Yemen",
+    "Red Sea shipping risk rises",
+    "Suez traffic recovery could slow"
+   ],
+   "so": "A risk for Suez revenue and shipping services."
+  }
+ ],
+ "categories": [
+  "Global",
+  "Middle East",
+  "Egypt Economy",
+  "Egypt Politics",
+  "EGX Market",
+  "Sectors & Companies",
+  "Commodities",
+  "Regulation"
+ ],
+ "stories": [
+  {
+   "id": "s-misrlife",
+   "cat": "Sectors & Companies",
+   "imp": "Bullish",
+   "key": {
+    "v": "EGP 12.80",
+    "l": "Misr Life's final IPO price"
+   },
+   "h": "Misr Life prices its IPO at EGP 12.80 after institutions bid 3.4 times the placement",
+   "src": "EnterpriseAM",
+   "url": "https://enterpriseam.com/egypt/2026/11/29/misr-life-prices-ipo-at-egp-12-80-valuing-the-insurer-at-egp-64-bn/",
+   "date": "29 Nov 2026",
+   "what": "Misr Life Insurance prices its IPO at EGP 12.80 a share, the midpoint of its EGP 12.00 to 13.60 range, valuing the state insurer at EGP 64.0 bn, about 7.4% below the adviser's fair value. Institutions bid about EGP 31.2 bn for the 712.5 mn-share placement, 3.42 times covered, and retail demand reached 1.33x by Thursday. Misr Insurance Holding, owned by the Sovereign Fund of Egypt, collects EGP 9.6 bn for 750 mn existing shares. Retail orders close on Monday and trading starts around Thursday 3 December.",
+   "why": "The state sells a minority stake in a large, profitable insurer.",
+   "aff": "The EGX's depth, brokers and the state's divestment plan.",
+   "eg": "Strong demand shows investors will back state listings at a discount to fair value.",
+   "egx": "Bullish for brokers and market liquidity.",
+   "names": "EFG Holding (bullish)."
+  },
+  {
+   "id": "s-opec",
+   "cat": "Commodities",
+   "imp": "Neutral",
+   "key": {
+    "v": "Q1 2027",
+    "l": "OPEC+ targets set to stay unchanged"
+   },
+   "h": "OPEC+ meets with targets set to hold; Reuters says the US pushed Iraq and Venezuela to consider leaving OPEC",
+   "src": "Reuters via Investing.com",
+   "url": "https://www.investing.com/news/commodities-news/brent-trades-near-months-high-as-mideast-conflict-threatens-supply-5052810",
+   "date": "27 Nov 2026",
+   "what": "OPEC+ is set to keep its first-quarter 2027 output targets unchanged at Sunday's meeting, three sources tell Reuters, while Iraq seeks a higher ceiling. Brent falls 1.2% to $95.44 on Friday but gains about 3% on the week, its first weekly rise in November; WTI settles at $83.08. Reuters also reports that the US encouraged Venezuela and Iraq to consider leaving OPEC earlier this year.",
+   "why": "Gulf attacks offset signs of recovering supply.",
+   "aff": "Oil prices and Egypt's fuel import and subsidy bill.",
+   "eg": "Steady output keeps oil costs high for Egypt.",
+   "egx": "Neutral; bearish for energy-heavy industry.",
+   "names": "Energy-intensive industry (sector)."
+  },
+  {
+   "id": "s-gulf",
+   "cat": "Middle East",
+   "imp": "Bearish",
+   "key": {
+    "v": "400k b/d",
+    "l": "capacity of the Jazan refinery the Houthis claim to have hit"
+   },
+   "h": "Houthis claim strikes on Riyadh airport and Saudi energy sites; a tanker burns after a mine hit",
+   "src": "Reuters via Investing.com; Al Jazeera",
+   "url": "https://www.investing.com/news/commodities-news/saudi-arabia-intercepts-missiles-as-houthis-claim-attacks-on-riyadh-airport-energy-sites-5054416",
+   "date": "28–29 Nov 2026",
+   "what": "Saudi air defences intercept several projectiles, including a cruise missile aimed at Riyadh, as the Houthis claim attacks on King Khalid International Airport, the 400,000-barrel-a-day Jazan refinery, two power stations and the Hawiyah gas plant. The coalition does not confirm a hit on the airport. Iran's navy says a tanker caught fire after hitting a mine, and Iran says a US drone struck a fishing boat off Sirik. Iran also warns Iraq against becoming an instrument of the US as Baghdad closes border crossings to curb oil smuggling.",
+   "why": "The Saudi-Houthi war, which resumed in July, and the US-Iran war both target energy and shipping.",
+   "aff": "Gulf energy supply, Red Sea shipping and insurance.",
+   "eg": "Higher shipping risk could slow the Suez Canal's recovery.",
+   "egx": "Bearish for shipping and import-heavy sectors.",
+   "names": "Shipping and logistics (sector)."
+  },
+  {
+   "id": "s-wall",
+   "cat": "Global",
+   "imp": "Bullish",
+   "key": {
+    "v": "+5.6%",
+    "l": "S&P 500 in the week to 27 Nov"
+   },
+   "h": "Wall Street ends its best week since April 2025",
+   "src": "Reuters via Investing.com; Al Jazeera",
+   "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052",
+   "date": "27–28 Nov 2026",
+   "what": "The S&P 500 rises 1.60% to 7,297.49 in Friday's shortened session, the Nasdaq 2.31% to 24,129.50 and the Dow 1.18% to 50,774.94. For the week the S&P gains 5.6% and the Nasdaq 6.68%, though both remain on track for their worst November since 2008. Separately, Ukraine says it hit Russia's Novoshakhtinsk refinery again, and Russia says it downed 1,246 Ukrainian drones overnight.",
+   "why": "Bargain hunters return to battered AI and chip stocks.",
+   "aff": "Global equities and emerging-market risk appetite.",
+   "eg": "A calmer Wall Street supports flows into Egyptian assets.",
+   "egx": "Mildly bullish for Sunday's session.",
+   "names": "Fawry, e-finance (tech-linked)."
+  },
+  {
+   "id": "s-invest",
+   "cat": "Sectors & Companies",
+   "imp": "Bullish",
+   "key": {
+    "v": "700k+",
+    "l": "appliances Beko's Egypt plant exports"
+   },
+   "h": "Beko brings Whirlpool to Egypt; Averroes plans a $50 mn startup fund",
+   "src": "EnterpriseAM",
+   "url": "https://enterpriseam.com/egypt/2026/11/29/beko-bringing-whirlpool-to-egypt-as-its-fourth-brand-starting-2027/",
+   "date": "29 Nov 2026",
+   "what": "Beko plans to make Whirlpool its fourth brand in Egypt from 2027; its local plant, in which it has invested more than $100 mn, exports more than 700,000 appliances to 43 countries. Averroes Ventures earmarks about a third of a targeted $50 mn fund for agritech and farm-waste startups. Egypt's and Sudan's central bank governors sign a memorandum of understanding as Sudan's prime minister meets Egyptian contractors on rebuilding.",
+   "why": "Egypt draws manufacturing and venture investment and positions for Sudan's reconstruction.",
+   "aff": "Manufacturing exports, startups and contractors.",
+   "eg": "More export-oriented production and regional work for Egyptian firms.",
+   "egx": "Mildly bullish for industrial and construction names.",
+   "names": "Home appliance makers (sector); contractors (sector)."
+  },
+  {
+   "id": "s-egx",
+   "cat": "EGX Market",
+   "imp": "Neutral",
+   "key": {
+    "v": "-0.5%",
+    "l": "EGX30 on Thursday 26 Nov"
+   },
+   "h": "EGX reopens after a 0.5% fall on Thursday",
+   "src": "EnterpriseAM; Amwal Al Ghad; StockAnalysis.com",
+   "url": "https://enterpriseam.com/egypt/2026/11/26/what-the-markets-are-doing-on-26-november/",
+   "date": "24–26 Nov 2026",
+   "what": "The EGX30 fell 0.5% on Thursday on turnover of EGP 6.4 bn, 40.9% below the 90-day average, after closing at 50,538.66 on Wednesday. International investors were the only net buyers. Raya Holding (+5.2%), Orascom Construction (+3.5%) and Edita (+2.9%) led the gainers; Telecom Egypt (-2.4%), Qalaa (-1.8%) and e-finance (-1.6%) led the losers. The index is up 20.3% this year.",
+   "why": "The sources give no single cause.",
+   "aff": "Blue chips and banks.",
+   "eg": "The market reopens with the Misr Life pricing and a firmer Wall Street in view.",
+   "egx": "Neutral.",
+   "names": "Orascom Construction, Edita (up); Telecom Egypt, Qalaa (down)."
+  }
+ ],
+ "week": [
+  {
+   "date": "Sun 29 Nov",
+   "iso": "2026-11-29",
+   "event": "OPEC+ meeting on 2027 baselines",
+   "why": "Sets 2027 quotas after a capacity review; a change moves Brent and Egypt's fuel bill."
+  },
+  {
+   "date": "Mon 30 Nov",
+   "iso": "2026-11-30",
+   "event": "Misr Life IPO: retail book closes",
+   "why": "Retail demand was 1.33x by Thursday."
+  },
+  {
+   "date": "Thu 3 Dec",
+   "iso": "2026-12-03",
+   "event": "Misr Life expected to start trading on the EGX at EGP 12.80",
+   "why": "A EGP 64 bn insurer joins the market."
+  },
+  {
+   "date": "Wed 9 Dec",
+   "iso": "2026-12-09",
+   "event": "FOMC decision (meeting 8-9 Dec) with projections",
+   "why": "Markets largely price a quarter-point hike; a hike would squeeze the carry on Egyptian bills further."
+  },
+  {
+   "date": "Thu 10 Dec",
+   "iso": "2026-12-10",
+   "event": "US November CPI",
+   "why": "Comes the day after the Fed's December decision."
+  }
+ ],
+ "sources": [
+  [
+   "EnterpriseAM, Misr Life prices IPO at EGP 12.80, valuing the insurer at EGP 64 bn",
+   "https://enterpriseam.com/egypt/2026/11/29/misr-life-prices-ipo-at-egp-12-80-valuing-the-insurer-at-egp-64-bn/",
+   "29 Nov 2026"
+  ],
+  [
+   "EnterpriseAM, AM edition (Misr Life, Sudan, Averroes)",
+   "https://enterpriseam.com/egypt/am-edition/",
+   "29 Nov 2026"
+  ],
+  [
+   "EnterpriseAM, Beko bringing Whirlpool to Egypt as its fourth brand starting 2027",
+   "https://enterpriseam.com/egypt/2026/11/29/beko-bringing-whirlpool-to-egypt-as-its-fourth-brand-starting-2027/",
+   "29 Nov 2026"
+  ],
+  [
+   "EnterpriseAM, Averroes Ventures earmarks a third of its targeted $50 mn fund for agritech",
+   "https://enterpriseam.com/egypt/2026/11/29/averroes-ventures-earmarks-a-third-of-its-targeted-usd-50-mn-fund-for-agritech-and-farm-waste-startups/",
+   "29 Nov 2026"
+  ],
+  [
+   "Investing.com (Reuters), Oil notches first weekly gain in November on supply fears",
+   "https://www.investing.com/news/commodities-news/brent-trades-near-months-high-as-mideast-conflict-threatens-supply-5052810",
+   "27 Nov 2026"
+  ],
+  [
+   "Investing.com (Reuters), US pushed Venezuela, Iraq to consider leaving OPEC, sources say",
+   "https://www.investing.com/news/commodities-news/exclusiveus-pushed-venezuela-iraq-to-consider-leaving-opec-sources-say-5052970",
+   "27 Nov 2026"
+  ],
+  [
+   "Investing.com (Reuters), Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites",
+   "https://www.investing.com/news/commodities-news/saudi-arabia-intercepts-missiles-as-houthis-claim-attacks-on-riyadh-airport-energy-sites-5054416",
+   "28 Nov 2026"
+  ],
+  [
+   "Al Jazeera, Live: Iran says US drone struck boat; fighting rages in Yemen",
+   "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues",
+   "29 Nov 2026"
+  ],
+  [
+   "Al Jazeera, Iran warns Iraq against becoming Trump's 'instrument' amid border crackdown",
+   "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown",
+   "28 Nov 2026"
+  ],
+  [
+   "Al Jazeera, Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+   "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10",
+   "28 Nov 2026"
+  ],
+  [
+   "Investing.com (Reuters), Wall Street ends higher as battered AI stocks gain in volatile week",
+   "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052",
+   "27 Nov 2026"
+  ],
+  [
+   "EnterpriseAM, What the markets are doing on 26 November",
+   "https://enterpriseam.com/egypt/2026/11/26/what-the-markets-are-doing-on-26-november/",
+   "26 Nov 2026"
+  ],
+  [
+   "EnterpriseAM, Deutsche Bank sees three Fed hikes to 4.625% (market table)",
+   "https://enterpriseam.com/egypt/2026/11/26/deutsche-bank-sees-three-fed-hikes-to-4-625-in-december-january-and-march/",
+   "26 Nov 2026"
+  ],
+  [
+   "Banky, Gold prices today in Egypt",
+   "https://www.bankygate.com/en/gold",
+   "29 Nov 2026"
+  ],
+  [
+   "Amwal Al Ghad, EGX closes in red area on 25 November",
+   "https://en.amwalalghad.com/egx-closes-in-red-area-on-25-november/",
+   "25 Nov 2026"
+  ],
+  [
+   "Amwal Al Ghad, EGX closes in green area on 24 November",
+   "https://en.amwalalghad.com/egx-closes-in-green-area-on-24-november/",
+   "24 Nov 2026"
+  ],
+  [
+   "Amwal Al Ghad, Egypt's gold reserves hit $16.843 bln in October",
+   "https://en.amwalalghad.com/egypts-gold-reserves-hit-16-843-bln-in-october-cbe/",
+   "5 Nov 2026"
+  ],
+  [
+   "Amwal Al Ghad, Egypt's net FX reserves hit record $57.500 bln at end-October",
+   "https://en.amwalalghad.com/egypts-net-fx-reserves-hit-record-57-500-bln-at-end-october-cbe/",
+   "5 Nov 2026"
+  ],
+  [
+   "EnterpriseAM, Egypt's annual urban headline inflation slows for third consecutive month",
+   "https://enterpriseam.com/egypt/2026/11/13/egypts-annual-urban-headline-inflation-slows-for-third-consecutive-month/",
+   "13 Nov 2026"
+  ],
+  [
+   "EnterpriseAM, What the Fed's first hike in three years means for Egypt's debt",
+   "https://enterpriseam.com/egypt/2026/11/11/what-the-feds-first-hike-in-three-years-means-for-egypts-debt/",
+   "11 Nov 2026"
+  ],
+  [
+   "El Balad, CBE announces details of accepted T-bill bids",
+   "https://www.elbalad.news/7161716",
+   "30 Oct 2026"
+  ],
+  [
+   "StockAnalysis.com, EGX price history pages for the 21 stocks in the EGX table",
+   "https://stockanalysis.com/quote/egx/COMI/history/",
+   "26 Nov 2026"
+  ]
+ ],
+ "stocks": {
+  "asOf": "Thu 26 Nov 2026",
+  "iso": "2026-11-26",
+  "histLabels": [
+   "Thu 19 Nov",
+   "Sun 22 Nov",
+   "Mon 23 Nov",
+   "Tue 24 Nov",
+   "Wed 25 Nov",
+   "Thu 26 Nov"
+  ],
+  "indices": [
+   {
+    "n": "EGX30",
+    "sub": "Blue chips · Wed 25 Nov close",
+    "v": 50538.66,
+    "d": -0.68,
+    "w": null
+   },
+   {
+    "n": "EGX70 EWI",
+    "sub": "Small and mid caps · Wed 25 Nov",
+    "v": 16886.71,
+    "d": -1.32,
+    "w": null
+   },
+   {
+    "n": "EGX100 EWI",
+    "sub": "Broad market · Wed 25 Nov",
+    "v": 22660.67,
+    "d": -1.23,
+    "w": null
+   },
+   {
+    "n": "EGX33 Shariah",
+    "sub": "Shariah compliant · Wed 25 Nov",
+    "v": 6094.76,
+    "d": -0.93,
+    "w": null
+   },
+   {
+    "n": "EGX35-LV",
+    "sub": "Low volatility · Wed 25 Nov",
+    "v": 5762.57,
+    "d": -0.9,
+    "w": null
+   }
+  ],
+  "equities": [
+   {
+    "t": "COMI",
+    "n": "Commercial International Bank (CIB)",
+    "sec": "Banks",
+    "px": 124.25,
+    "d": -1.39,
+    "w": -2.55,
+    "hist": [
+     127.5,
+     125.01,
+     126.5,
+     126.47,
+     126.0,
+     124.25
+    ],
+    "url": "https://stockanalysis.com/quote/egx/COMI/history/"
+   },
+   {
+    "t": "QNBE",
+    "n": "QNB Egypt",
+    "sec": "Banks",
+    "px": 55.4,
+    "d": -1.07,
+    "w": -1.96,
+    "hist": [
+     56.51,
+     54.38,
+     55.98,
+     56.61,
+     56.0,
+     55.4
+    ],
+    "url": "https://stockanalysis.com/quote/egx/QNBE/history/"
+   },
+   {
+    "t": "HDBK",
+    "n": "Housing and Development Bank",
+    "sec": "Banks",
+    "px": 100.27,
+    "d": -2.37,
+    "w": -7.59,
+    "hist": [
+     108.5,
+     103.5,
+     105.51,
+     103.82,
+     102.7,
+     100.27
+    ],
+    "url": "https://stockanalysis.com/quote/egx/HDBK/history/"
+   },
+   {
+    "t": "CIEB",
+    "n": "Credit Agricole Egypt",
+    "sec": "Banks",
+    "px": 22.63,
+    "d": -0.26,
+    "w": -1.74,
+    "hist": [
+     23.03,
+     22.41,
+     23.25,
+     23.19,
+     22.69,
+     22.63
+    ],
+    "url": "https://stockanalysis.com/quote/egx/CIEB/history/"
+   },
+   {
+    "t": "HRHO",
+    "n": "EFG Holding",
+    "sec": "NBFIs & fintech",
+    "px": 26.98,
+    "d": 2.47,
+    "w": 5.8,
+    "hist": [
+     25.5,
+     25.5,
+     25.68,
+     26.2,
+     26.33,
+     26.98
+    ],
+    "url": "https://stockanalysis.com/quote/egx/HRHO/history/"
+   },
+   {
+    "t": "EFIH",
+    "n": "e-finance",
+    "sec": "NBFIs & fintech",
+    "px": 24.61,
+    "d": -1.56,
+    "w": -3.6,
+    "hist": [
+     25.53,
+     24.1,
+     24.8,
+     25.29,
+     25.0,
+     24.61
+    ],
+    "url": "https://stockanalysis.com/quote/egx/EFIH/history/"
+   },
+   {
+    "t": "FWRY",
+    "n": "Fawry",
+    "sec": "NBFIs & fintech",
+    "px": 17.2,
+    "d": -0.29,
+    "w": -0.58,
+    "hist": [
+     17.3,
+     16.98,
+     17.25,
+     17.44,
+     17.25,
+     17.2
+    ],
+    "url": "https://stockanalysis.com/quote/egx/FWRY/history/"
+   },
+   {
+    "t": "TMGH",
+    "n": "Talaat Moustafa Group",
+    "sec": "Real estate",
+    "px": 79.24,
+    "d": 0.37,
+    "w": -4.01,
+    "hist": [
+     82.55,
+     79.0,
+     79.5,
+     78.06,
+     78.95,
+     79.24
+    ],
+    "url": "https://stockanalysis.com/quote/egx/TMGH/history/"
+   },
+   {
+    "t": "PHDC",
+    "n": "Palm Hills Developments",
+    "sec": "Real estate",
+    "px": 11.34,
+    "d": -0.09,
+    "w": -2.41,
+    "hist": [
+     11.62,
+     11.03,
+     11.55,
+     11.5,
+     11.35,
+     11.34
+    ],
+    "url": "https://stockanalysis.com/quote/egx/PHDC/history/"
+   },
+   {
+    "t": "EMFD",
+    "n": "Emaar Misr",
+    "sec": "Real estate",
+    "px": 12.25,
+    "d": 1.83,
+    "w": -4.3,
+    "hist": [
+     12.8,
+     11.99,
+     11.9,
+     12.2,
+     12.03,
+     12.25
+    ],
+    "url": "https://stockanalysis.com/quote/egx/EMFD/history/"
+   },
+   {
+    "t": "ETEL",
+    "n": "Telecom Egypt",
+    "sec": "Telecoms",
+    "px": 135.9,
+    "d": -2.37,
+    "w": -0.82,
+    "hist": [
+     137.02,
+     137.0,
+     139.98,
+     141.0,
+     139.2,
+     135.9
+    ],
+    "url": "https://stockanalysis.com/quote/egx/ETEL/history/"
+   },
+   {
+    "t": "SWDY",
+    "n": "Elsewedy Electric",
+    "sec": "Industrials",
+    "px": 115.93,
+    "d": -0.08,
+    "w": -1.34,
+    "hist": [
+     117.5,
+     114.05,
+     116.99,
+     118.51,
+     116.02,
+     115.93
+    ],
+    "url": "https://stockanalysis.com/quote/egx/SWDY/history/"
+   },
+   {
+    "t": "ORAS",
+    "n": "Orascom Construction",
+    "sec": "Construction",
+    "px": 790.0,
+    "d": 3.54,
+    "w": -2.0,
+    "hist": [
+     806.12,
+     786.01,
+     792.12,
+     785.01,
+     763.0,
+     790.0
+    ],
+    "url": "https://stockanalysis.com/quote/egx/ORAS/history/"
+   },
+   {
+    "t": "EGAL",
+    "n": "Egypt Aluminum",
+    "sec": "Basic materials",
+    "px": 292.5,
+    "d": -0.29,
+    "w": -4.1,
+    "hist": [
+     304.99,
+     298.0,
+     302.0,
+     298.0,
+     293.35,
+     292.5
+    ],
+    "url": "https://stockanalysis.com/quote/egx/EGAL/history/"
+   },
+   {
+    "t": "ABUK",
+    "n": "Abu Qir Fertilizers",
+    "sec": "Fertilizers & chemicals",
+    "px": 73.49,
+    "d": -0.1,
+    "w": -3.76,
+    "hist": [
+     76.36,
+     74.0,
+     74.41,
+     73.71,
+     73.56,
+     73.49
+    ],
+    "url": "https://stockanalysis.com/quote/egx/ABUK/history/"
+   },
+   {
+    "t": "MFPC",
+    "n": "Misr Fertilizers (Mopco)",
+    "sec": "Fertilizers & chemicals",
+    "px": 36.79,
+    "d": -0.59,
+    "w": -3.74,
+    "hist": [
+     38.22,
+     36.21,
+     36.6,
+     36.8,
+     37.01,
+     36.79
+    ],
+    "url": "https://stockanalysis.com/quote/egx/MFPC/history/"
+   },
+   {
+    "t": "SKPC",
+    "n": "Sidi Kerir Petrochemicals",
+    "sec": "Fertilizers & chemicals",
+    "px": 14.7,
+    "d": -0.41,
+    "w": 0.62,
+    "hist": [
+     14.61,
+     14.12,
+     14.18,
+     14.94,
+     14.76,
+     14.7
+    ],
+    "url": "https://stockanalysis.com/quote/egx/SKPC/history/"
+   },
+   {
+    "t": "AMOC",
+    "n": "Alexandria Mineral Oils",
+    "sec": "Energy",
+    "px": 12.0,
+    "d": 0.84,
+    "w": -8.68,
+    "hist": [
+     13.14,
+     12.5,
+     12.51,
+     12.25,
+     11.9,
+     12.0
+    ],
+    "url": "https://stockanalysis.com/quote/egx/AMOC/history/"
+   },
+   {
+    "t": "EAST",
+    "n": "Eastern Company",
+    "sec": "Food & consumer",
+    "px": 33.03,
+    "d": 0.0,
+    "w": -3.08,
+    "hist": [
+     34.08,
+     32.6,
+     33.21,
+     33.8,
+     33.03,
+     33.03
+    ],
+    "url": "https://stockanalysis.com/quote/egx/EAST/history/"
+   },
+   {
+    "t": "JUFO",
+    "n": "Juhayna Food Industries",
+    "sec": "Food & consumer",
+    "px": 21.72,
+    "d": -0.59,
+    "w": -6.22,
+    "hist": [
+     23.16,
+     21.77,
+     22.0,
+     22.19,
+     21.85,
+     21.72
+    ],
+    "url": "https://stockanalysis.com/quote/egx/JUFO/history/"
+   },
+   {
+    "t": "EFID",
+    "n": "Edita Food Industries",
+    "sec": "Food & consumer",
+    "px": 21.3,
+    "d": 2.9,
+    "w": 1.43,
+    "hist": [
+     21.0,
+     20.1,
+     20.4,
+     20.98,
+     20.7,
+     21.3
+    ],
+    "url": "https://stockanalysis.com/quote/egx/EFID/history/"
+   }
+  ],
+  "note": "Closes and one-day changes are as reported by StockAnalysis.com (delayed EGX data), opened on Sunday 29 November. Eastern Company's Thursday change is shown as a dash and is 0.00% from its closes. The 5-session change compares Thursday 26 November with Thursday 19 November and is derived. The index cards show Wednesday 25 November closes from Amwal Al Ghad, because no dated market report had published Thursday's levels when this edition was prepared; EnterpriseAM reports the EGX30 down 0.5% on Thursday.",
+  "source": "StockAnalysis.com price history pages, opened 29 Nov; Amwal Al Ghad, 25 Nov (indices); EnterpriseAM, 26 Nov"
+ },
+ "gold": {
+  "asOf": "Sun 29 Nov 2026",
+  "iso": "2026-11-29",
+  "source": "Banky",
+  "url": "https://www.bankygate.com/en/gold",
+  "ounceUsd": 3654.51,
+  "note": "jewellers' indicative sell prices, before workmanship; the page shows no change for Sunday",
+  "items": [
+   {
+    "k": "24K",
+    "unit": "per gram (buy 6,595)",
+    "v": 6640,
+    "d": null
+   },
+   {
+    "k": "21K",
+    "unit": "per gram (buy 5,770)",
+    "v": 5810,
+    "d": null
+   },
+   {
+    "k": "18K",
+    "unit": "per gram (buy 4,945)",
+    "v": 4980,
+    "d": null
+   },
+   {
+    "k": "Gold pound",
+    "unit": "8 grams of 21K",
+    "v": 46480,
+    "d": null
+   }
+  ]
+ }
+}
