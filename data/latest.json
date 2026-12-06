@@ -1,24 +1,33 @@
 {
  "edition": {
-  "date": "Saturday, 5 December 2026",
-  "iso": "2026-12-05",
+  "date": "Sunday, 6 December 2026",
+  "iso": "2026-12-06",
   "place": "Cairo",
   "preparedFor": "Prepared for Abdelrahman · EGP base",
   "cutoffBadge": "Latest EGX close: Thu 3 Dec",
   "update": {
-   "stage": "Weekend",
+   "stage": "Pre-open",
    "n": 1,
-   "at": "09:20",
-   "ts": "2026-12-05T09:20:49+02:00"
+   "at": "09:21",
+   "ts": "2026-12-06T09:21:56+02:00"
   }
  },
  "notes": {
-  "cutoff": "Data cut-off: the EGX does not trade on Friday or Saturday, so the latest close is Thursday 3 December (EGX30 50,909.88). Oil, gold and Wall Street are Friday's late-session or closing prices. Gold prices in EGP are Banky's board dated Friday 4 December. Bullish and bearish tags are directional reads of the news, not trade recommendations.",
-  "unverified": "Not verified and therefore left out: the size of Friday's Wall Street fall, given as 1.47% and 1.7% for the S&P 500 in two Investing.com articles and 1.3% by Al Jazeera, with similar gaps for the Nasdaq and the Dow; Nvidia's fall (7.81% against more than 7.4%); the consensus forecast for US payrolls (92,000, 90,000 or 86,000 depending on the source); the dollar index, shown as up 0.2% to 105.26 in one article and down 0.08% at 104.91 in another; WTI's Friday level ($83.60 against $83.03); Thursday's investor flows by nationality, which could not be cross-checked against a second source today; Thursday's turnover and breadth.",
-  "sourcesFoot": "All 21 StockAnalysis pages opened on Saturday morning and show Thursday 3 December as the latest session.",
+  "cutoff": "This Sunday edition covers Thursday evening to Sunday morning. The latest EGX close is Thursday 3 December (EGX30 50,909.88); Sunday's session has not opened. Oil and gold are Friday's settlement or late-session prices. Gold prices in EGP are Banky's Sunday board. Bullish and bearish tags are directional reads of the news, not trade recommendations.",
+  "unverified": "Not verified and therefore left out: Thursday's investor flows by nationality, because Amwal Al Ghad shows foreigners and Arabs as net buyers while EnterpriseAM says local investors were the sole net buyers; the EGX30's Thursday change in one EnterpriseAM article (-0.48%), which differs from the -0.39% and -0.4% in two other reports (the brief uses -0.39%); the change in long-term Arab deposits at the CBE, as Amwal Al Ghad's figures do not reconcile; Friday's Wall Street closing levels, which appear only in undated price widgets and an undated markets table; the consensus forecast for US payrolls (92,000 or 90,000); the IRGC's claim of five burning tankers, which Al Jazeera does not independently confirm.",
+  "sourcesFoot": "All 21 StockAnalysis pages opened on Sunday morning and show Thursday 3 December as the latest session.",
   "previous": "Nothing new today."
  },
  "previous": [
+  {
+   "date": "Saturday, 5 December 2026",
+   "items": [
+    "The US economy unexpectedly loses 6,000 jobs in November and unemployment eases to 4.0%, yet markets still price a quarter-point Fed hike next week → a weakening US economy alongside rising US rates is a tough mix for emerging-market flows into Egypt.",
+    "An AI-led selloff drags Wall Street lower on Friday as Nvidia slides on reports that OpenAI missed revenue targets → global risk appetite cools heading into the EGX's Sunday session.",
+    "Raya's board backs Raya Data Center buying all of GPX Egypt for $145 mn, as the IMF board prepares to sign off Egypt's final reviews on 11 December → a large data-centre deal and up to about $2.3 bn of IMF money support sentiment.",
+    "A US F-16 crashes near the Strait of Hormuz and the Houthis target Riyadh for a third night → Gulf shipping and security risks stay high, even as oil falls on forecasts of a supply surplus."
+   ]
+  },
   {
    "date": "Friday, 4 December 2026",
    "items": [
@@ -54,61 +63,40 @@
     "The EU adds Damietta and Abu Qir to its carbon-cost list for transshipment from 10 December → carriers stopping there must buy allowances, a cost that may push some volumes away from Egyptian ports.",
     "The Houthis hold Yemen's Red Sea coast, including the Bab al-Mandeb Strait, as the war with Saudi Arabia displaces 370,000 people → control of the strait keeps Red Sea shipping and the Suez Canal's recovery at risk."
    ]
-  },
-  {
-   "date": "Monday, 30 November 2026",
-   "items": [
-    "Retail investors cover Misr Life's public tranche 9.5 times by Sunday's close, after institutions bid 3.42 times the placement → heavy demand for the EGP 64 bn insurer bodes well for its debut around 3 December and for more state listings.",
-    "The EGX30 rises 0.87% to 50,747 on Sunday and small caps jump 2.83% → the market recovers part of last week's losses as global stocks rally.",
-    "OPEC+ delays its 2027 output and capacity decisions until June as Iraq and Kazakhstan dispute their baselines → no new supply decision keeps oil near $96, a cost for Egypt's fuel imports.",
-    "Three tankers hit mines in Hormuz and Yemen's president vows to fight until the Houthis are defeated, as Houthi forces move toward Bab al-Mandeb → a wider Red Sea war threatens the Suez Canal's recovery."
-   ]
   }
  ],
  "top": [
   {
-   "what": "The US economy unexpectedly loses 6,000 jobs in November and unemployment eases to 4.0%, yet markets still price a quarter-point Fed hike next week",
-   "why": "a weakening US economy alongside rising US rates is a tough mix for emerging-market flows into Egypt.",
-   "ref": "s-us"
-  },
-  {
-   "what": "An AI-led selloff drags Wall Street lower on Friday as Nvidia slides on reports that OpenAI missed revenue targets",
-   "why": "global risk appetite cools heading into the EGX's Sunday session.",
-   "ref": "s-us"
-  },
-  {
-   "what": "Raya's board backs Raya Data Center buying all of GPX Egypt for $145 mn, as the IMF board prepares to sign off Egypt's final reviews on 11 December",
-   "why": "a large data-centre deal and up to about $2.3 bn of IMF money support sentiment.",
-   "ref": "s-egypt"
-  },
-  {
-   "what": "A US F-16 crashes near the Strait of Hormuz and the Houthis target Riyadh for a third night",
-   "why": "Gulf shipping and security risks stay high, even as oil falls on forecasts of a supply surplus.",
+   "what": "Iran's IRGC says five oil tankers caught fire in the Strait of Hormuz on Saturday, and a tanker is hit by a projectile off Fujairah",
+   "why": "attacks on Gulf shipping keep energy and freight risks high as the EGX reopens.",
    "ref": "s-gulf"
+  },
+  {
+   "what": "The Houthis threaten Aramco's headquarters and a Riyadh tower, and the Saudi-led coalition promises a decisive response",
+   "why": "a wider Saudi-Houthi war threatens Red Sea shipping, Suez traffic and Gulf investment in Egypt.",
+   "ref": "s-gulf"
+  },
+  {
+   "what": "Misr Life's EGP 9.6 bn sale leaves the government about $140 mn short of its IMF asset-sale target, with the programme ending on 15 December",
+   "why": "the next state listings decide whether the IPO window stays open after the IMF era.",
+   "ref": "s-ipo"
+  },
+  {
+   "what": "Edita takes over 99% of its Moroccan arm by buying out Dislog Group",
+   "why": "full control of a growing export base supports Edita's earnings.",
+   "ref": "s-companies"
   }
  ],
  "kpis": [
   {
    "hero": true,
-   "k": "US payrolls, November",
-   "v": "-6,000",
-   "d": "unemployment 4.0% from 4.1%",
-   "c": "dn",
-   "m": "4 Dec · Investing.com; Al Jazeera",
+   "k": "Tankers on fire near Hormuz (IRGC)",
+   "v": "5",
+   "d": "Saturday; plus a projectile strike off Fujairah",
+   "c": "",
+   "m": "5 Dec · Al Jazeera",
    "flag": {
-    "t": "Surprise drop",
-    "tone": "neu"
-   }
-  },
-  {
-   "hero": true,
-   "k": "Odds of a 25 bp Fed hike",
-   "v": "92.9%",
-   "d": "to 4–4.25% on 9 December (CME FedWatch)",
-   "c": "up",
-   "m": "4 Dec · Al Jazeera",
-   "flag": {
-    "t": "Hike still priced",
+    "t": "Shipping risk",
     "tone": "bear"
    }
   },
@@ -116,11 +104,11 @@
    "hero": true,
    "k": "EGX30 close",
    "v": "50,909.88",
-   "d": "-0.39% on Thursday",
+   "d": "-0.39% on Thursday; turnover EGP 9.1 bn",
    "c": "dn",
-   "m": "Thu 3 Dec · Amwal Al Ghad",
+   "m": "Thu 3 Dec · Amwal Al Ghad; EnterpriseAM",
    "flag": {
-    "t": "Sunday next",
+    "t": "Sunday open",
     "tone": "neu"
    },
    "mini": {
@@ -130,23 +118,23 @@
   },
   {
    "hero": true,
-   "k": "Raya Data Center deal",
-   "v": "$145 mn",
-   "d": "to buy 100% of GPX Egypt; preliminary approval",
-   "c": "up",
-   "m": "4 Dec · EnterpriseAM",
+   "k": "IMF asset-sale gap",
+   "v": "~$140 mn",
+   "d": "short of ~$1.5 bn target after Misr Life",
+   "c": "",
+   "m": "6 Dec · EnterpriseAM",
    "flag": {
-    "t": "M&A",
+    "t": "Divestment",
     "tone": "bull"
    }
   },
   {
    "hero": true,
-   "k": "Brent, Friday afternoon",
-   "v": "$91.48",
-   "d": "-1.57% (February contract)",
+   "k": "Brent, Friday settlement",
+   "v": "$91.63",
+   "d": "-1.4% on the day; about -4% on the week",
    "c": "dn",
-   "m": "4 Dec · Investing.com",
+   "m": "4 Dec · Reuters via Investing.com",
    "flag": {
     "t": "Surplus fears",
     "tone": "neu"
@@ -159,17 +147,29 @@
   {
    "hero": true,
    "k": "21K gold in Egypt, sell",
-   "v": "EGP 5,785",
-   "d": "+0.26% on Friday; buy 5,735",
+   "v": "EGP 5,920",
+   "d": "+1.02% on Sunday; buy 5,880",
    "c": "up",
-   "m": "Fri 4 Dec · Banky",
+   "m": "Sun 6 Dec · Banky",
    "flag": {
-    "t": "Firmer",
-    "tone": "neu"
+    "t": "Jump",
+    "tone": "bull"
    },
    "mini": {
     "chart": "c-gold21",
     "block": 0
+   }
+  },
+  {
+   "hero": true,
+   "k": "Edita Morocco stake",
+   "v": "99.02%",
+   "d": "after buying Dislog's 20.35%",
+   "c": "up",
+   "m": "6 Dec · EnterpriseAM",
+   "flag": {
+    "t": "EFID",
+    "tone": "bull"
    }
   },
   {
@@ -194,6 +194,27 @@
    "m": "Thu 3 Dec · Amwal Al Ghad"
   },
   {
+   "k": "Misr Life first-day turnover",
+   "v": "EGP 1.2 bn",
+   "d": "closed at EGP 13.06, +2% on the offer price",
+   "c": "up",
+   "m": "6 Dec · EnterpriseAM"
+  },
+  {
+   "k": "Suez Canal revenue, November",
+   "v": "$780 mn",
+   "d": "+105% y/y; about 8% above October's $724 mn",
+   "c": "up",
+   "m": "3–6 Dec · Amwal Al Ghad; EnterpriseAM"
+  },
+  {
+   "k": "Edita 9M 2026 net income",
+   "v": "EGP 2.4 bn",
+   "d": "+54%; revenue EGP 19.5 bn, +32.6%",
+   "c": "up",
+   "m": "6 Dec · EnterpriseAM"
+  },
+  {
    "k": "Spot gold, Friday",
    "v": "$3,795.15",
    "d": "+1.65% at 20:10 GMT",
@@ -201,39 +222,25 @@
    "m": "4 Dec · Investing.com"
   },
   {
-   "k": "IMF final reviews",
-   "v": "~$2.3 bn",
-   "d": "board meets 11 December; EFF ~$1.5 bn, RSF up to $800 mn",
-   "c": "up",
-   "m": "4 Dec · EnterpriseAM"
-  },
-  {
-   "k": "Suez Canal revenue, November",
-   "v": "$780 mn",
-   "d": "+105% y/y; 1,550 ships",
-   "c": "up",
-   "m": "3 Dec · Amwal Al Ghad"
-  },
-  {
-   "k": "EGP/USD, six-bank average",
-   "v": "53.98",
-   "d": "sell at Thursday midday; buy 53.88",
-   "c": "up",
-   "m": "3 Dec · Amwal Al Ghad"
-  },
-  {
-   "k": "US average hourly earnings",
-   "v": "3.0%",
-   "d": "from 3.2% in October",
+   "k": "US payrolls, November",
+   "v": "-6,000",
+   "d": "against +144,000 in October",
    "c": "dn",
    "m": "4 Dec · Investing.com"
   },
   {
-   "k": "TSMC Arizona investment",
-   "v": "+$100 bn",
-   "d": "new pledge; $365 bn in total, per Trump",
-   "c": "up",
-   "m": "4 Dec · Al Jazeera"
+   "k": "CBE deposit / lending rate",
+   "v": "20% / 21%",
+   "d": "next MPC meeting 17 December",
+   "c": "",
+   "m": "6 Dec · EnterpriseAM"
+  },
+  {
+   "k": "Rooftop solar loans for factories",
+   "v": "14%",
+   "d": "new financing rate, per the cabinet",
+   "c": "",
+   "m": "6 Dec · EnterpriseAM"
   }
  ],
  "chartGroups": [
@@ -259,7 +266,7 @@
    "group": "pulse",
    "title": "EGX30: Thursday's close",
    "sub": "Index points at close",
-   "ref": "s-egypt",
+   "ref": "s-ipo",
    "viz": [
     {
      "type": "bullet",
@@ -270,7 +277,7 @@
      "tone": "bear"
     }
    ],
-   "cap": "Thursday's close is reported; Wednesday's level is derived from Thursday's close and its reported 0.39% fall, so it is approximate.",
+   "cap": "Thursday's close is reported; Wednesday's level is derived from it and the reported 0.39% fall, so it is approximate.",
    "derivedNote": true,
    "source": "Amwal Al Ghad, 3 Dec"
   },
@@ -279,204 +286,193 @@
    "group": "pulse",
    "title": "Who bought and who sold EGX stocks",
    "sub": "Net equity flows by nationality, Thursday 3 Dec",
-   "ref": "s-egypt",
+   "ref": "s-ipo",
    "status": "unverified",
    "viz": [],
-   "cap": "Amwal Al Ghad gives a breakdown, but no second source could be opened today to cross-check it, so the chart is left empty."
-  },
-  {
-   "id": "c-jobs",
-   "group": "context",
-   "title": "US payrolls: November against October",
-   "sub": "Change in jobs, thousands",
-   "ref": "s-us",
-   "viz": [
-    {
-     "type": "hbar",
-     "max": 150,
-     "items": [
-      {
-       "l": "October (as cited)",
-       "v": 144,
-       "display": "+144k",
-       "kind": "ref"
-      },
-      {
-       "l": "November",
-       "v": -6,
-       "display": "-6k",
-       "kind": "bear"
-      }
-     ]
-    }
-   ],
-   "cap": "Both figures are reported by Investing.com and Al Jazeera; Al Jazeera says October was revised down to 144,000 from 165,000.",
-   "source": "Investing.com; Al Jazeera, 4 Dec"
+   "cap": "Sources disagree on direction: Amwal Al Ghad shows foreigners as net buyers, while EnterpriseAM says local investors were the only net buyers. The chart is left empty."
   },
   {
    "id": "c-gold21",
    "group": "pulse",
-   "title": "21K gold in Egypt: Friday against the previous price",
+   "title": "21K gold in Egypt: Sunday against the previous price",
    "sub": "EGP per gram, sell",
-   "ref": "s-us",
+   "ref": "s-oil",
    "viz": [
     {
      "type": "bullet",
-     "v": 5785,
-     "display": "EGP 5,785",
-     "ref": 5770,
-     "refLabel": "Previous EGP 5,770 (derived)",
+     "v": 5920,
+     "display": "EGP 5,920",
+     "ref": 5860,
+     "refLabel": "Previous EGP 5,860 (derived)",
      "tone": "bull"
     }
    ],
-   "cap": "The previous price is derived from Banky's reported rise of EGP 15. Prices are before workmanship.",
+   "cap": "The previous price is derived from Banky's reported rise of EGP 60. Prices are before workmanship.",
    "derivedNote": true,
-   "source": "Banky, 4 Dec"
+   "source": "Banky, 6 Dec"
+  },
+  {
+   "id": "c-suez",
+   "group": "context",
+   "title": "Suez Canal revenue: November against October",
+   "sub": "US dollars, mn",
+   "ref": "s-ipo",
+   "viz": [
+    {
+     "type": "bullet",
+     "v": 780,
+     "display": "$780 mn",
+     "ref": 724,
+     "refLabel": "Oct $724 mn",
+     "tone": "bull"
+    }
+   ],
+   "cap": "November revenue is up 105% on a year earlier, when it was $380 mn.",
+   "source": "Amwal Al Ghad, 3 Dec; EnterpriseAM, 6 Dec"
   },
   {
    "id": "c-brent",
    "group": "macro",
-   "title": "Brent on Friday afternoon against the previous level",
-   "sub": "US dollars per barrel, February contract",
-   "ref": "s-gulf",
+   "title": "Brent at Friday's settlement against the previous settlement",
+   "sub": "US dollars per barrel",
+   "ref": "s-oil",
    "viz": [
     {
      "type": "bullet",
-     "v": 91.48,
-     "display": "$91.48",
+     "v": 91.63,
+     "display": "$91.63",
      "ref": 92.94,
      "refLabel": "Previous $92.94 (derived)",
      "tone": "neu"
     }
    ],
-   "cap": "The previous level is derived from Friday's price and its reported $1.46 fall. The budget's oil assumption is not re-verified today.",
+   "cap": "The previous settlement is derived from Friday's price and its reported $1.31 fall. The budget's oil assumption is not re-verified today.",
    "derivedNote": true,
-   "source": "Investing.com, 4 Dec"
+   "source": "Reuters via Investing.com, 4 Dec"
   },
   {
    "id": "c-rates",
    "group": "macro",
-   "title": "Egypt's policy rates against bills and inflation",
-   "sub": "Per cent, latest",
-   "ref": "s-egypt",
-   "status": "unverified",
-   "viz": [],
-   "cap": "No source opened today restates the CBE's policy rates or a new T-bill auction; the chart is left empty until they are re-verified."
-  },
-  {
-   "id": "c-res",
-   "group": "macro",
-   "title": "Long-term Arab deposits at the CBE",
-   "sub": "US dollars, bn",
-   "ref": "s-egypt",
+   "title": "CBE policy rates",
+   "sub": "Per cent",
+   "ref": "s-ipo",
    "viz": [
     {
      "type": "hbar",
-     "max": 16,
+     "max": 25,
      "items": [
       {
-       "l": "Long-term Arab deposits at the CBE",
-       "v": 14.3,
-       "display": "~$14.3 bn",
+       "l": "CBE overnight lending rate",
+       "v": 21,
+       "display": "21%",
+       "kind": "ref"
+      },
+      {
+       "l": "CBE overnight deposit rate",
+       "v": 20,
+       "display": "20%",
        "kind": "hl"
       },
       {
-       "l": "Of which Saudi",
-       "v": 10.3,
-       "display": "~$10.3 bn",
-       "kind": "ref"
-      },
-      {
-       "l": "Of which Kuwait",
-       "v": 4,
-       "display": "$4 bn",
-       "kind": "ref"
+       "l": "Rooftop solar loans for factories",
+       "v": 14,
+       "display": "14%"
       }
      ]
     }
    ],
-   "cap": "Long-term Arab deposits rise by $5 bn after Saudi deposits are reclassified, per CBE external position data. Net international reserves are not re-verified today.",
-   "source": "Amwal Al Ghad, 3 Dec"
+   "cap": "Policy rates from EnterpriseAM's markets table; the solar rate is the new subsidised financing rate. The latest T-bill yield and inflation print are not re-verified today.",
+   "source": "EnterpriseAM, 6 Dec"
+  },
+  {
+   "id": "c-res",
+   "group": "macro",
+   "title": "Net international reserves",
+   "sub": "US dollars, bn",
+   "ref": "s-ipo",
+   "status": "unverified",
+   "viz": [],
+   "cap": "No current reserves figure could be confirmed today; Amwal Al Ghad's deposit figures do not reconcile, so the chart is left empty."
   }
  ],
  "board": {
   "bull": [
    {
-    "n": "Raya Holding",
-    "drv": "$145 mn GPX deal",
-    "r": "Its data-centre arm moves to buy all of GPX Egypt.",
+    "n": "Edita Food Industries",
+    "drv": "99% of Moroccan arm",
+    "r": "It takes full control of its Moroccan business, which adds a third line by 1Q 2027.",
     "c": "Medium",
-    "ref": "s-egypt"
+    "ref": "s-companies"
    },
    {
-    "n": "Banks (sector)",
-    "drv": "IMF ~$2.3 bn; Suez $780 mn",
-    "r": "Dollar inflows ease FX pressure.",
-    "c": "Medium",
-    "ref": "s-egypt"
-   },
-   {
-    "n": "Gold-linked retailers (sector)",
-    "drv": "Spot +1.65%",
-    "r": "Gold rebounds as US jobs fall.",
+    "n": "EFG Holding",
+    "drv": "IPO window",
+    "r": "More state listings would feed its brokerage and banking arms.",
     "c": "Low",
-    "ref": "s-us"
+    "ref": "s-ipo"
+   },
+   {
+    "n": "Beltone Holding",
+    "drv": "Short-selling licence",
+    "r": "The FRA clears it to short sell ahead of the EGX launch.",
+    "c": "Low",
+    "ref": "s-ipo"
    }
   ],
   "bear": [
    {
-    "n": "Fawry",
-    "drv": "Global tech selloff",
-    "r": "Tech and fintech names often follow global risk mood.",
+    "n": "Shipping and logistics (sector)",
+    "drv": "Hormuz fires",
+    "r": "Tanker strikes raise freight and insurance costs.",
+    "c": "Medium",
+    "ref": "s-gulf"
+   },
+   {
+    "n": "Tourism (sector)",
+    "drv": "Saudi-Houthi war",
+    "r": "Threats to Saudi airspace and cities may weigh on regional travel.",
     "c": "Low",
-    "ref": "s-us"
+    "ref": "s-gulf"
    },
    {
     "n": "Alexandria Mineral Oils",
-    "drv": "Brent -1.57%",
-    "r": "Lower oil weighs on the refiner's outlook.",
+    "drv": "Brent -4% on the week",
+    "r": "Lower oil weighs on the refiner's margins outlook.",
     "c": "Low",
-    "ref": "s-gulf"
-   },
-   {
-    "n": "Shipping and logistics (sector)",
-    "drv": "Hormuz incidents",
-    "r": "A US jet crash and Houthi strikes keep Gulf risk high.",
-    "c": "Medium",
-    "ref": "s-gulf"
+    "ref": "s-oil"
    }
   ]
  },
  "chains": [
   {
-   "t": "US jobs to Egyptian assets",
+   "t": "Gulf shipping attacks to Egypt",
+   "steps": [
+    "tankers burn near Hormuz",
+    "the Houthis threaten Saudi targets",
+    "freight and insurance costs rise",
+    "Suez traffic and Gulf investment face risk"
+   ],
+   "so": "Bearish for shipping and Gulf-linked sentiment."
+  },
+  {
+   "t": "IMF exit to the IPO window",
+   "steps": [
+    "the IMF programme ends on 15 December",
+    "the state is about $140 mn short of its sale target",
+    "new privatisation plans are due",
+    "more listings would deepen the EGX"
+   ],
+   "so": "Bullish for brokers if sales continue."
+  },
+  {
+   "t": "Weak US jobs to gold",
    "steps": [
     "US payrolls fall 6,000",
-    "the Fed is still expected to hike next week",
-    "US yields and the dollar stay high",
-    "emerging-market inflows stay cautious"
+    "safe-haven demand returns",
+    "spot gold rises 1.65% on Friday",
+    "21K gold in Egypt rises 1.02% on Sunday"
    ],
-   "so": "Bearish for carry flows into Egyptian debt; neutral for the EGX."
-  },
-  {
-   "t": "IMF sign-off to the pound",
-   "steps": [
-    "the IMF board meets on 11 December",
-    "up to about $2.3 bn is released",
-    "reserves rise",
-    "pressure on the pound eases"
-   ],
-   "so": "Bullish for banks."
-  },
-  {
-   "t": "Oil surplus to Egypt's import bill",
-   "steps": [
-    "forecasters see a supply surplus next year",
-    "Brent falls 1.57% on Friday",
-    "Egypt's fuel import costs ease",
-    "budget pressure eases"
-   ],
-   "so": "Mildly bullish for fuel-intensive sectors; bearish for refiners."
+   "so": "Supportive for gold savers; neutral for the EGX."
   }
  ],
  "categories": [
@@ -491,69 +487,88 @@
  ],
  "stories": [
   {
-   "id": "s-us",
-   "cat": "Global",
-   "imp": "Bearish",
-   "key": {
-    "v": "-6,000",
-    "l": "US jobs in November"
-   },
-   "h": "US payrolls fall unexpectedly as an AI selloff hits Wall Street",
-   "src": "Investing.com; Al Jazeera",
-   "url": "https://www.investing.com/news/economic-indicators/us-payrolls-unexpectedly-drop-in-november-5067412",
-   "date": "4 Dec 2026",
-   "what": "US employers cut 6,000 jobs in November against forecasts of gains, while unemployment eases to 4.0% from 4.1% and wage growth slows to 3.0% from 3.2%. September and October are revised lower. CME FedWatch still shows a 92.9% chance of a quarter-point hike to 4% to 4.25% on 9 December, says Al Jazeera. Wall Street falls on Friday as Nvidia leads a tech selloff after reports that OpenAI missed revenue targets, while spot gold rises 1.65% to $3,795.15.",
-   "why": "The Fed is fighting inflation even as hiring stalls.",
-   "aff": "Global risk appetite, the dollar, gold and emerging-market flows.",
-   "eg": "Higher US rates keep pressure on foreign demand for Egyptian debt.",
-   "egx": "Bearish for risk sentiment at Sunday's open.",
-   "names": "Fawry, EFG Holding (sentiment-sensitive)."
-  },
-  {
-   "id": "s-egypt",
-   "cat": "Egypt Economy",
-   "imp": "Bullish",
-   "key": {
-    "v": "$145 mn",
-    "l": "Raya Data Center's offer for GPX Egypt"
-   },
-   "h": "Raya moves to buy GPX Egypt; IMF board meets on 11 December",
-   "src": "EnterpriseAM; Amwal Al Ghad",
-   "url": "https://enterpriseam.com/egypt/2026/12/04/private-money-new-rules-and-the-end-of-the-imf-program/",
-   "date": "3–4 Dec 2026",
-   "what": "Raya's board gives preliminary approval for Raya Data Center to buy 100% of GPX Egypt for $145 mn. The IMF board meets on 11 December, four days before the programme expires, to approve the final EFF review (about $1.5 bn) and the third RSF review (up to $800 mn), taking total disbursements to about $9.6 bn. Suez Canal revenue rises 105% to $780 mn in November, and the Sovereign Fund of Egypt names Amr Abol-Enein as CEO from 13 December. The EGX30 closed Thursday 0.39% lower at 50,909.88.",
-   "why": "Demand for data centres grows, and the IMF programme reaches its end.",
-   "aff": "Raya, data-centre operators, banks and the pound.",
-   "eg": "IMF money and canal income support reserves.",
-   "egx": "Bullish for Raya Holding and banks.",
-   "names": "Raya Holding (bullish); Commercial International Bank (bullish)."
-  },
-  {
    "id": "s-gulf",
    "cat": "Middle East",
    "imp": "Bearish",
    "key": {
-    "v": "3",
-    "l": "nights in a row the Houthis target Riyadh"
+    "v": "5",
+    "l": "tankers on fire near Hormuz, per the IRGC"
    },
-   "h": "US F-16 crashes near Hormuz; Houthis target Riyadh again; oil slides on surplus forecasts",
-   "src": "Al Jazeera; Investing.com",
-   "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape",
-   "date": "4–5 Dec 2026",
-   "what": "A US F-16 enforcing the naval blockade of Iran crashes near the Strait of Hormuz; the pilot is rescued off Oman and the cause is under investigation. Saudi air defences intercept a Houthi ballistic missile and a drone aimed at Riyadh, the third night of attacks. Iran hosts an Economic Cooperation Organization summit in Tehran, and Pakistan's prime minister calls for new US-Iran talks. February Brent falls 1.57% to $91.48 on Friday on forecasts of a supply surplus next year.",
-   "why": "The US blockade of Iran and the Saudi-Houthi war continue.",
-   "aff": "Gulf shipping, insurance and oil.",
-   "eg": "Gulf risk threatens remittances and Suez traffic, while cheaper oil eases imports.",
-   "egx": "Bearish for shipping and logistics.",
-   "names": "Shipping and logistics (sector); Alexandria Mineral Oils (bearish)."
+   "h": "Tankers burn near Hormuz as the Houthis threaten Aramco; regional ministers urge diplomacy",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+   "date": "5–6 Dec 2026",
+   "what": "Iran's IRGC navy says five tankers caught fire in the eastern Strait of Hormuz on Saturday after switching off their trackers; UKMTO reports four incidents off the UAE, including a tanker hit by a projectile 18 nautical miles east of Fujairah. The Houthis hit a pier in Saudi Arabia's Farasan Islands and threaten Aramco's headquarters if Sanaa is attacked, and the Saudi-led coalition promises a decisive response. Foreign ministers of Saudi Arabia, Iran, Egypt, Qatar, Turkiye and Pakistan meet in Doha and call for more diplomacy. In Israel, Gadi Eisenkot's mandate to form a government expires on Sunday at midnight.",
+   "why": "The US blockade of Iran and the Saudi-Houthi war escalate together.",
+   "aff": "Gulf shipping, oil flows, insurance and Saudi assets.",
+   "eg": "Higher shipping risk and a wider Gulf war threaten Suez income and Gulf investment.",
+   "egx": "Bearish for shipping and tourism.",
+   "names": "Shipping and logistics (sector); tourism (sector)."
+  },
+  {
+   "id": "s-ipo",
+   "cat": "EGX Market",
+   "imp": "Bullish",
+   "key": {
+    "v": "~$140 mn",
+    "l": "left to reach the IMF asset-sale target"
+   },
+   "h": "Misr Life brings the state close to its IMF sale target; FRA clears short selling",
+   "src": "EnterpriseAM; Amwal Al Ghad",
+   "url": "https://enterpriseam.com/egypt/2026/12/06/misr-life-ends-its-first-day-up-2-as-the-govt-edges-closer-to-its-imf-asset-sale-target/",
+   "date": "3–6 Dec 2026",
+   "what": "Misr Life closes its first session at EGP 13.06, 2% above the offer price, on turnover of EGP 1.2 bn; EnterpriseAM says the EGP 9.6 bn sale leaves the state about $140 mn short of its roughly $1.5 bn IMF asset-sale target before the programme ends on 15 December. The FRA clears Halan, Beltone and Arab African International Securities to short sell ahead of the EGX's December launch of the service. The EGX30 fell 0.39% to 50,909.88 on Thursday on EGP 9.1 bn of turnover. Suez Canal revenue reaches $780 mn in November, about 8% above October.",
+   "why": "The state is racing to meet its IMF commitments and deepen the market.",
+   "aff": "Brokers, the EGX's liquidity and the state's divestment plan.",
+   "eg": "Keeping the IPO window open after the IMF exit depends on new privatisation plans.",
+   "egx": "Bullish for brokers and market depth.",
+   "names": "EFG Holding, Beltone Holding (bullish)."
+  },
+  {
+   "id": "s-companies",
+   "cat": "Sectors & Companies",
+   "imp": "Bullish",
+   "key": {
+    "v": "99.02%",
+    "l": "Edita's stake in its Moroccan arm"
+   },
+   "h": "Edita buys out Dislog in Morocco; factories get cheaper solar loans",
+   "src": "EnterpriseAM",
+   "url": "https://enterpriseam.com/egypt/2026/12/06/edita-buys-out-partner-dislog-group-to-own-over-99-of-its-moroccan-arm/",
+   "date": "6 Dec 2026",
+   "what": "Edita raises its stake in its Moroccan arm to 99.02% by buying Dislog Group's 20.35% stake, at an undisclosed price, and plans a third production line there by 1Q 2027. Edita's net income rose 54% to EGP 2.4 bn in the first nine months of 2026 on revenue of EGP 19.5 bn. Factories can now borrow for rooftop solar at 14%.",
+   "why": "Companies are building dollar-earning and export businesses.",
+   "aff": "Food exporters and industry.",
+   "eg": "More export capacity supports FX earnings, and cheaper solar cuts factory energy costs.",
+   "egx": "Bullish for Edita.",
+   "names": "Edita Food Industries (bullish)."
+  },
+  {
+   "id": "s-oil",
+   "cat": "Commodities",
+   "imp": "Neutral",
+   "key": {
+    "v": "-4%",
+    "l": "Brent's weekly change (about)"
+   },
+   "h": "Oil ends the week about 4% lower as US jobs fall; gold rebounds",
+   "src": "Reuters via Investing.com; Investing.com; EnterpriseAM",
+   "url": "https://www.investing.com/news/commodities-news/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions-5065931",
+   "date": "4–6 Dec 2026",
+   "what": "Brent settles $1.31 lower at $91.63 on Friday, down about 4% on the week, as US jobs fall and crude stocks build; WTI ends at $83.15. Spot gold rises 1.65% to $3,795.15 as US payrolls drop 6,000. The Fed announces its decision on Wednesday, with futures favouring a quarter-point hike, and US inflation data follow on Thursday. Fitch turns neutral on Gulf banks for 2027 but assumes oil at $70 a barrel and needs de-escalation.",
+   "why": "Supply growth and a weaker US economy outweigh Gulf disruption.",
+   "aff": "Egypt's fuel bill, gold prices and Gulf banks.",
+   "eg": "Lower oil eases imports; higher gold lifts local jewellery prices.",
+   "egx": "Neutral; bearish for refiners.",
+   "names": "Alexandria Mineral Oils (bearish)."
   }
  ],
  "week": [
   {
    "date": "Sun 6 Dec",
    "iso": "2026-12-06",
-   "event": "EGX opens after the US jobs miss and Friday's Wall Street selloff",
-   "why": "A test of risk appetite."
+   "event": "Eisenkot's mandate to form an Israeli government expires at midnight",
+   "why": "Israel's political path affects Gaza and regional risk."
   },
   {
    "date": "Wed 9 Dec",
@@ -562,16 +577,10 @@
    "why": "Markets largely price a quarter-point hike; a hike would squeeze the carry on Egyptian bills further."
   },
   {
-   "date": "Fri 11 Dec",
-   "iso": "2026-12-11",
-   "event": "IMF board considers Egypt's final EFF and RSF reviews",
-   "why": "About $1.5 bn and up to $800 mn could be released."
-  },
-  {
-   "date": "Sun 13 Dec",
-   "iso": "2026-12-13",
-   "event": "Amr Abol-Enein starts as CEO of the Sovereign Fund of Egypt",
-   "why": "The fund drives state asset sales."
+   "date": "Thu 10 Dec",
+   "iso": "2026-12-10",
+   "event": "US November inflation data",
+   "why": "Comes a day after the Fed decision."
   },
   {
    "date": "Tue 15 Dec",
@@ -594,59 +603,49 @@
  ],
  "sources": [
   [
-   "Investing.com, US payrolls unexpectedly drop in November",
-   "https://www.investing.com/news/economic-indicators/us-payrolls-unexpectedly-drop-in-november-5067412",
-   "4 Dec 2026"
-  ],
-  [
-   "Al Jazeera, US job market shrinks unexpectedly as economy loses 6,000 jobs",
-   "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs",
-   "4 Dec 2026"
-  ],
-  [
-   "Investing.com, US stocks lower at close of trade",
-   "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-078-5068080",
-   "4 Dec 2026"
-  ],
-  [
-   "Investing.com, AI spending doubts hammer Wall Street as Nvidia leads tech selloff",
-   "https://www.investing.com/news/stock-market-news/us-stock-futures-flat-amid-cybersecurity-rate-hike-risks-payrolls-awaited-5065957",
-   "4 Dec 2026"
-  ],
-  [
-   "Investing.com, Gold rebounds after U.S. jobs data shows unexpected employment decline",
-   "https://www.investing.com/news/commodities-news/gold-holds-weekly-advance-as-crypto-selloff-revives-safehaven-demand-5065990",
-   "4 Dec 2026"
-  ],
-  [
-   "Investing.com, Oil extends drop as oil supply forecasts overshadow Middle East tensions",
-   "https://www.investing.com/news/commodities-news/oil-set-for-strongest-weekly-gain-since-october-as-hormuz-tensions-persist-5066012",
-   "4 Dec 2026"
-  ],
-  [
-   "Al Jazeera, Trump says pilot of F-16 jet downed near Strait of Hormuz in good shape",
-   "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape",
+   "Al Jazeera, Five oil tankers catch fire in Strait of Hormuz, Iran says",
+   "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
    "5 Dec 2026"
   ],
   [
-   "Al Jazeera, Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
-   "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night",
+   "Al Jazeera, Saudi-led coalition launches response as Houthis threaten Riyadh",
+   "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition",
    "5 Dec 2026"
   ],
   [
-   "Al Jazeera, Iran seeks collective cooperation as it hosts ECO summit months into war",
-   "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war",
-   "4 Dec 2026"
+   "Al Jazeera, Iran war live: Saudi, Iran and four regional powers meet in Doha",
+   "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut",
+   "6 Dec 2026"
   ],
   [
-   "Al Jazeera, Trump joins TSMC groundbreaking for Arizona chip campus",
-   "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus",
-   "4 Dec 2026"
+   "Al Jazeera, As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+   "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war",
+   "5 Dec 2026"
   ],
   [
-   "EnterpriseAM, Private money, new rules, and the end of the IMF program",
-   "https://enterpriseam.com/egypt/2026/12/04/private-money-new-rules-and-the-end-of-the-imf-program/",
-   "4 Dec 2026"
+   "Al Jazeera, December 6 deadline looms for Israel's government",
+   "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand",
+   "5 Dec 2026"
+  ],
+  [
+   "EnterpriseAM, Misr Life ends its first day up 2% as the gov't edges closer to its IMF asset-sale target",
+   "https://enterpriseam.com/egypt/2026/12/06/misr-life-ends-its-first-day-up-2-as-the-govt-edges-closer-to-its-imf-asset-sale-target/",
+   "6 Dec 2026"
+  ],
+  [
+   "EnterpriseAM, Edita buys out partner Dislog Group to own over 99% of its Moroccan arm",
+   "https://enterpriseam.com/egypt/2026/12/06/edita-buys-out-partner-dislog-group-to-own-over-99-of-its-moroccan-arm/",
+   "6 Dec 2026"
+  ],
+  [
+   "EnterpriseAM, Fitch turns neutral on Gulf banks for 2027",
+   "https://enterpriseam.com/egypt/2026/12/06/fitch-turns-neutral-on-gulf-banks-for-2027-on-a-recovery-that-needs-de-escalation/",
+   "6 Dec 2026"
+  ],
+  [
+   "EnterpriseAM, AM edition, 6 December 2026",
+   "https://enterpriseam.com/egypt/am-edition/",
+   "6 Dec 2026"
   ],
   [
    "Amwal Al Ghad, EGX closes in red area on 3 December",
@@ -664,19 +663,24 @@
    "3 Dec 2026"
   ],
   [
-   "Amwal Al Ghad, Egypt's sovereign wealth fund appoints Amr Abol-Enein as CEO",
-   "https://en.amwalalghad.com/egypts-sovereign-wealth-fund-appoints-amr-abol-enein-as-ceo/",
-   "3 Dec 2026"
+   "Investing.com (Reuters), Oil falls after US employment declines, crude inventories build",
+   "https://www.investing.com/news/commodities-news/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions-5065931",
+   "4 Dec 2026"
   ],
   [
-   "Amwal Al Ghad, Egyptian pound at 53.88/53.98 against dollar at Thursday's midday",
-   "https://en.amwalalghad.com/egyptian-pound-at-53-88-53-98-against-dollar-at-thursdays-midday-03-dec-2026/",
-   "3 Dec 2026"
+   "Investing.com, Gold rebounds after U.S. jobs data shows unexpected employment decline",
+   "https://www.investing.com/news/commodities-news/gold-holds-weekly-advance-as-crypto-selloff-revives-safehaven-demand-5065990",
+   "4 Dec 2026"
+  ],
+  [
+   "Investing.com, Stocks to watch in the week ahead: December 7-11, 2026",
+   "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-711-2026-5069001",
+   "5 Dec 2026"
   ],
   [
    "Banky, Gold prices today in Egypt",
    "https://www.bankygate.com/en/gold",
-   "4 Dec 2026"
+   "6 Dec 2026"
   ],
   [
    "StockAnalysis.com, EGX price history pages for the 21 stocks in the EGX table",
@@ -1091,40 +1095,40 @@
     "url": "https://stockanalysis.com/quote/egx/EFID/history/"
    }
   ],
-  "note": "Closes and one-day changes are as reported by StockAnalysis.com (delayed EGX data), opened on Saturday 5 December; Emaar Misr shows no change on Thursday. The 5-session change compares Thursday 3 December with Thursday 26 November and is derived. Index closes are from Amwal Al Ghad's 3 December report. 5-session index changes are not shown.",
-  "source": "StockAnalysis.com price history pages, opened 5 Dec; Amwal Al Ghad, 3 Dec"
+  "note": "Closes and one-day changes are as reported by StockAnalysis.com (delayed EGX data), opened on Sunday 6 December; Emaar Misr shows no change on Thursday. The 5-session change compares Thursday 3 December with Thursday 26 November and is derived. Index closes are from Amwal Al Ghad's 3 December report. 5-session index changes are not shown.",
+  "source": "StockAnalysis.com price history pages, opened 6 Dec; Amwal Al Ghad, 3 Dec"
  },
  "gold": {
-  "asOf": "Fri 4 Dec 2026",
-  "iso": "2026-12-04",
+  "asOf": "Sun 6 Dec 2026",
+  "iso": "2026-12-06",
   "source": "Banky",
   "url": "https://www.bankygate.com/en/gold",
-  "ounceUsd": 3655.24,
+  "ounceUsd": 3790.45,
   "note": "jewellers' indicative sell prices, before workmanship",
   "items": [
    {
     "k": "24K",
-    "unit": "per gram (buy 6,555)",
-    "v": 6610,
-    "d": 0.23
+    "unit": "per gram (buy 6,720)",
+    "v": 6765,
+    "d": 1.05
    },
    {
     "k": "21K",
-    "unit": "per gram (buy 5,735)",
-    "v": 5785,
-    "d": 0.26
+    "unit": "per gram (buy 5,880)",
+    "v": 5920,
+    "d": 1.02
    },
    {
     "k": "18K",
-    "unit": "per gram (buy 4,915)",
-    "v": 4960,
-    "d": 0.3
+    "unit": "per gram (buy 5,040)",
+    "v": 5075,
+    "d": 1.0
    },
    {
     "k": "Gold pound",
-    "unit": "8 grams of 21K (buy 45,880)",
-    "v": 46280,
-    "d": 0.26
+    "unit": "8 grams of 21K (buy 47,040)",
+    "v": 47360,
+    "d": 1.02
    }
   ]
  }
