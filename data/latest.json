@@ -1,24 +1,33 @@
 {
  "edition": {
-  "date": "Monday, 7 December 2026",
-  "iso": "2026-12-07",
+  "date": "Tuesday, 8 December 2026",
+  "iso": "2026-12-08",
   "place": "Cairo",
   "preparedFor": "Prepared for Abdelrahman · EGP base",
-  "cutoffBadge": "Latest EGX close: Sun 6 Dec",
+  "cutoffBadge": "Latest EGX close: Mon 7 Dec",
   "update": {
    "stage": "Pre-open",
    "n": 1,
-   "at": "09:21",
-   "ts": "2026-12-07T09:21:23+02:00"
+   "at": "09:20",
+   "ts": "2026-12-08T09:20:49+02:00"
   }
  },
  "notes": {
-  "cutoff": "Data cut-off: the latest EGX close is Sunday 6 December (EGX30 50,810.82); Monday's session has not opened. Brent, spot gold and Asian stocks are Monday-morning prices. Gold prices in EGP are Banky's Monday board. Bullish and bearish tags are directional reads of the news, not trade recommendations.",
-  "unverified": "Not verified and therefore left out: Sunday's investor flows by nationality, because Amwal Al Ghad's figures show all three groups as net sellers, which cannot be right, and EnterpriseAM names only regional investors as net sellers; Nvidia's Friday fall (more than 11% in one Investing.com article, 7.8% in another); Taiwan's exact fall on Monday (more than 5% in the text, 4.71% in the page's price panel); the CBE's dollar rate and policy rates, which appear only in an undated markets table; Sunday's advancing and declining stocks.",
-  "sourcesFoot": "All 21 StockAnalysis pages opened on Monday morning and show Sunday 6 December as the latest session.",
+  "cutoff": "Data cut-off: the latest EGX close is Monday 7 December (EGX30 51,325.31); Tuesday's session has not opened. Brent and spot gold are Tuesday-morning prices; Wall Street is Monday's close. Gold prices in EGP are Banky's Tuesday board. Bullish and bearish tags are directional reads of the news, not trade recommendations.",
+  "unverified": "Not verified and therefore left out: Monday's investor flows by nationality, because Amwal Al Ghad shows Egyptians as net buyers and foreigners as net sellers while EnterpriseAM says local investors were the sole net sellers; EnterpriseAM's year-to-date gain, given as 22.3% at end-November and 22.7% after Monday's 1% rise, which do not reconcile; the number of Houthi sites struck in Yemen, seen only in a headline; Monday's advancing and declining stocks; a fresh EGP/USD bank rate.",
+  "sourcesFoot": "All 21 StockAnalysis pages opened on Tuesday morning and show Monday 7 December as the latest session.",
   "previous": "Nothing new today."
  },
  "previous": [
+  {
+   "date": "Monday, 7 December 2026",
+   "items": [
+    "The Fed is widely expected to raise rates by a quarter point on Wednesday to 4% to 4.25%, despite weak US jobs and Trump's call for a giant cut → a higher US rate keeps the dollar firm and pressure on emerging-market flows into Egypt.",
+    "Qalaa's board approves a study valuing Arab Refining Company at about $1.6 bn as it buys QatarEnergy's stake → a valuation well above book value signals upside in Qalaa's refining assets.",
+    "Gadi Eisenkot says he has formed an emergency government to end Netanyahu's rule, but has only 46 votes of the 61 needed → a change in Israel's leadership could shift Gaza policy and regional risk.",
+    "A Houthi drone hits Riyadh's Faisaliah Tower and oil rises 1.5% on tanker attacks around Hormuz → Gulf risk stays high, keeping pressure on shipping and Egypt's fuel bill."
+   ]
+  },
   {
    "date": "Sunday, 6 December 2026",
    "items": [
@@ -54,50 +63,41 @@
     "EU lawmakers agree to extend the carbon border levy to 417 steel- and aluminium-heavy products from 2028 → Egyptian metal exporters to Europe face higher costs and reporting burdens.",
     "Houthi missile debris hits a Riyadh office tower, wounding four including two Egyptians, as Iran threatens regional energy hubs → the widening Gulf war keeps oil, shipping and Suez risks high."
    ]
-  },
-  {
-   "date": "Wednesday, 2 December 2026",
-   "items": [
-    "Misr Life starts trading on the EGX on Thursday at EGP 12.80, with a 40% price band on day one and a stabilisation buy order until 3 January → the EGP 9.6 bn sale is the year's biggest test of retail demand and adds about $170 mn to the state's divestment tally.",
-    "The IMF board meets on 11 December on Egypt's final EFF review and third RSF review, with up to about $2.3 bn on the table → approval would close the programme with total disbursements of about $9.6 bn.",
-    "President El Sisi signs a new Competition Law letting the regulator fine companies up to 10% of annual turnover → deals above EGP 2.5 bn in Egypt will need approval before closing from 1 March.",
-    "Iran threatens Gulf oil exports as three tankers hit mines leaving the Strait of Hormuz and Trump says he is not seeking a deal → the threat keeps shipping and energy risk high for the region and the Suez Canal."
-   ]
   }
  ],
  "top": [
   {
-   "what": "The Fed is widely expected to raise rates by a quarter point on Wednesday to 4% to 4.25%, despite weak US jobs and Trump's call for a giant cut",
-   "why": "a higher US rate keeps the dollar firm and pressure on emerging-market flows into Egypt.",
-   "ref": "s-fed"
+   "what": "A busy week: the Fed is expected to hike to 4% to 4.25% on Wednesday, US inflation follows Thursday, the IMF board meets Friday on up to $2.3 bn, and the CBE meets on 17 December",
+   "why": "the outcome sets the tone for the pound, Egyptian debt and the EGX into year-end.",
+   "ref": "s-week"
   },
   {
-   "what": "Qalaa's board approves a study valuing Arab Refining Company at about $1.6 bn as it buys QatarEnergy's stake",
-   "why": "a valuation well above book value signals upside in Qalaa's refining assets.",
-   "ref": "s-deals"
+   "what": "The EGX30 rises 1.01% to 51,325.31 on Monday, led by Orascom Construction, Beltone and TMG",
+   "why": "the index rebounds after three falls, though turnover stays 27.9% below average.",
+   "ref": "s-egx"
   },
   {
-   "what": "Gadi Eisenkot says he has formed an emergency government to end Netanyahu's rule, but has only 46 votes of the 61 needed",
-   "why": "a change in Israel's leadership could shift Gaza policy and regional risk.",
-   "ref": "s-region"
+   "what": "Egypt's trade deficit widens 42% to $5.3 bn in September as imports rise 21.2%",
+   "why": "a wider gap keeps pressure on the pound despite stronger Suez and export income.",
+   "ref": "s-econ"
   },
   {
-   "what": "A Houthi drone hits Riyadh's Faisaliah Tower and oil rises 1.5% on tanker attacks around Hormuz",
-   "why": "Gulf risk stays high, keeping pressure on shipping and Egypt's fuel bill.",
-   "ref": "s-region"
+   "what": "A court rejects EGP 1 bn of customs claims on a multinational's royalties, and a decree makes Mostakbal Misr pay part of its surplus to the Treasury",
+   "why": "the ruling could cut costs for multinationals that make goods in Egypt.",
+   "ref": "s-reg"
   }
  ],
  "kpis": [
   {
    "hero": true,
    "k": "EGX30 close",
-   "v": "50,810.82",
-   "d": "-0.19% on Sunday; turnover EGP 6.1 bn",
-   "c": "dn",
-   "m": "Sun 6 Dec · Amwal Al Ghad; EnterpriseAM",
+   "v": "51,325.31",
+   "d": "+1.01% on Monday; turnover EGP 7.7 bn",
+   "c": "up",
+   "m": "Mon 7 Dec · Amwal Al Ghad; EnterpriseAM",
    "flag": {
-    "t": "Third fall",
-    "tone": "bear"
+    "t": "Rebound",
+    "tone": "bull"
    },
    "mini": {
     "chart": "c-egx30",
@@ -106,41 +106,49 @@
   },
   {
    "hero": true,
-   "k": "US fed funds range",
-   "v": "3.75–4.00%",
-   "d": "25 bp hike widely expected on 9 December",
+   "k": "Expected Fed range after Wednesday",
+   "v": "4.00–4.25%",
+   "d": "25 bp hike, per a Reuters poll of 93 economists",
    "c": "up",
-   "m": "6–7 Dec · Al Jazeera; Investing.com",
+   "m": "8 Dec · EnterpriseAM",
    "flag": {
     "t": "Fed Wednesday",
     "tone": "bear"
-   },
-   "mini": {
-    "chart": "c-rates",
-    "block": 0
    }
   },
   {
    "hero": true,
-   "k": "Arab Refining Company fair value",
-   "v": "~$1.6 bn",
-   "d": "against ~$1 bn book value",
-   "c": "up",
-   "m": "7 Dec · EnterpriseAM",
+   "k": "Egypt trade deficit, September",
+   "v": "$5.3 bn",
+   "d": "+42% y/y; imports +21.2% to $10.6 bn",
+   "c": "dn",
+   "m": "7 Dec · Amwal Al Ghad (CAPMAS)",
    "flag": {
-    "t": "Qalaa",
+    "t": "FX pressure",
+    "tone": "bear"
+   }
+  },
+  {
+   "hero": true,
+   "k": "IMF board, Friday",
+   "v": "up to $2.3 bn",
+   "d": "final reviews; programme ends 15 December",
+   "c": "up",
+   "m": "8 Dec · EnterpriseAM",
+   "flag": {
+    "t": "Inflow",
     "tone": "bull"
    }
   },
   {
    "hero": true,
-   "k": "Brent, Monday in Asia",
-   "v": "$93.05",
-   "d": "+$1.42 (+1.55%) at 05:13 GMT",
-   "c": "up",
-   "m": "7 Dec · Reuters via Investing.com",
+   "k": "Brent, Tuesday in Asia",
+   "v": "$89.83",
+   "d": "-0.1% at 06:00 GMT; fourth straight fall",
+   "c": "dn",
+   "m": "8 Dec · Investing.com",
    "flag": {
-    "t": "Tanker attacks",
+    "t": "Surplus",
     "tone": "neu"
    },
    "mini": {
@@ -151,12 +159,12 @@
   {
    "hero": true,
    "k": "21K gold in Egypt, sell",
-   "v": "EGP 5,920",
-   "d": "-0.50% on Monday; buy 5,880",
-   "c": "dn",
-   "m": "Mon 7 Dec · Banky",
+   "v": "EGP 5,930",
+   "d": "+0.17% on Tuesday; buy 5,890",
+   "c": "up",
+   "m": "Tue 8 Dec · Banky",
    "flag": {
-    "t": "Easing",
+    "t": "Steady",
     "tone": "neu"
    },
    "mini": {
@@ -165,79 +173,74 @@
    }
   },
   {
-   "hero": true,
-   "k": "Eisenkot's coalition",
-   "v": "46 MPs",
-   "d": "61 needed; vote due by Sunday",
-   "c": "",
-   "m": "7 Dec · Al Jazeera",
-   "flag": {
-    "t": "Israel",
-    "tone": "neu"
-   }
+   "k": "EGX33 Shariah / EGX35-LV",
+   "v": "6,147.67 / 5,824.52",
+   "d": "+1.49% / +0.46% on Monday",
+   "c": "up",
+   "m": "Mon 7 Dec · Amwal Al Ghad"
   },
   {
    "k": "EGX70 / EGX100",
-   "v": "17,342.01 / 23,148.84",
-   "d": "-0.86% / -0.66% on Sunday",
-   "c": "dn",
-   "m": "Sun 6 Dec · Amwal Al Ghad"
+   "v": "17,381.42 / 23,216.85",
+   "d": "+0.23% / +0.29% on Monday",
+   "c": "up",
+   "m": "Mon 7 Dec · Amwal Al Ghad"
   },
   {
-   "k": "EGX33 Shariah / EGX35-LV",
-   "v": "6,057.16 / 5,798.04",
-   "d": "-0.84% / -0.69% on Sunday",
-   "c": "dn",
-   "m": "Sun 6 Dec · Amwal Al Ghad"
+   "k": "EGX30 in November",
+   "v": "+3.14%",
+   "d": "first monthly gain since August; foreigners net bought EGP 692 mn",
+   "c": "up",
+   "m": "7–8 Dec · EnterpriseAM"
   },
   {
    "k": "Market capitalisation",
-   "v": "EGP 4.13 tn",
-   "d": "at Sunday's close",
-   "c": "dn",
-   "m": "Sun 6 Dec · Amwal Al Ghad"
+   "v": "EGP 4.15 tn",
+   "d": "at Monday's close",
+   "c": "up",
+   "m": "Mon 7 Dec · Amwal Al Ghad"
   },
   {
-   "k": "EGX turnover",
-   "v": "EGP 6.1 bn",
-   "d": "43.8% below the 90-day average",
-   "c": "dn",
-   "m": "Sun 6 Dec · EnterpriseAM"
+   "k": "CBE overnight deposit rate",
+   "v": "20%",
+   "d": "after October's 100 bp hike; MPC on 17 December",
+   "c": "",
+   "m": "8 Dec · EnterpriseAM"
   },
   {
-   "k": "Spot gold, Monday",
-   "v": "$3,767.07",
-   "d": "-0.7% at 04:58 GMT; up nearly 4% last week",
+   "k": "CIB-led syndicated loan",
+   "v": "EGP 10.02 bn",
+   "d": "four years, for Kased Khair; CIB's share EGP 4.28 bn",
+   "c": "up",
+   "m": "8 Dec · EnterpriseAM"
+  },
+  {
+   "k": "Spot gold, Tuesday",
+   "v": "$3,774.75",
+   "d": "-0.2% at 05:14 GMT",
+   "c": "dn",
+   "m": "8 Dec · Investing.com"
+  },
+  {
+   "k": "S&P 500, Monday",
+   "v": "7,222.57",
+   "d": "-1.02%; Nasdaq -1.49%, Dow -0.67%",
    "c": "dn",
    "m": "7 Dec · Investing.com"
   },
   {
-   "k": "US inflation",
-   "v": "~3.7%",
-   "d": "against the Fed's 2% target",
+   "k": "Euronext wheat, March",
+   "v": "€236.25/t",
+   "d": "-1% to a one-week low",
+   "c": "dn",
+   "m": "7 Dec · Investing.com"
+  },
+  {
+   "k": "Mostakbal Misr payment to Treasury",
+   "v": "15% / 10%",
+   "d": "of zone surplus / sovereign fund real returns, yearly",
    "c": "",
-   "m": "6 Dec · Al Jazeera"
-  },
-  {
-   "k": "AGL tender deadline for Egytrans",
-   "v": "21 Dec",
-   "d": "competition approvals cleared",
-   "c": "up",
-   "m": "6 Dec · EnterpriseAM"
-  },
-  {
-   "k": "CBE cyber framework",
-   "v": "388 controls",
-   "d": "EG-FinCSF v2.0 launched 6 December",
-   "c": "",
-   "m": "6–7 Dec · Amwal Al Ghad; EnterpriseAM"
-  },
-  {
-   "k": "Egypt-Italy debt swap, tranche four",
-   "v": "€7 mn",
-   "d": "for development projects",
-   "c": "up",
-   "m": "6 Dec · Amwal Al Ghad"
+   "m": "8 Dec · EnterpriseAM"
   }
  ],
  "chartGroups": [
@@ -261,117 +264,143 @@
   {
    "id": "c-egx30",
    "group": "pulse",
-   "title": "EGX30: Sunday's close",
+   "title": "EGX30: Monday's close",
    "sub": "Index points at close",
    "ref": "s-egx",
    "viz": [
     {
      "type": "bullet",
-     "v": 50810.82,
-     "display": "50,810.82",
-     "ref": 50907.5,
-     "refLabel": "Thu about 50,908 (derived)",
-     "tone": "bear"
+     "v": 51325.31,
+     "display": "51,325.31",
+     "ref": 50812.1,
+     "refLabel": "Sun about 50,812 (derived)",
+     "tone": "bull"
     }
    ],
-   "cap": "Sunday's close is reported; Thursday's level is derived from it and the reported 0.19% fall, so it is approximate. EnterpriseAM also reports a 0.2% fall.",
+   "cap": "Monday's close is reported; Sunday's level is derived from it and the reported 1.01% rise, so it is approximate. EnterpriseAM also reports a 1.0% rise.",
    "derivedNote": true,
-   "source": "Amwal Al Ghad; EnterpriseAM, 6 Dec"
+   "source": "Amwal Al Ghad; EnterpriseAM, 7 Dec"
   },
   {
    "id": "c-flows",
    "group": "pulse",
    "title": "Who bought and who sold EGX stocks",
-   "sub": "Net equity flows by nationality, Sunday 6 Dec",
+   "sub": "Net equity flows by nationality, Monday 7 Dec",
    "ref": "s-egx",
    "status": "unverified",
    "viz": [],
-   "cap": "Amwal Al Ghad shows all three groups as net sellers, which cannot balance, and EnterpriseAM names only regional investors as net sellers. The chart is left empty."
+   "cap": "Sources disagree on direction: Amwal Al Ghad shows Egyptians as net buyers, while EnterpriseAM says local investors were the only net sellers. The chart is left empty."
   },
   {
    "id": "c-gold21",
    "group": "pulse",
-   "title": "21K gold in Egypt: Monday against the previous price",
+   "title": "21K gold in Egypt: Tuesday against the previous price",
    "sub": "EGP per gram, sell",
-   "ref": "s-fed",
+   "ref": "s-week",
    "viz": [
     {
      "type": "bullet",
-     "v": 5920,
-     "display": "EGP 5,920",
-     "ref": 5950,
-     "refLabel": "Previous EGP 5,950 (derived)",
-     "tone": "bear"
-    }
-   ],
-   "cap": "The previous price is derived from Banky's reported fall of EGP 30. Prices are before workmanship.",
-   "derivedNote": true,
-   "source": "Banky, 7 Dec"
-  },
-  {
-   "id": "c-arc",
-   "group": "context",
-   "title": "Arab Refining Company: fair value against book value",
-   "sub": "US dollars, bn",
-   "ref": "s-deals",
-   "viz": [
-    {
-     "type": "bullet",
-     "v": 1.6,
-     "display": "~$1.6 bn",
-     "ref": 1.0,
-     "refLabel": "Book value ~$1 bn (end-June)",
+     "v": 5930,
+     "display": "EGP 5,930",
+     "ref": 5920,
+     "refLabel": "Previous EGP 5,920 (derived)",
      "tone": "bull"
     }
    ],
-   "cap": "Fair value from a Baker Tilly study approved by Qalaa's board; the study values the Egyptian Refining Company's equity at about $2.2 bn.",
-   "source": "EnterpriseAM, 7 Dec"
+   "cap": "The previous price is derived from Banky's reported rise of EGP 10. Prices are before workmanship.",
+   "derivedNote": true,
+   "source": "Banky, 8 Dec"
+  },
+  {
+   "id": "c-trade",
+   "group": "context",
+   "title": "Egypt's trade in September 2026",
+   "sub": "US dollars, bn",
+   "ref": "s-econ",
+   "viz": [
+    {
+     "type": "hbar",
+     "max": 12,
+     "items": [
+      {
+       "l": "Imports (+21.2% y/y)",
+       "v": 10.6,
+       "display": "$10.6 bn",
+       "kind": "bear"
+      },
+      {
+       "l": "Exports (+5.6% y/y)",
+       "v": 5.3,
+       "display": "$5.3 bn",
+       "kind": "hl"
+      },
+      {
+       "l": "Trade deficit (+42% y/y)",
+       "v": 5.3,
+       "display": "$5.3 bn",
+       "kind": "ref"
+      }
+     ]
+    }
+   ],
+   "cap": "CAPMAS figures as reported. A year earlier exports were $5 bn, imports $8.8 bn and the deficit $3.8 bn.",
+   "source": "Amwal Al Ghad, 7 Dec"
   },
   {
    "id": "c-brent",
    "group": "macro",
-   "title": "Brent on Monday morning against Friday's settlement",
-   "sub": "US dollars per barrel, February contract",
-   "ref": "s-region",
+   "title": "Brent on Tuesday morning against Monday's settlement",
+   "sub": "US dollars per barrel",
+   "ref": "s-week",
    "viz": [
     {
      "type": "bullet",
-     "v": 93.05,
-     "display": "$93.05",
-     "ref": 91.63,
-     "refLabel": "Fri settle $91.63 (derived)",
+     "v": 89.83,
+     "display": "$89.83",
+     "ref": 89.89,
+     "refLabel": "Mon settle $89.89",
      "tone": "neu"
     }
    ],
-   "cap": "Friday's level is derived from Monday's price less the reported $1.42 gain. The budget's oil assumption is not re-verified today.",
-   "derivedNote": true,
-   "source": "Reuters via Investing.com, 7 Dec"
+   "cap": "Brent settled $1.74 lower on Monday as forecasts of a supply surplus outweighed tanker attacks. The budget's oil assumption is not re-verified today.",
+   "source": "Reuters and Investing.com, 7–8 Dec"
   },
   {
    "id": "c-rates",
    "group": "macro",
-   "title": "US rates and inflation before the Fed",
+   "title": "Policy rates: the Fed and the CBE",
    "sub": "Per cent",
-   "ref": "s-fed",
+   "ref": "s-week",
    "viz": [
     {
-     "type": "bullet",
-     "v": 4.0,
-     "display": "3.75–4.00%",
-     "ref": 3.7,
-     "refLabel": "US inflation ~3.7%",
-     "tone": "bear"
+     "type": "hbar",
+     "max": 25,
+     "items": [
+      {
+       "l": "CBE overnight deposit rate",
+       "v": 20,
+       "display": "20%",
+       "kind": "hl"
+      },
+      {
+       "l": "Fed range top, if it hikes 25 bp",
+       "v": 4.25,
+       "from": 4.0,
+       "display": "4.00–4.25%",
+       "kind": "ref"
+      }
+     ]
     }
    ],
-   "cap": "The fed funds range against US inflation of about 3.7%. A 25 bp hike on 9 December would lift the range to 4% to 4.25%. CBE rates are not re-verified today.",
-   "source": "Al Jazeera, 6 Dec"
+   "cap": "The CBE meets on 17 December; the Fed decides on 9 December. The latest T-bill yield and inflation print are not re-verified today.",
+   "source": "EnterpriseAM, 8 Dec"
   },
   {
    "id": "c-res",
    "group": "macro",
    "title": "Net international reserves",
    "sub": "US dollars, bn",
-   "ref": "s-deals",
+   "ref": "s-econ",
    "status": "unverified",
    "viz": [],
    "cap": "No current reserves figure was published in the sources opened today."
@@ -380,95 +409,88 @@
  "board": {
   "bull": [
    {
-    "n": "Qalaa Holdings",
-    "drv": "ARC at ~$1.6 bn",
-    "r": "A fair value well above book supports its refining stake.",
-    "c": "Medium",
-    "ref": "s-deals"
-   },
-   {
-    "n": "Egytrans (Nosco)",
-    "drv": "AGL bid cleared",
-    "r": "All competition approvals are in, with the tender due by 21 December.",
-    "c": "Medium",
-    "ref": "s-deals"
-   },
-   {
-    "n": "Abu Qir Fertilizers",
-    "drv": "+4.97%",
-    "r": "It leads Sunday's gainers after a run of falls.",
+    "n": "Orascom Construction",
+    "drv": "+3.80%",
+    "r": "It leads Monday's gainers after four straight falls.",
     "c": "Low",
     "ref": "s-egx"
    },
    {
-    "n": "Fawry",
-    "drv": "+4.02%",
-    "r": "It is among Sunday's top gainers.",
+    "n": "TMG Holding",
+    "drv": "+2.97%",
+    "r": "It extends its rally on its hotel expansion plans.",
     "c": "Low",
     "ref": "s-egx"
+   },
+   {
+    "n": "Commercial International Bank",
+    "drv": "EGP 10.02 bn loan",
+    "r": "It leads a large syndicated loan, taking EGP 4.28 bn.",
+    "c": "Low",
+    "ref": "s-econ"
+   },
+   {
+    "n": "Multinational manufacturers (sector)",
+    "drv": "Customs ruling",
+    "r": "A court rejects adding royalties to customs value.",
+    "c": "Low",
+    "ref": "s-reg"
    }
   ],
   "bear": [
    {
-    "n": "Orascom Construction",
-    "drv": "-2.10%",
-    "r": "It falls for a fourth session.",
+    "n": "Misr Fertilizers (Mopco)",
+    "drv": "-2.55%",
+    "r": "It is among Monday's top losers.",
     "c": "Low",
     "ref": "s-egx"
    },
    {
-    "n": "Cleopatra Hospital",
-    "drv": "-2.7%",
-    "r": "It leads Sunday's losers.",
+    "n": "Raya Holding",
+    "drv": "-3.0%",
+    "r": "It leads Monday's losers.",
     "c": "Low",
     "ref": "s-egx"
    },
    {
-    "n": "Banks (sector)",
-    "drv": "Fed hike",
-    "r": "Higher US rates can slow foreign inflows into Egyptian debt.",
+    "n": "Importers (sector)",
+    "drv": "Deficit +42%",
+    "r": "A wider trade gap keeps pressure on FX.",
     "c": "Low",
-    "ref": "s-fed"
-   },
-   {
-    "n": "Shipping and logistics (sector)",
-    "drv": "Gulf attacks",
-    "r": "Tanker and Riyadh strikes keep regional risk high.",
-    "c": "Medium",
-    "ref": "s-region"
+    "ref": "s-econ"
    }
   ]
  },
  "chains": [
   {
-   "t": "Fed hike to Egyptian markets",
+   "t": "Fed and IMF week to the pound",
    "steps": [
-    "the Fed lifts rates to 4% to 4.25%",
-    "the dollar stays firm",
-    "foreign carry flows into Egypt cool",
-    "the pound and banks feel pressure"
+    "the Fed hikes on Wednesday",
+    "the IMF board meets Friday on up to $2.3 bn",
+    "the CBE decides on 17 December",
+    "the pound and yields adjust"
    ],
-   "so": "Mildly bearish for the EGX."
+   "so": "Mixed: IMF money supports, a higher Fed rate weighs."
   },
   {
-   "t": "Refinery valuation to Qalaa",
+   "t": "Wider trade gap to FX",
    "steps": [
-    "a study values ARC at about $1.6 bn",
-    "Qalaa buys QatarEnergy's stake",
-    "its refining exposure rises",
-    "investors reprice the holding"
+    "imports rise 21.2% in September",
+    "the deficit widens to $5.3 bn",
+    "dollar demand rises",
+    "the pound faces pressure"
    ],
-   "so": "Bullish for Qalaa Holdings."
+   "so": "Bearish for importers."
   },
   {
-   "t": "Israeli politics to the region",
+   "t": "Customs ruling to manufacturers",
    "steps": [
-    "Eisenkot claims a government",
-    "he still needs 61 Knesset votes",
-    "a vote is due within a week",
-    "Gaza and regional policy may shift"
+    "a court rejects EGP 1 bn of royalty claims",
+    "the ruling can be appealed",
+    "other multinationals may challenge similar claims",
+    "local production costs may fall"
    ],
-   "so": "Neutral until the vote."
+   "so": "Mildly bullish for consumer goods makers."
   }
  ],
  "categories": [
@@ -483,79 +505,98 @@
  ],
  "stories": [
   {
-   "id": "s-fed",
+   "id": "s-week",
    "cat": "Global",
-   "imp": "Bearish",
+   "imp": "Neutral",
    "key": {
-    "v": "+25 bp",
-    "l": "expected Fed hike on 9 December"
+    "v": "4.00–4.25%",
+    "l": "expected Fed range after Wednesday"
    },
-   "h": "Fed set to hike despite weak jobs; Trump calls for a giant cut",
-   "src": "Al Jazeera; Investing.com",
-   "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting",
-   "date": "6–7 Dec 2026",
-   "what": "The Fed is widely expected to raise its 3.75% to 4% range by a quarter point on Wednesday 9 December, with US inflation at about 3.7% against a 2% target. Trump posts that the US does not need a little rate cut and calls for a giant one. US home sales fall 5.5% in October to their lowest since August 2010. In Asia on Monday, Taiwan's market falls sharply as TSMC drops 5.3% on AI concerns, while spot gold slips 0.7% to $3,767.07.",
-   "why": "Inflation is still well above target even as hiring stalls.",
-   "aff": "The dollar, global risk appetite and emerging-market flows.",
-   "eg": "Higher US rates keep pressure on foreign demand for Egyptian debt.",
-   "egx": "Mildly bearish.",
+   "h": "Fed, US inflation, the IMF board and the CBE all decide in the next ten days",
+   "src": "EnterpriseAM; Investing.com",
+   "url": "https://enterpriseam.com/egypt/2026/12/08/fed-us-inflation-data-and-imf-board-all-report-this-week-ahead-of-cbes-last-meeting-of-the-year/",
+   "date": "7–8 Dec 2026",
+   "what": "A Reuters poll of 93 economists expects the Fed to raise rates by 25 bp to 4% to 4.25% on Wednesday, and US inflation data follow on Thursday. The IMF board meets on Friday on Egypt's final reviews, with up to $2.3 bn at stake, before the programme ends on 15 December. The CBE holds its last meeting of the year on 17 December, after October's 100 bp hike took the overnight deposit rate to 20%. The government unveils its final 2027 to 2030 economic programme at Cairo University on Saturday.",
+   "why": "Global and local policy turning points fall in the same fortnight.",
+   "aff": "The pound, Egyptian debt, banks and the EGX.",
+   "eg": "IMF money supports reserves; a higher Fed rate weighs on inflows.",
+   "egx": "Neutral until the decisions.",
    "names": "Banks (sector)."
-  },
-  {
-   "id": "s-deals",
-   "cat": "Sectors & Companies",
-   "imp": "Bullish",
-   "key": {
-    "v": "~$1.6 bn",
-    "l": "Arab Refining Company's fair value"
-   },
-   "h": "Qalaa values its refinery stake at $1.6 bn; AGL clears the way for Egytrans; Dangote eyes Egypt",
-   "src": "EnterpriseAM; Amwal Al Ghad",
-   "url": "https://enterpriseam.com/egypt/am-edition/",
-   "date": "6–7 Dec 2026",
-   "what": "A Baker Tilly study approved by Qalaa's board values Arab Refining Company at about $1.6 bn, against a book value of about $1 bn, as Qalaa buys QatarEnergy's stake. AGL's bid for Egytrans Nosco clears all three competition authorities without conditions, with its tender offer due by 21 December. Aliko Dangote weighs refining, processing and trading investments in Egypt after meeting President El Sisi. The CBE launches a cybersecurity framework with 388 controls, customs extends a waiver for transit cargo to December 2027, and Egypt and Italy sign a €7 mn debt-swap tranche.",
-   "why": "Investors are pricing Egypt's refining assets and logistics firms higher.",
-   "aff": "Qalaa, Egytrans, refiners and banks.",
-   "eg": "Fresh investment interest in refining and logistics.",
-   "egx": "Bullish for Qalaa and Egytrans.",
-   "names": "Qalaa Holdings, Egytrans (bullish)."
   },
   {
    "id": "s-egx",
    "cat": "EGX Market",
+   "imp": "Bullish",
+   "key": {
+    "v": "+1.01%",
+    "l": "EGX30 on Monday 7 December"
+   },
+   "h": "EGX30 rebounds 1% as construction and property lead",
+   "src": "Amwal Al Ghad; EnterpriseAM; StockAnalysis.com",
+   "url": "https://en.amwalalghad.com/egx-closes-in-green-area-on-7-december/",
+   "date": "7–8 Dec 2026",
+   "what": "The EGX30 rises 1.01% to 51,325.31 on Monday and the EGX33 Shariah 1.49%; market cap is about EGP 4.15 tn. Turnover is EGP 7.7 bn, 27.9% below the 90-day average. Orascom Construction (+3.8%), Beltone Holding (+3.8%) and TMG Holding (+3.0%) lead the gainers; Raya Holding (-3.0%), Cleopatra Hospital (-2.9%) and Mopco (-2.6%) lead the losers. In November the EGX30 rose 3.14%, its first monthly gain since August, as foreigners net bought EGP 692 mn.",
+   "why": "Bargain hunting follows three days of losses.",
+   "aff": "Construction, real estate and brokers.",
+   "eg": "The market steadies before the week's big decisions.",
+   "egx": "Bullish.",
+   "names": "Orascom Construction, TMG Holding, Beltone Holding (up); Raya Holding, Mopco (down)."
+  },
+  {
+   "id": "s-econ",
+   "cat": "Egypt Economy",
    "imp": "Bearish",
    "key": {
-    "v": "-0.19%",
-    "l": "EGX30 on Sunday 6 December"
+    "v": "+42%",
+    "l": "Egypt's trade deficit in September, year on year"
    },
-   "h": "EGX30 slips for a third session on the thinnest turnover in weeks",
-   "src": "Amwal Al Ghad; EnterpriseAM; StockAnalysis.com",
-   "url": "https://en.amwalalghad.com/egx-closes-in-red-area-on-december-6/",
-   "date": "6 Dec 2026",
-   "what": "The EGX30 falls 0.19% to 50,810.82 on Sunday, the EGX70 0.86% and the EGX100 0.66%; market cap is about EGP 4.13 tn. Turnover drops to EGP 6.1 bn, 43.8% below the 90-day average, and the index is up 21.5% this year. Abu Qir Fertilizers (+5.0%), Fawry (+4.0%) and Ibnsina Pharma (+1.7%) lead the gainers; Cleopatra Hospital (-2.7%), Heliopolis Housing (-2.2%) and Orascom Construction (-2.1%) lead the losers.",
-   "why": "Investors hold back before the Fed decision and amid Gulf tensions.",
-   "aff": "Construction, healthcare and real estate.",
-   "eg": "Thin trading shows caution.",
-   "egx": "Mildly bearish.",
-   "names": "Abu Qir Fertilizers, Fawry (up); Orascom Construction, Cleopatra Hospital (down)."
+   "h": "Egypt's trade deficit widens 42% in September; energy supply plans for 2027 reviewed",
+   "src": "Amwal Al Ghad; EnterpriseAM",
+   "url": "https://en.amwalalghad.com/egypts-exports-rise-5-6-in-september-trade-deficit-widens-42-capmas/",
+   "date": "7–8 Dec 2026",
+   "what": "Exports rise 5.6% to $5.3 bn in September while imports rise 21.2% to $10.6 bn, widening the trade deficit 42% to $5.3 bn, according to CAPMAS. Crude oil exports rise 156.8%. President El Sisi reviews plans to secure oil and gas supplies for 2027 through existing contracts and new multi-year deals. A CIB-led group of seven banks lends EGP 10.02 bn to Kased Khair for East Alexandria shore works, and Hassan Allam and the national grid company study connecting a planned 100 MW data centre.",
+   "why": "Import demand is recovering faster than exports.",
+   "aff": "The pound, importers and the energy bill.",
+   "eg": "A wider deficit means more demand for dollars.",
+   "egx": "Bearish for importers; bullish for CIB on lending.",
+   "names": "Commercial International Bank (bullish)."
+  },
+  {
+   "id": "s-reg",
+   "cat": "Regulation",
+   "imp": "Bullish",
+   "key": {
+    "v": "EGP 1 bn",
+    "l": "customs royalty claims rejected by a court"
+   },
+   "h": "Court rejects customs royalty claims; Mostakbal Misr must share its surplus",
+   "src": "EnterpriseAM",
+   "url": "https://enterpriseam.com/egypt/2026/12/08/a-non-final-court-ruling-against-egp-1-bn-in-customs-royalty-claims-could-help-other-multinationals-that-manufacture-here/",
+   "date": "8 Dec 2026",
+   "what": "The Administrative Judiciary Court clears a multinational food and beverage company of about EGP 1 bn in customs claims, ruling that royalties on foreign trademarks should not be added to customs value; the ruling is not final and can be appealed. A presidential decree requires Mostakbal Misr to pay the Treasury 15% of its development zones' operating surplus and 10% of its sovereign fund's real returns each year.",
+   "why": "Courts and the presidency are tightening rules on state bodies and tax claims.",
+   "aff": "Multinational manufacturers and state entities.",
+   "eg": "Lower customs costs for local production if the ruling holds.",
+   "egx": "Mildly bullish for consumer goods makers.",
+   "names": "Food and beverage manufacturers (sector)."
   },
   {
    "id": "s-region",
    "cat": "Middle East",
    "imp": "Bearish",
    "key": {
-    "v": "46",
-    "l": "MPs backing Eisenkot's government, of 61 needed"
+    "v": "47",
+    "l": "MPs backing Eisenkot so far, of 61 needed"
    },
-   "h": "Eisenkot claims an Israeli government; Houthis hit a Riyadh tower; oil rises",
+   "h": "Trump says the US does not need to deal with Iran; Eisenkot seeks votes; Beirut protests grow",
    "src": "Al Jazeera; Reuters via Investing.com",
-   "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next",
-   "date": "6–7 Dec 2026",
-   "what": "Gadi Eisenkot says he has formed an emergency government to end Netanyahu's rule, backed by 46 MPs; he needs 61 in a Knesset vote due by Sunday. A Houthi drone strikes Riyadh's Faisaliah Tower with minor damage and no injuries, after coalition strikes on Sanaa. The US says the F-16 lost near Hormuz was hit by another US aircraft, and Qatar's prime minister warns that daily attacks on ships risk becoming a new normal. Brent rises $1.42 to $93.05 on Monday morning on tanker attacks.",
-   "why": "The Iran war, the Saudi-Houthi conflict and Israel's politics move together.",
-   "aff": "Gulf shipping, oil and regional sentiment.",
-   "eg": "Higher oil and Gulf risk weigh on Egypt's import bill and Suez traffic.",
-   "egx": "Bearish for shipping; mixed for energy.",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
+   "date": "7–8 Dec 2026",
+   "what": "Trump says the US does not need to deal with Iran, while Iran's foreign minister calls for a deal that ensures real peace. Gadi Eisenkot's emergency government has 47 MPs so far and needs a Knesset majority in a vote due by next Monday. Hezbollah supporters block roads in Beirut for a seventh day, with more than 115 soldiers and police injured. Brent settles 1.9% lower at $89.89 on Monday and edges down to $89.83 on Tuesday, as forecasts of a surplus outweigh tanker attacks.",
+   "why": "The Iran war and regional politics remain unresolved.",
+   "aff": "Oil, shipping and regional risk.",
+   "eg": "Lower oil eases Egypt's import bill, but regional risk persists.",
+   "egx": "Bearish for shipping; mildly bullish for fuel-intensive sectors.",
    "names": "Shipping and logistics (sector)."
   }
  ],
@@ -573,10 +614,16 @@
    "why": "Comes a day after the Fed decision."
   },
   {
-   "date": "Sun 13 Dec",
-   "iso": "2026-12-13",
-   "event": "Deadline for Israel's Knesset vote on Eisenkot's government",
-   "why": "He has 46 of the 61 votes needed."
+   "date": "Fri 11 Dec",
+   "iso": "2026-12-11",
+   "event": "IMF board considers Egypt's final reviews",
+   "why": "Up to $2.3 bn could be released."
+  },
+  {
+   "date": "Sat 12 Dec",
+   "iso": "2026-12-12",
+   "event": "Government unveils its 2027 to 2030 economic programme",
+   "why": "The post-IMF plan rests on four pillars, including a bigger private sector."
   },
   {
    "date": "Tue 15 Dec",
@@ -595,146 +642,155 @@
    "iso": "2026-12-17",
    "event": "ECB decision",
    "why": "Reuters sources call a hike all but certain, which would add to pressure on emerging-market carry."
-  },
-  {
-   "date": "Mon 21 Dec",
-   "iso": "2026-12-21",
-   "event": "AGL's tender-offer deadline for Egytrans Nosco",
-   "why": "All competition approvals are in."
   }
  ],
  "sources": [
   [
-   "Amwal Al Ghad, EGX closes in red area on December 6",
-   "https://en.amwalalghad.com/egx-closes-in-red-area-on-december-6/",
-   "6 Dec 2026"
+   "Amwal Al Ghad, EGX closes in green area on 7 December",
+   "https://en.amwalalghad.com/egx-closes-in-green-area-on-7-december/",
+   "7 Dec 2026"
   ],
   [
-   "EnterpriseAM, What the markets are doing on 6 December 2026",
-   "https://enterpriseam.com/egypt/2026/12/06/what-the-markets-are-doing-on-6-december-2026/",
-   "6 Dec 2026"
+   "EnterpriseAM, What the markets are doing on 7 December 2026",
+   "https://enterpriseam.com/egypt/2026/12/07/what-the-markets-are-doing-on-7-december-2026/",
+   "7 Dec 2026"
   ],
   [
-   "EnterpriseAM, AM edition, 7 December 2026",
+   "EnterpriseAM, EGX snaps two-month losing streak as foreigners turn net buyers",
+   "https://enterpriseam.com/egypt/2026/12/08/egx-snaps-two-month-losing-streak-as-foreigners-turn-net-buyers/",
+   "8 Dec 2026"
+  ],
+  [
+   "EnterpriseAM, Fed, US inflation data, and IMF board all report this week",
+   "https://enterpriseam.com/egypt/2026/12/08/fed-us-inflation-data-and-imf-board-all-report-this-week-ahead-of-cbes-last-meeting-of-the-year/",
+   "8 Dec 2026"
+  ],
+  [
+   "EnterpriseAM, A non-final court ruling against EGP 1 bn in Customs royalty claims",
+   "https://enterpriseam.com/egypt/2026/12/08/a-non-final-court-ruling-against-egp-1-bn-in-customs-royalty-claims-could-help-other-multinationals-that-manufacture-here/",
+   "8 Dec 2026"
+  ],
+  [
+   "EnterpriseAM, The Treasury will take an automatic annual cut of Mostakbal Misr's surplus",
+   "https://enterpriseam.com/egypt/2026/12/08/the-treasury-will-take-an-automatic-annual-cut-of-mostakbal-misrs-development-zone-surplus-and-sovereign-fund-returns/",
+   "8 Dec 2026"
+  ],
+  [
+   "EnterpriseAM, Hassan Allam, EETC to study grid connection for a planned 100 MW data center",
+   "https://enterpriseam.com/egypt/2026/12/08/hassan-allam-eetc-to-study-how-to-connect-the-national-grid-to-a-planned-100-mw-data-center/",
+   "8 Dec 2026"
+  ],
+  [
+   "EnterpriseAM, AM edition, 8 December 2026",
    "https://enterpriseam.com/egypt/am-edition/",
+   "8 Dec 2026"
+  ],
+  [
+   "Amwal Al Ghad, Egypt's exports rise 5.6% in September, trade deficit widens 42%",
+   "https://en.amwalalghad.com/egypts-exports-rise-5-6-in-september-trade-deficit-widens-42-capmas/",
    "7 Dec 2026"
   ],
   [
-   "EnterpriseAM, PM edition, 6 December 2026",
-   "https://enterpriseam.com/egypt/pm-edition",
-   "6 Dec 2026"
-  ],
-  [
-   "Amwal Al Ghad, Egypt's central bank launches second edition of banking cybersecurity framework",
-   "https://en.amwalalghad.com/egypts-central-bank-launches-second-edition-of-banking-cybersecurity-framework/",
-   "6 Dec 2026"
-  ],
-  [
-   "Amwal Al Ghad, Egypt, Italy sign €7 mln debt-swap agreement for development",
-   "https://en.amwalalghad.com/egypt-italy-sign-e7-mln-debt-swap-agreement-for-development/",
-   "6 Dec 2026"
-  ],
-  [
-   "Amwal Al Ghad, SCZONE signs deal to establish ship waste management plant in East Port Said",
-   "https://en.amwalalghad.com/sczone-signs-deal-to-establish-ship-waste-management-plant-in-east-port-said/",
-   "6 Dec 2026"
-  ],
-  [
-   "Al Jazeera, Trump calls for giant rate cut ahead of Federal Reserve meeting",
-   "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting",
-   "6 Dec 2026"
-  ],
-  [
-   "Al Jazeera, Ex-general Eisenkot forms Israeli government. What's next?",
-   "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next",
+   "Amwal Al Ghad, Egypt reviews plans to secure oil, gas supplies for 2027",
+   "https://en.amwalalghad.com/egypt-reviews-plans-to-secure-oil-gas-supplies-for-2027/",
    "7 Dec 2026"
   ],
   [
-   "Al Jazeera, Houthi drone strikes iconic Riyadh tower",
-   "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower",
-   "6 Dec 2026"
-  ],
-  [
-   "Al Jazeera, Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
-   "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft",
-   "7 Dec 2026"
-  ],
-  [
-   "Al Jazeera, Qatar PM says Middle East security must come from within the region",
-   "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region",
-   "6 Dec 2026"
-  ],
-  [
-   "Investing.com (Reuters), Oil rises over $1 a barrel on supply concerns, tanker attacks",
+   "Investing.com (Reuters), Oil settles down almost 2% on mixed supply outlook",
    "https://www.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-5069824",
    "7 Dec 2026"
   ],
   [
-   "Investing.com, Gold prices retreat as investors weigh Fed tightening outlook",
-   "https://www.investing.com/news/commodities-news/gold-rises-for-fourth-day-as-traders-reassess-fed-rate-outlook-ahead-of-meeting-5069815",
+   "Investing.com, Oil slips for 4th straight session as resilient Gulf exports weigh",
+   "https://www.investing.com/news/commodities-news/oil-slips-for-4th-straight-session-as-resilient-gulf-exports-weigh-5072308",
+   "8 Dec 2026"
+  ],
+  [
+   "Investing.com, Gold prices mixed as investors weigh Fed outlook",
+   "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-investors-weigh-fed-outlook-ahead-of-policy-meeting-5072260",
+   "8 Dec 2026"
+  ],
+  [
+   "Investing.com, Nasdaq falls 1.5% as AI anxiety grips Wall Street ahead of Fed decision",
+   "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805",
    "7 Dec 2026"
   ],
   [
-   "Investing.com, Asia stocks subdued amid AI, Fed rate concerns; Taiwan underperforms",
-   "https://www.investing.com/news/stock-market-news/asia-stocks-subdued-as-ai-concerns-fed-rate-outlook-weigh-5069879",
+   "Investing.com, Euronext wheat drops to one-week low after Pakistan purchase",
+   "https://www.investing.com/news/commodities-news/euronext-wheat-drops-to-oneweek-low-after-pakistan-purchase-93CH-5071583",
+   "7 Dec 2026"
+  ],
+  [
+   "Al Jazeera, Why has Israel's Eisenkot not named members of his government?",
+   "https://www.aljazeera.com/news/2026/12/7/why-has-israels-eisenkot-not-named-members-of-his-government",
+   "7 Dec 2026"
+  ],
+  [
+   "Al Jazeera, Iran war live: Trump says US doesn't need to deal with Iran",
+   "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
+   "8 Dec 2026"
+  ],
+  [
+   "Al Jazeera, Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
+   "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist",
    "7 Dec 2026"
   ],
   [
    "Banky, Gold prices today in Egypt",
    "https://www.bankygate.com/en/gold",
-   "7 Dec 2026"
+   "8 Dec 2026"
   ],
   [
    "StockAnalysis.com, EGX price history pages for the 21 stocks in the EGX table",
    "https://stockanalysis.com/quote/egx/COMI/history/",
-   "6 Dec 2026"
+   "7 Dec 2026"
   ]
  ],
  "stocks": {
-  "asOf": "Sun 6 Dec 2026",
-  "iso": "2026-12-06",
+  "asOf": "Mon 7 Dec 2026",
+  "iso": "2026-12-07",
   "histLabels": [
-   "Sun 29 Nov",
    "Mon 30 Nov",
    "Tue 1 Dec",
    "Wed 2 Dec",
    "Thu 3 Dec",
-   "Sun 6 Dec"
+   "Sun 6 Dec",
+   "Mon 7 Dec"
   ],
   "indices": [
    {
     "n": "EGX30",
     "sub": "Blue chips",
-    "v": 50810.82,
-    "d": -0.19,
+    "v": 51325.31,
+    "d": 1.01,
     "w": null
    },
    {
     "n": "EGX70 EWI",
     "sub": "Small and mid caps",
-    "v": 17342.01,
-    "d": -0.86,
+    "v": 17381.42,
+    "d": 0.23,
     "w": null
    },
    {
     "n": "EGX100 EWI",
     "sub": "Broad market",
-    "v": 23148.84,
-    "d": -0.66,
+    "v": 23216.85,
+    "d": 0.29,
     "w": null
    },
    {
     "n": "EGX33 Shariah",
     "sub": "Shariah compliant",
-    "v": 6057.16,
-    "d": -0.84,
+    "v": 6147.67,
+    "d": 1.49,
     "w": null
    },
    {
     "n": "EGX35-LV",
     "sub": "Low volatility",
-    "v": 5798.04,
-    "d": -0.69,
+    "v": 5824.52,
+    "d": 0.46,
     "w": null
    }
   ],
@@ -743,16 +799,16 @@
     "t": "COMI",
     "n": "Commercial International Bank (CIB)",
     "sec": "Banks",
-    "px": 125.5,
-    "d": -0.4,
-    "w": 0.3,
+    "px": 126.89,
+    "d": 1.11,
+    "w": 2.33,
     "hist": [
-     125.12,
      124.0,
      125.9,
      125.9,
      126.0,
-     125.5
+     125.5,
+     126.89
     ],
     "url": "https://stockanalysis.com/quote/egx/COMI/history/"
    },
@@ -760,16 +816,16 @@
     "t": "QNBE",
     "n": "QNB Egypt",
     "sec": "Banks",
-    "px": 57.0,
-    "d": 0.0,
-    "w": 2.46,
+    "px": 56.63,
+    "d": -0.65,
+    "w": 0.09,
     "hist": [
-     55.63,
      56.58,
      57.37,
      56.45,
      57.0,
-     57.0
+     57.0,
+     56.63
     ],
     "url": "https://stockanalysis.com/quote/egx/QNBE/history/"
    },
@@ -777,16 +833,16 @@
     "t": "HDBK",
     "n": "Housing and Development Bank",
     "sec": "Banks",
-    "px": 101.32,
-    "d": -1.65,
-    "w": 2.08,
+    "px": 100.39,
+    "d": -0.92,
+    "w": -4.34,
     "hist": [
-     99.26,
      104.94,
      102.58,
      100.28,
      103.02,
-     101.32
+     101.32,
+     100.39
     ],
     "url": "https://stockanalysis.com/quote/egx/HDBK/history/"
    },
@@ -794,16 +850,16 @@
     "t": "CIEB",
     "n": "Credit Agricole Egypt",
     "sec": "Banks",
-    "px": 23.52,
-    "d": -1.67,
-    "w": 2.89,
+    "px": 23.7,
+    "d": 0.77,
+    "w": 1.8,
     "hist": [
-     22.86,
      23.28,
      23.52,
      23.78,
      23.92,
-     23.52
+     23.52,
+     23.7
     ],
     "url": "https://stockanalysis.com/quote/egx/CIEB/history/"
    },
@@ -811,16 +867,16 @@
     "t": "HRHO",
     "n": "EFG Holding",
     "sec": "NBFIs & fintech",
-    "px": 26.6,
-    "d": -0.37,
-    "w": -0.82,
+    "px": 27.3,
+    "d": 2.63,
+    "w": 3.8,
     "hist": [
-     26.82,
      26.3,
      26.74,
      26.55,
      26.7,
-     26.6
+     26.6,
+     27.3
     ],
     "url": "https://stockanalysis.com/quote/egx/HRHO/history/"
    },
@@ -828,16 +884,16 @@
     "t": "EFIH",
     "n": "e-finance",
     "sec": "NBFIs & fintech",
-    "px": 23.51,
-    "d": -2.04,
-    "w": -4.43,
+    "px": 23.61,
+    "d": 0.43,
+    "w": -4.8,
     "hist": [
-     24.6,
      24.8,
      24.51,
      23.9,
      24.0,
-     23.51
+     23.51,
+     23.61
     ],
     "url": "https://stockanalysis.com/quote/egx/EFIH/history/"
    },
@@ -845,16 +901,16 @@
     "t": "FWRY",
     "n": "Fawry",
     "sec": "NBFIs & fintech",
-    "px": 18.62,
-    "d": 4.02,
-    "w": 7.94,
+    "px": 18.5,
+    "d": -0.64,
+    "w": 2.78,
     "hist": [
-     17.25,
      18.0,
      18.49,
      17.86,
      17.9,
-     18.62
+     18.62,
+     18.5
     ],
     "url": "https://stockanalysis.com/quote/egx/FWRY/history/"
    },
@@ -862,16 +918,16 @@
     "t": "TMGH",
     "n": "Talaat Moustafa Group",
     "sec": "Real estate",
-    "px": 87.3,
-    "d": -0.23,
-    "w": 7.78,
+    "px": 89.89,
+    "d": 2.97,
+    "w": 4.52,
     "hist": [
-     81.0,
      86.0,
      87.0,
      85.6,
      87.5,
-     87.3
+     87.3,
+     89.89
     ],
     "url": "https://stockanalysis.com/quote/egx/TMGH/history/"
    },
@@ -879,16 +935,16 @@
     "t": "PHDC",
     "n": "Palm Hills Developments",
     "sec": "Real estate",
-    "px": 11.1,
-    "d": -0.36,
-    "w": -0.09,
+    "px": 11.43,
+    "d": 2.97,
+    "w": 2.33,
     "hist": [
-     11.11,
      11.17,
      11.47,
      11.36,
      11.14,
-     11.1
+     11.1,
+     11.43
     ],
     "url": "https://stockanalysis.com/quote/egx/PHDC/history/"
    },
@@ -896,16 +952,16 @@
     "t": "EMFD",
     "n": "Emaar Misr",
     "sec": "Real estate",
-    "px": 12.8,
-    "d": 0.0,
-    "w": 2.4,
+    "px": 12.85,
+    "d": 0.39,
+    "w": 1.98,
     "hist": [
-     12.5,
      12.6,
      13.0,
      12.8,
      12.8,
-     12.8
+     12.8,
+     12.85
     ],
     "url": "https://stockanalysis.com/quote/egx/EMFD/history/"
    },
@@ -913,16 +969,16 @@
     "t": "ETEL",
     "n": "Telecom Egypt",
     "sec": "Telecoms",
-    "px": 129.5,
-    "d": -0.93,
-    "w": -5.47,
+    "px": 132.7,
+    "d": 2.47,
+    "w": -0.97,
     "hist": [
-     137.0,
      134.0,
      131.86,
      132.49,
      130.72,
-     129.5
+     129.5,
+     132.7
     ],
     "url": "https://stockanalysis.com/quote/egx/ETEL/history/"
    },
@@ -930,16 +986,16 @@
     "t": "SWDY",
     "n": "Elsewedy Electric",
     "sec": "Industrials",
-    "px": 116.89,
-    "d": 0.8,
-    "w": 0.42,
+    "px": 116.86,
+    "d": -0.03,
+    "w": -0.13,
     "hist": [
-     116.4,
      117.01,
      120.0,
      119.32,
      115.96,
-     116.89
+     116.89,
+     116.86
     ],
     "url": "https://stockanalysis.com/quote/egx/SWDY/history/"
    },
@@ -947,16 +1003,16 @@
     "t": "ORAS",
     "n": "Orascom Construction",
     "sec": "Construction",
-    "px": 722.52,
-    "d": -2.1,
-    "w": -7.37,
+    "px": 750.0,
+    "d": 3.8,
+    "w": -4.46,
     "hist": [
-     780.02,
      785.0,
      782.52,
      761.0,
      738.0,
-     722.52
+     722.52,
+     750.0
     ],
     "url": "https://stockanalysis.com/quote/egx/ORAS/history/"
    },
@@ -964,16 +1020,16 @@
     "t": "EGAL",
     "n": "Egypt Aluminum",
     "sec": "Basic materials",
-    "px": 291.5,
-    "d": -1.69,
-    "w": -2.67,
+    "px": 294.09,
+    "d": 0.89,
+    "w": -2.52,
     "hist": [
-     299.5,
      301.69,
      300.05,
      298.01,
      296.51,
-     291.5
+     291.5,
+     294.09
     ],
     "url": "https://stockanalysis.com/quote/egx/EGAL/history/"
    },
@@ -981,16 +1037,16 @@
     "t": "ABUK",
     "n": "Abu Qir Fertilizers",
     "sec": "Fertilizers & chemicals",
-    "px": 72.45,
-    "d": 4.97,
-    "w": -1.31,
+    "px": 70.83,
+    "d": -2.24,
+    "w": -1.62,
     "hist": [
-     73.41,
      72.0,
      70.5,
      70.58,
      69.02,
-     72.45
+     72.45,
+     70.83
     ],
     "url": "https://stockanalysis.com/quote/egx/ABUK/history/"
    },
@@ -998,16 +1054,16 @@
     "t": "MFPC",
     "n": "Misr Fertilizers (Mopco)",
     "sec": "Fertilizers & chemicals",
-    "px": 39.2,
-    "d": 1.69,
-    "w": 6.55,
+    "px": 38.2,
+    "d": -2.55,
+    "w": 0.79,
     "hist": [
-     36.79,
      37.9,
      38.3,
      40.55,
      38.55,
-     39.2
+     39.2,
+     38.2
     ],
     "url": "https://stockanalysis.com/quote/egx/MFPC/history/"
    },
@@ -1015,16 +1071,16 @@
     "t": "SKPC",
     "n": "Sidi Kerir Petrochemicals",
     "sec": "Fertilizers & chemicals",
-    "px": 14.75,
-    "d": -0.14,
-    "w": -1.67,
+    "px": 14.7,
+    "d": -0.34,
+    "w": -2.65,
     "hist": [
-     15.0,
      15.1,
      15.0,
      15.19,
      14.77,
-     14.75
+     14.75,
+     14.7
     ],
     "url": "https://stockanalysis.com/quote/egx/SKPC/history/"
    },
@@ -1032,16 +1088,16 @@
     "t": "AMOC",
     "n": "Alexandria Mineral Oils",
     "sec": "Energy",
-    "px": 11.8,
-    "d": 0.08,
-    "w": -1.26,
+    "px": 11.98,
+    "d": 1.53,
+    "w": -0.25,
     "hist": [
-     11.95,
      12.01,
      12.05,
      12.25,
      11.79,
-     11.8
+     11.8,
+     11.98
     ],
     "url": "https://stockanalysis.com/quote/egx/AMOC/history/"
    },
@@ -1049,16 +1105,16 @@
     "t": "EAST",
     "n": "Eastern Company",
     "sec": "Food & consumer",
-    "px": 33.48,
-    "d": -0.86,
-    "w": -1.24,
+    "px": 33.5,
+    "d": 0.06,
+    "w": -1.82,
     "hist": [
-     33.9,
      34.12,
      33.9,
      33.5,
      33.77,
-     33.48
+     33.48,
+     33.5
     ],
     "url": "https://stockanalysis.com/quote/egx/EAST/history/"
    },
@@ -1066,16 +1122,16 @@
     "t": "JUFO",
     "n": "Juhayna Food Industries",
     "sec": "Food & consumer",
-    "px": 22.09,
-    "d": 0.0,
-    "w": -0.36,
+    "px": 22.01,
+    "d": -0.36,
+    "w": -1.52,
     "hist": [
-     22.17,
      22.35,
      22.16,
      21.83,
      22.09,
-     22.09
+     22.09,
+     22.01
     ],
     "url": "https://stockanalysis.com/quote/egx/JUFO/history/"
    },
@@ -1083,54 +1139,54 @@
     "t": "EFID",
     "n": "Edita Food Industries",
     "sec": "Food & consumer",
-    "px": 21.2,
-    "d": 0.95,
-    "w": 0.95,
+    "px": 20.8,
+    "d": -1.89,
+    "w": -3.26,
     "hist": [
-     21.0,
      21.5,
      21.8,
      21.89,
      21.0,
-     21.2
+     21.2,
+     20.8
     ],
     "url": "https://stockanalysis.com/quote/egx/EFID/history/"
    }
   ],
-  "note": "Closes and one-day changes are as reported by StockAnalysis.com (delayed EGX data), opened on Monday 7 December; QNB Alahli, Emaar Misr and Juhayna show no change on Sunday. The 5-session change compares Sunday 6 December with Sunday 29 November and is derived. Index closes are from Amwal Al Ghad; the EGX30 fall matches EnterpriseAM's 0.2%. 5-session index changes are not shown.",
-  "source": "StockAnalysis.com price history pages, opened 7 Dec; Amwal Al Ghad, 6 Dec; EnterpriseAM, 6 Dec"
+  "note": "Closes and one-day changes are as reported by StockAnalysis.com (delayed EGX data), opened on Tuesday 8 December. The 5-session change compares Monday 7 December with Monday 30 November and is derived. Index closes are from Amwal Al Ghad; the EGX30 rise matches EnterpriseAM's 1.0%. 5-session index changes are not shown.",
+  "source": "StockAnalysis.com price history pages, opened 8 Dec; Amwal Al Ghad, 7 Dec; EnterpriseAM, 7 Dec"
  },
  "gold": {
-  "asOf": "Mon 7 Dec 2026",
-  "iso": "2026-12-07",
+  "asOf": "Tue 8 Dec 2026",
+  "iso": "2026-12-08",
   "source": "Banky",
   "url": "https://www.bankygate.com/en/gold",
-  "ounceUsd": 3761.94,
+  "ounceUsd": 3784.58,
   "note": "jewellers' indicative sell prices, before workmanship",
   "items": [
    {
     "k": "24K",
-    "unit": "per gram (buy 6,720)",
-    "v": 6765,
-    "d": -0.51
+    "unit": "per gram (buy 6,730)",
+    "v": 6775,
+    "d": 0.15
    },
    {
     "k": "21K",
-    "unit": "per gram (buy 5,880)",
-    "v": 5920,
-    "d": -0.5
+    "unit": "per gram (buy 5,890)",
+    "v": 5930,
+    "d": 0.17
    },
    {
     "k": "18K",
-    "unit": "per gram (buy 5,040)",
-    "v": 5075,
-    "d": -0.49
+    "unit": "per gram (buy 5,050)",
+    "v": 5085,
+    "d": 0.2
    },
    {
     "k": "Gold pound",
-    "unit": "8 grams of 21K (buy 47,040)",
-    "v": 47360,
-    "d": -0.5
+    "unit": "8 grams of 21K (buy 47,120)",
+    "v": 47440,
+    "d": 0.17
    }
   ]
  }
