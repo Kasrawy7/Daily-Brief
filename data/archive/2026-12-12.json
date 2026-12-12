@@ -1,0 +1,1166 @@
+{
+ "edition": {
+  "date": "Saturday, 12 December 2026",
+  "iso": "2026-12-12",
+  "place": "Cairo",
+  "preparedFor": "Prepared for Abdelrahman · EGP base",
+  "cutoffBadge": "Latest EGX close: Thu 10 Dec",
+  "update": {
+   "stage": "Weekend",
+   "n": 1,
+   "at": "09:22",
+   "ts": "2026-12-12T09:22:04+02:00"
+  }
+ },
+ "notes": {
+  "cutoff": "Data cut-off: the EGX does not trade on Friday or Saturday, so the latest close is Thursday 10 December (EGX30 50,725.17). Oil, gold and Wall Street are Friday's settlement or closing prices. Gold prices in EGP are Banky's board dated Friday 11 December. Bullish and bearish tags are directional reads of the news, not trade recommendations.",
+  "unverified": "Not verified and therefore left out: whether the 2027 to 2030 economic programme has been unveiled, because EnterpriseAM says its launch was pushed to 24 December while Amwal Al Ghad calls it newly unveiled; the IMF board's meeting day; Thursday's investor flows by nationality, which could not be cross-checked against a second source today; Brent's Friday level in one Investing.com article ($85.57, -5%), which differs from the Reuters settlement used here; gold's weekly change; Thursday's turnover and breadth.",
+  "sourcesFoot": "All 21 StockAnalysis pages opened on Saturday morning and show Thursday 10 December as the latest session.",
+  "previous": "Nothing new today."
+ },
+ "previous": [
+  {
+   "date": "Friday, 11 December 2026",
+   "items": [
+    "Egypt's urban inflation jumps to 14.3% in November from 12.7%, beating every forecast in a Reuters poll, and core inflation also reaches 14.3% → the surprise, ahead of the fuel price rise, raises the odds the CBE hikes again at its 17 December meeting.",
+    "Wall Street tumbles about 3% on AI funding fears and a hawkish Fed, while oil drops 2% after the US House votes to end the Iran war and Netanyahu is ousted → global risk-off and lower oil pull in opposite directions for Egypt.",
+    "Gadi Eisenkot becomes Israel's prime minister after a 58-50 Knesset vote, replacing Netanyahu → a change in Israel's leadership could shift Gaza and regional policy.",
+    "Vodafone plans EGP 160 bn of investment in Egypt over three years, and the IMF board meets today on the final reviews → fresh foreign investment and up to $2.3 bn from the IMF support the pound."
+   ]
+  },
+  {
+   "date": "Thursday, 10 December 2026",
+   "items": [
+    "Egypt raises fuel prices from 9 December, with 92-octane at EGP 24.50 a litre and diesel at EGP 22.50, as oil averaged about $110 in October and November against a budget assumption of $75 → higher fuel costs feed inflation one week before the CBE's last meeting of the year.",
+    "The Fed raises rates by 25 bp to 4% to 4.25% in a unanimous vote and signals more hikes in 2027 → each Fed hike narrows the premium foreign investors earn on Egyptian T-bills.",
+    "Dangote picks Egypt for a 700,000 barrel-a-day refinery, and Qatari Diar's $29.7 bn North Coast city gets a golden licence → two large foreign projects add to the investment pipeline as the IMF programme ends.",
+    "The IMF board meets on Friday on Egypt's final reviews, with up to $2.3 bn at stake → approval would close the programme on 15 December with fresh dollar inflows."
+   ]
+  },
+  {
+   "date": "Wednesday, 9 December 2026",
+   "items": [
+    "Egypt's net international reserves hit a record $57.57 bn at end-November, above the IMF's $55 bn to $56 bn buffer → a stronger cushion supports the pound before the IMF programme ends on 15 December.",
+    "Short selling goes live on the EGX on 17 December, with Halan and Beltone among three brokers cleared → the tool deepens liquidity and is a step index providers watch.",
+    "The Fed decides today with a quarter-point hike from 3.75% to 4% widely priced in → a hike keeps the dollar firm and the bar high for foreign flows into Egypt.",
+    "A Houthi missile hits Riyadh's Kingdom Tower, injuring 13, as the US adds Iran sanctions → Gulf risk keeps Egypt's energy bill high; EnterpriseAM estimates close to $6 bn extra on oil and gas imports this year."
+   ]
+  },
+  {
+   "date": "Tuesday, 8 December 2026",
+   "items": [
+    "A busy week: the Fed is expected to hike to 4% to 4.25% on Wednesday, US inflation follows Thursday, the IMF board meets Friday on up to $2.3 bn, and the CBE meets on 17 December → the outcome sets the tone for the pound, Egyptian debt and the EGX into year-end.",
+    "The EGX30 rises 1.01% to 51,325.31 on Monday, led by Orascom Construction, Beltone and TMG → the index rebounds after three falls, though turnover stays 27.9% below average.",
+    "Egypt's trade deficit widens 42% to $5.3 bn in September as imports rise 21.2% → a wider gap keeps pressure on the pound despite stronger Suez and export income.",
+    "A court rejects EGP 1 bn of customs claims on a multinational's royalties, and a decree makes Mostakbal Misr pay part of its surplus to the Treasury → the ruling could cut costs for multinationals that make goods in Egypt."
+   ]
+  },
+  {
+   "date": "Monday, 7 December 2026",
+   "items": [
+    "The Fed is widely expected to raise rates by a quarter point on Wednesday to 4% to 4.25%, despite weak US jobs and Trump's call for a giant cut → a higher US rate keeps the dollar firm and pressure on emerging-market flows into Egypt.",
+    "Qalaa's board approves a study valuing Arab Refining Company at about $1.6 bn as it buys QatarEnergy's stake → a valuation well above book value signals upside in Qalaa's refining assets.",
+    "Gadi Eisenkot says he has formed an emergency government to end Netanyahu's rule, but has only 46 votes of the 61 needed → a change in Israel's leadership could shift Gaza policy and regional risk.",
+    "A Houthi drone hits Riyadh's Faisaliah Tower and oil rises 1.5% on tanker attacks around Hormuz → Gulf risk stays high, keeping pressure on shipping and Egypt's fuel bill."
+   ]
+  }
+ ],
+ "top": [
+  {
+   "what": "The IMF completes Egypt's final EFF and RSF reviews, unlocking about $2.3 bn and taking total disbursements to about $9.5 bn",
+   "why": "the last tranche lands as the programme ends on 15 December, supporting reserves and the pound.",
+   "ref": "s-imf"
+  },
+  {
+   "what": "The IMF expects Egypt's inflation to rise to about 15% by end-2026 before falling to the CBE's 7% target in late 2027",
+   "why": "the outlook keeps pressure on the CBE ahead of its 17 December meeting.",
+   "ref": "s-imf"
+  },
+  {
+   "what": "Brent plunges 6% to $84.77 on Friday as the US House votes to curb the Iran war and Netanyahu leaves office",
+   "why": "cheaper oil eases Egypt's fuel import bill days after the fuel price rise.",
+   "ref": "s-oil"
+  },
+  {
+   "what": "Iran bars ships that call at Israeli ports from the Strait of Hormuz for up to two years from 1 January",
+   "why": "the move adds a new layer of risk for Gulf and Red Sea shipping.",
+   "ref": "s-region"
+  }
+ ],
+ "kpis": [
+  {
+   "hero": true,
+   "k": "IMF funds unlocked",
+   "v": "~$2.3 bn",
+   "d": "$1.5 bn EFF + $0.8 bn RSF; total ~$9.5 bn",
+   "c": "up",
+   "m": "12 Dec · Amwal Al Ghad",
+   "flag": {
+    "t": "Final tranche",
+    "tone": "bull"
+   }
+  },
+  {
+   "hero": true,
+   "k": "IMF inflation outlook, end-2026",
+   "v": "~15%",
+   "d": "from 14.3% in November; 7% target in Q4 2027",
+   "c": "up",
+   "m": "12 Dec · Amwal Al Ghad",
+   "flag": {
+    "t": "Sticky",
+    "tone": "bear"
+   }
+  },
+  {
+   "hero": true,
+   "k": "Brent, Friday settlement",
+   "v": "$84.77",
+   "d": "-$5.41 (-6%); down more than 6% on the week",
+   "c": "dn",
+   "m": "11 Dec · Reuters via Investing.com",
+   "flag": {
+    "t": "Risk premium fades",
+    "tone": "bull"
+   },
+   "mini": {
+    "chart": "c-brent",
+    "block": 0
+   }
+  },
+  {
+   "hero": true,
+   "k": "EGX30 close",
+   "v": "50,725.17",
+   "d": "-0.44% on Thursday",
+   "c": "dn",
+   "m": "Thu 10 Dec · Amwal Al Ghad",
+   "flag": {
+    "t": "Sunday next",
+    "tone": "neu"
+   },
+   "mini": {
+    "chart": "c-egx30",
+    "block": 0
+   }
+  },
+  {
+   "hero": true,
+   "k": "Reserves against IMF metric",
+   "v": "~118%",
+   "d": "of the IMF adequacy metric at end-October",
+   "c": "up",
+   "m": "12 Dec · Amwal Al Ghad",
+   "flag": {
+    "t": "Buffer",
+    "tone": "bull"
+   },
+   "mini": {
+    "chart": "c-res",
+    "block": 0
+   }
+  },
+  {
+   "hero": true,
+   "k": "21K gold in Egypt, sell",
+   "v": "EGP 5,925",
+   "d": "-1.33% on Friday; buy 5,875",
+   "c": "dn",
+   "m": "Fri 11 Dec · Banky",
+   "flag": {
+    "t": "Easing",
+    "tone": "neu"
+   },
+   "mini": {
+    "chart": "c-gold21",
+    "block": 0
+   }
+  },
+  {
+   "k": "IMF growth forecast, FY2026/27",
+   "v": "4.7%",
+   "d": "primary surplus target 5% of GDP",
+   "c": "up",
+   "m": "12 Dec · Amwal Al Ghad"
+  },
+  {
+   "k": "Core inflation, November",
+   "v": "14.3%",
+   "d": "from 13.1%; +1.9% on the month",
+   "c": "up",
+   "m": "10 Dec · Amwal Al Ghad (CBE)"
+  },
+  {
+   "k": "EGX70 / EGX100",
+   "v": "17,062.74 / 22,789.23",
+   "d": "+0.27% / +0.08% on Thursday",
+   "c": "up",
+   "m": "Thu 10 Dec · Amwal Al Ghad"
+  },
+  {
+   "k": "S&P 500, Friday",
+   "v": "7,066.17",
+   "d": "+0.28%; about -3.2% on the week",
+   "c": "up",
+   "m": "11 Dec · Reuters via Investing.com"
+  },
+  {
+   "k": "Gold futures, February",
+   "v": "$3,748.80",
+   "d": "+0.08% at Friday's close",
+   "c": "up",
+   "m": "11 Dec · Investing.com"
+  },
+  {
+   "k": "Vodafone's planned investment",
+   "v": "EGP 160 bn",
+   "d": "over three years",
+   "c": "up",
+   "m": "10 Dec · Amwal Al Ghad"
+  },
+  {
+   "k": "Hormuz crossings, week to 6 Dec",
+   "v": "118",
+   "d": "+10.3% on the week before",
+   "c": "up",
+   "m": "11 Dec · Al Jazeera"
+  },
+  {
+   "k": "IMF disbursement to Pakistan",
+   "v": "~$1.2 bn",
+   "d": "after two programme reviews",
+   "c": "",
+   "m": "11 Dec · Reuters via Investing.com"
+  }
+ ],
+ "chartGroups": [
+  {
+   "id": "pulse",
+   "title": "Market pulse",
+   "sub": "How the EGX traded"
+  },
+  {
+   "id": "macro",
+   "title": "Macro pressure",
+   "sub": "Rates, oil, the IMF and the FX cushion"
+  },
+  {
+   "id": "context",
+   "title": "Story context",
+   "sub": "The numbers behind today's stories"
+  }
+ ],
+ "charts": [
+  {
+   "id": "c-egx30",
+   "group": "pulse",
+   "title": "EGX30: Thursday's close",
+   "sub": "Index points at close",
+   "ref": "s-egx",
+   "viz": [
+    {
+     "type": "bullet",
+     "v": 50725.17,
+     "display": "50,725.17",
+     "ref": 50949.4,
+     "refLabel": "Wed about 50,949 (derived)",
+     "tone": "bear"
+    }
+   ],
+   "cap": "Thursday's close is reported; Wednesday's level is derived from it and the reported 0.44% fall, so it is approximate.",
+   "derivedNote": true,
+   "source": "Amwal Al Ghad, 10 Dec"
+  },
+  {
+   "id": "c-flows",
+   "group": "pulse",
+   "title": "Who bought and who sold EGX stocks",
+   "sub": "Net equity flows by nationality, Thursday 10 Dec",
+   "ref": "s-egx",
+   "status": "unverified",
+   "viz": [],
+   "cap": "Amwal Al Ghad gives a breakdown, but no second source could be opened today to cross-check it, so the chart is left empty."
+  },
+  {
+   "id": "c-imf",
+   "group": "context",
+   "title": "What the IMF releases now",
+   "sub": "US dollars, bn",
+   "ref": "s-imf",
+   "viz": [
+    {
+     "type": "hbar",
+     "max": 10,
+     "items": [
+      {
+       "l": "Total disbursed under the programme",
+       "v": 9.5,
+       "display": "~$9.5 bn",
+       "kind": "hl"
+      },
+      {
+       "l": "Released now",
+       "v": 2.3,
+       "display": "~$2.3 bn"
+      },
+      {
+       "l": "Of which EFF",
+       "v": 1.5,
+       "display": "$1.5 bn",
+       "kind": "ref"
+      },
+      {
+       "l": "Of which RSF",
+       "v": 0.8,
+       "display": "$0.8 bn",
+       "kind": "ref"
+      }
+     ]
+    }
+   ],
+   "cap": "Figures as reported by Amwal Al Ghad from the IMF statement; total disbursements equal about SDR 7.11 bn.",
+   "source": "Amwal Al Ghad, 12 Dec"
+  },
+  {
+   "id": "c-gold21",
+   "group": "pulse",
+   "title": "21K gold in Egypt: Friday against the previous price",
+   "sub": "EGP per gram, sell",
+   "ref": "s-oil",
+   "viz": [
+    {
+     "type": "bullet",
+     "v": 5925,
+     "display": "EGP 5,925",
+     "ref": 6005,
+     "refLabel": "Previous EGP 6,005 (derived)",
+     "tone": "bear"
+    }
+   ],
+   "cap": "The previous price is derived from Banky's reported fall of EGP 80. Prices are before workmanship.",
+   "derivedNote": true,
+   "source": "Banky, 11 Dec"
+  },
+  {
+   "id": "c-brent",
+   "group": "macro",
+   "title": "Brent at Friday's settlement against Thursday's",
+   "sub": "US dollars per barrel",
+   "ref": "s-oil",
+   "viz": [
+    {
+     "type": "bullet",
+     "v": 84.77,
+     "display": "$84.77",
+     "ref": 90.18,
+     "refLabel": "Thu about $90.18 (derived)",
+     "tone": "bull"
+    }
+   ],
+   "cap": "Thursday's level is derived from Friday's settlement and its reported $5.41 fall. The budget's oil assumption is not re-verified today.",
+   "derivedNote": true,
+   "source": "Reuters via Investing.com, 11 Dec"
+  },
+  {
+   "id": "c-rates",
+   "group": "macro",
+   "title": "Egypt's inflation path, per the IMF",
+   "sub": "Per cent, year on year",
+   "ref": "s-imf",
+   "viz": [
+    {
+     "type": "hbar",
+     "max": 16,
+     "items": [
+      {
+       "l": "Expected by end-2026",
+       "v": 15,
+       "display": "~15%",
+       "kind": "bear"
+      },
+      {
+       "l": "Headline, November",
+       "v": 14.3,
+       "display": "14.3%",
+       "kind": "hl"
+      },
+      {
+       "l": "Core, November (CBE)",
+       "v": 14.3,
+       "display": "14.3%"
+      },
+      {
+       "l": "CBE target, Q4 2027",
+       "v": 7,
+       "display": "7% ±2",
+       "kind": "ref"
+      }
+     ]
+    }
+   ],
+   "cap": "The IMF expects inflation to peak around 15% before converging to the CBE target. CBE policy rates are not re-verified today; the MPC meets on 17 December.",
+   "source": "Amwal Al Ghad, 10 and 12 Dec"
+  },
+  {
+   "id": "c-res",
+   "group": "macro",
+   "title": "Gross reserves against the IMF adequacy metric",
+   "sub": "Per cent of the metric",
+   "ref": "s-imf",
+   "viz": [
+    {
+     "type": "bullet",
+     "v": 118,
+     "display": "~118%",
+     "ref": 100,
+     "refLabel": "Adequacy metric 100%",
+     "tone": "bull"
+    }
+   ],
+   "cap": "End-October coverage as cited by the IMF. The dollar level and FX and gold split are not re-verified today.",
+   "source": "Amwal Al Ghad, 12 Dec"
+  }
+ ],
+ "board": {
+  "bull": [
+   {
+    "n": "Banks (sector)",
+    "drv": "IMF $2.3 bn",
+    "r": "The final tranche supports FX liquidity.",
+    "c": "Medium",
+    "ref": "s-imf"
+   },
+   {
+    "n": "Fuel-intensive industry (sector)",
+    "drv": "Brent -6%",
+    "r": "Cheaper oil eases energy costs.",
+    "c": "Low",
+    "ref": "s-oil"
+   },
+   {
+    "n": "Telecom operators (sector)",
+    "drv": "Vodafone EGP 160 bn",
+    "r": "Large telecom investment supports the sector.",
+    "c": "Low",
+    "ref": "s-imf"
+   }
+  ],
+  "bear": [
+   {
+    "n": "Consumer goods (sector)",
+    "drv": "Inflation to ~15%",
+    "r": "Higher prices squeeze demand into 2027.",
+    "c": "Medium",
+    "ref": "s-imf"
+   },
+   {
+    "n": "Alexandria Mineral Oils",
+    "drv": "Brent -6%",
+    "r": "Lower oil weighs on the refiner.",
+    "c": "Low",
+    "ref": "s-oil"
+   },
+   {
+    "n": "Shipping and logistics (sector)",
+    "drv": "Hormuz ban",
+    "r": "New Iranian restrictions widen shipping risk.",
+    "c": "Medium",
+    "ref": "s-region"
+   }
+  ]
+ },
+ "chains": [
+  {
+   "t": "IMF exit to the pound",
+   "steps": [
+    "the IMF completes the final reviews",
+    "about $2.3 bn is released",
+    "reserves stay near records",
+    "the pound gets support as the programme ends"
+   ],
+   "so": "Bullish for banks."
+  },
+  {
+   "t": "Inflation outlook to rates",
+   "steps": [
+    "the IMF sees inflation near 15% by end-2026",
+    "fuel prices have just risen",
+    "real rates narrow",
+    "the CBE may hike on 17 December"
+   ],
+   "so": "Bearish for consumer stocks."
+  },
+  {
+   "t": "Oil slump to Egypt's budget",
+   "steps": [
+    "Brent falls 6% to $84.77",
+    "the Iran war premium fades",
+    "fuel import costs fall",
+    "subsidy pressure eases"
+   ],
+   "so": "Bullish for fuel-intensive sectors; bearish for refiners."
+  }
+ ],
+ "categories": [
+  "Global",
+  "Middle East",
+  "Egypt Economy",
+  "Egypt Politics",
+  "EGX Market",
+  "Sectors & Companies",
+  "Commodities",
+  "Regulation"
+ ],
+ "stories": [
+  {
+   "id": "s-imf",
+   "cat": "Egypt Economy",
+   "imp": "Bullish",
+   "key": {
+    "v": "~$2.3 bn",
+    "l": "IMF funds unlocked by the final reviews"
+   },
+   "h": "IMF completes Egypt's final reviews and releases about $2.3 bn",
+   "src": "Amwal Al Ghad; EnterpriseAM",
+   "url": "https://en.amwalalghad.com/imf-completes-final-egypt-loan-reviews-unlocks-2-3-bln-in-funding/",
+   "date": "10–12 Dec 2026",
+   "what": "The IMF board completes the eighth and final review of Egypt's 48-month EFF and the third RSF review, allowing Egypt to draw $1.5 bn and $800 mn, which takes total disbursements to about $9.5 bn. Gross reserves cover about 118% of the IMF's adequacy metric. The Fund projects 4.7% growth in FY2026/27 and expects headline inflation, at 14.3% in November, to rise to about 15% by end-2026 before falling to the CBE's 7% target in late 2027. Vodafone separately plans EGP 160 bn of investment over three years.",
+   "why": "Egypt completes the programme before it expires on 15 December.",
+   "aff": "Reserves, the pound, banks and policy credibility.",
+   "eg": "Fresh dollars support the pound, but sticky inflation keeps rates high.",
+   "egx": "Bullish for banks; bearish for consumer stocks on inflation.",
+   "names": "Commercial International Bank (bullish); consumer goods (bearish)."
+  },
+  {
+   "id": "s-oil",
+   "cat": "Commodities",
+   "imp": "Bullish",
+   "key": {
+    "v": "-6%",
+    "l": "Brent's fall on Friday"
+   },
+   "h": "Oil plunges 6% as the Iran war premium fades; Wall Street ends a losing week",
+   "src": "Reuters via Investing.com; Investing.com",
+   "url": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
+   "date": "11 Dec 2026",
+   "what": "Brent settles $5.41 lower at $84.77 on Friday and WTI at $77.20, after the US House votes to curb the Iran war and Netanyahu leaves office; Brent loses more than 6% on the week. The S&P 500 rises 0.28% to 7,066.17 on Friday but falls about 3.2% over the week on AI funding fears and the Fed's hawkish turn. Asian markets plunged on Friday, with Taiwan down 5.3%. February gold futures end at $3,748.80.",
+   "why": "Peace hopes and supply growth cut the war premium.",
+   "aff": "Egypt's import bill, the budget and global risk appetite.",
+   "eg": "Cheaper oil eases fuel subsidies and the trade deficit.",
+   "egx": "Bullish for fuel-intensive sectors; bearish for refiners.",
+   "names": "Alexandria Mineral Oils (bearish)."
+  },
+  {
+   "id": "s-egx",
+   "cat": "EGX Market",
+   "imp": "Neutral",
+   "key": {
+    "v": "50,725.17",
+    "l": "EGX30 at Thursday's close"
+   },
+   "h": "EGX30 ends the week at 50,725 before the IMF news",
+   "src": "Amwal Al Ghad; StockAnalysis.com",
+   "url": "https://en.amwalalghad.com/egx-closes-mixed-on-10-december/",
+   "date": "10 Dec 2026",
+   "what": "The EGX30 fell 0.44% to 50,725.17 on Thursday while the EGX70 rose 0.27% and the EGX100 0.08%; market cap is about EGP 4.09 tn. Core inflation rose to 14.3% in November, and the market now opens on Sunday after the IMF's final approval and Friday's oil slump.",
+   "why": "Investors waited for the IMF, inflation data and the CBE.",
+   "aff": "Blue chips and banks.",
+   "eg": "Sunday's session tests the IMF and oil news.",
+   "egx": "Neutral.",
+   "names": "Blue chips (sector)."
+  },
+  {
+   "id": "s-region",
+   "cat": "Middle East",
+   "imp": "Bearish",
+   "key": {
+    "v": "24 months",
+    "l": "Iran's Hormuz ban on ships calling at Israel"
+   },
+   "h": "Iran bars Israel-linked ships from Hormuz; Houthis fire at Riyadh again",
+   "src": "Al Jazeera; Investing.com",
+   "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
+   "date": "11–12 Dec 2026",
+   "what": "Iran says ships that call at Israeli ports from 1 January will be barred from the Strait of Hormuz for up to 24 months; Hormuz crossings rose 10.3% to 118 in the week to 6 December. UKMTO reports a tanker struck in Hormuz on Friday, and CENTCOM has redirected 170 vessels under the US blockade. Saudi defences intercept two Houthi missiles aimed at Riyadh. A US Senate bid to cut Iran war funding fails.",
+   "why": "The Iran war enters its tenth month with new shipping curbs.",
+   "aff": "Gulf shipping, insurance and oil.",
+   "eg": "Shipping risk threatens Red Sea and Suez traffic.",
+   "egx": "Bearish for shipping and logistics.",
+   "names": "Shipping and logistics (sector)."
+  }
+ ],
+ "week": [
+  {
+   "date": "Sun 13 Dec",
+   "iso": "2026-12-13",
+   "event": "EGX opens after the IMF approval and Friday's oil slump",
+   "why": "A test for banks and fuel-sensitive stocks."
+  },
+  {
+   "date": "Tue 15 Dec",
+   "iso": "2026-12-15",
+   "event": "CBE monthly inflation report",
+   "why": "Follows November's jump to 14.3%."
+  },
+  {
+   "date": "Tue 15 Dec",
+   "iso": "2026-12-15",
+   "event": "Egypt's IMF programmes end",
+   "why": "The IMF aims to take a staff-level deal on the final review to its board before this date; completion supports the pound."
+  },
+  {
+   "date": "Thu 17 Dec",
+   "iso": "2026-12-17",
+   "event": "CBE Monetary Policy Committee, last meeting of 2026",
+   "why": "The first test of whether the 29 October 100 bp hike is a one-off or the start of a cycle."
+  },
+  {
+   "date": "Thu 17 Dec",
+   "iso": "2026-12-17",
+   "event": "ECB decision",
+   "why": "Reuters sources call a hike all but certain, which would add to pressure on emerging-market carry."
+  },
+  {
+   "date": "Thu 24 Dec",
+   "iso": "2026-12-24",
+   "event": "Possible launch of the 2027 to 2030 economic programme",
+   "why": "EnterpriseAM reports the conference moved to this date."
+  }
+ ],
+ "sources": [
+  [
+   "Amwal Al Ghad, IMF completes final Egypt loan reviews, unlocks $2.3 bln in funding",
+   "https://en.amwalalghad.com/imf-completes-final-egypt-loan-reviews-unlocks-2-3-bln-in-funding/",
+   "12 Dec 2026"
+  ],
+  [
+   "EnterpriseAM, New fining powers, a cyber framework and an easier route to real estate funds",
+   "https://enterpriseam.com/egypt/2026/12/11/new-fining-powers-a-cyber-framework-and-an-easier-route-to-real-estate-funds/",
+   "11 Dec 2026"
+  ],
+  [
+   "EnterpriseAM, AM edition, 10 December 2026",
+   "https://enterpriseam.com/egypt/am-edition/",
+   "10 Dec 2026"
+  ],
+  [
+   "Amwal Al Ghad, EGX closes mixed on 10 December",
+   "https://en.amwalalghad.com/egx-closes-mixed-on-10-december/",
+   "10 Dec 2026"
+  ],
+  [
+   "Amwal Al Ghad, Egypt's annual core inflation rises to 14.3% in November",
+   "https://en.amwalalghad.com/egypts-annual-core-inflation-rises-to-14-3-in-november-cbe/",
+   "10 Dec 2026"
+  ],
+  [
+   "Amwal Al Ghad, Vodafone plans EGP160 bln investment in Egypt over 3 years",
+   "https://en.amwalalghad.com/vodafone-plans-egp160-bln-investment-in-egypt-over-3-years-presidency/",
+   "10 Dec 2026"
+  ],
+  [
+   "Investing.com (Reuters), Oil falls on US House vote to curb Iran war, Netanyahu departure",
+   "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
+   "11 Dec 2026"
+  ],
+  [
+   "Investing.com, Oil plummets 6% to lowest since August as Iran war risk premium fades",
+   "https://www.investing.com/news/commodities-news/oil-heads-for-weekly-loss-as-supply-outlook-outweighs-middle-east-risks-5080834",
+   "11 Dec 2026"
+  ],
+  [
+   "Investing.com, U.S. stocks mixed at close of trade",
+   "https://www.investing.com/news/stock-market-news/us-stocks-mixed-at-close-of-trade-dow-jones-industrial-average-down-032-5082709",
+   "11 Dec 2026"
+  ],
+  [
+   "Investing.com (Reuters), Nasdaq, S&P 500 end higher with pause in tech selling",
+   "https://www.investing.com/news/economy-news/us-stock-futures-inch-lower-after-ai-ratehike-bets-drive-selloff-5081520",
+   "11 Dec 2026"
+  ],
+  [
+   "Investing.com (Reuters), IMF clears $1.2 billion for Pakistan",
+   "https://www.investing.com/news/economy-news/imf-clears-12-billion-for-pakistan-5083071",
+   "11 Dec 2026"
+  ],
+  [
+   "Investing.com, Iran war threatens Gulf shipping as Tehran tightens Hormuz restrictions",
+   "https://www.investing.com/news/economy-news/iran-war-threatens-gulf-shipping-as-tehran-tightens-hormuz-restrictions-5083324",
+   "12 Dec 2026"
+  ],
+  [
+   "Al Jazeera, Iran's 24-month Hormuz ban on ships visiting Israeli ports: What we know",
+   "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
+   "11 Dec 2026"
+  ],
+  [
+   "Al Jazeera, Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
+   "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates",
+   "12 Dec 2026"
+  ],
+  [
+   "Al Jazeera, Asia's stock markets plunge as AI, interest rate fears rattle investors",
+   "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors",
+   "11 Dec 2026"
+  ],
+  [
+   "Al Jazeera, US Dems make last-minute push to stop Iran war funding",
+   "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff",
+   "11 Dec 2026"
+  ],
+  [
+   "Banky, Gold prices today in Egypt",
+   "https://www.bankygate.com/en/gold",
+   "11 Dec 2026"
+  ],
+  [
+   "StockAnalysis.com, EGX price history pages for the 21 stocks in the EGX table",
+   "https://stockanalysis.com/quote/egx/COMI/history/",
+   "10 Dec 2026"
+  ]
+ ],
+ "stocks": {
+  "asOf": "Thu 10 Dec 2026",
+  "iso": "2026-12-10",
+  "histLabels": [
+   "Thu 3 Dec",
+   "Sun 6 Dec",
+   "Mon 7 Dec",
+   "Tue 8 Dec",
+   "Wed 9 Dec",
+   "Thu 10 Dec"
+  ],
+  "indices": [
+   {
+    "n": "EGX30",
+    "sub": "Blue chips",
+    "v": 50725.17,
+    "d": -0.44,
+    "w": null
+   },
+   {
+    "n": "EGX70 EWI",
+    "sub": "Small and mid caps",
+    "v": 17062.74,
+    "d": 0.27,
+    "w": null
+   },
+   {
+    "n": "EGX100 EWI",
+    "sub": "Broad market",
+    "v": 22789.23,
+    "d": 0.08,
+    "w": null
+   },
+   {
+    "n": "EGX33 Shariah",
+    "sub": "Shariah compliant",
+    "v": 6091.23,
+    "d": -0.48,
+    "w": null
+   },
+   {
+    "n": "EGX35-LV",
+    "sub": "Low volatility",
+    "v": 5724.51,
+    "d": 0.2,
+    "w": null
+   }
+  ],
+  "equities": [
+   {
+    "t": "COMI",
+    "n": "Commercial International Bank (CIB)",
+    "sec": "Banks",
+    "px": 125.5,
+    "d": -0.37,
+    "w": -0.4,
+    "hist": [
+     126.0,
+     125.5,
+     126.89,
+     126.11,
+     125.97,
+     125.5
+    ],
+    "url": "https://stockanalysis.com/quote/egx/COMI/history/"
+   },
+   {
+    "t": "QNBE",
+    "n": "QNB Egypt",
+    "sec": "Banks",
+    "px": 55.6,
+    "d": -0.59,
+    "w": -2.46,
+    "hist": [
+     57.0,
+     57.0,
+     56.63,
+     56.22,
+     55.93,
+     55.6
+    ],
+    "url": "https://stockanalysis.com/quote/egx/QNBE/history/"
+   },
+   {
+    "t": "HDBK",
+    "n": "Housing and Development Bank",
+    "sec": "Banks",
+    "px": 99.24,
+    "d": -0.71,
+    "w": -3.67,
+    "hist": [
+     103.02,
+     101.32,
+     100.39,
+     98.96,
+     99.95,
+     99.24
+    ],
+    "url": "https://stockanalysis.com/quote/egx/HDBK/history/"
+   },
+   {
+    "t": "CIEB",
+    "n": "Credit Agricole Egypt",
+    "sec": "Banks",
+    "px": 23.53,
+    "d": 0.26,
+    "w": -1.63,
+    "hist": [
+     23.92,
+     23.52,
+     23.7,
+     23.91,
+     23.47,
+     23.53
+    ],
+    "url": "https://stockanalysis.com/quote/egx/CIEB/history/"
+   },
+   {
+    "t": "HRHO",
+    "n": "EFG Holding",
+    "sec": "NBFIs & fintech",
+    "px": 26.4,
+    "d": -0.79,
+    "w": -1.12,
+    "hist": [
+     26.7,
+     26.6,
+     27.3,
+     26.9,
+     26.61,
+     26.4
+    ],
+    "url": "https://stockanalysis.com/quote/egx/HRHO/history/"
+   },
+   {
+    "t": "EFIH",
+    "n": "e-finance",
+    "sec": "NBFIs & fintech",
+    "px": 24.08,
+    "d": 0.33,
+    "w": 0.33,
+    "hist": [
+     24.0,
+     23.51,
+     23.61,
+     23.57,
+     24.0,
+     24.08
+    ],
+    "url": "https://stockanalysis.com/quote/egx/EFIH/history/"
+   },
+   {
+    "t": "FWRY",
+    "n": "Fawry",
+    "sec": "NBFIs & fintech",
+    "px": 18.5,
+    "d": 0.05,
+    "w": 3.35,
+    "hist": [
+     17.9,
+     18.62,
+     18.5,
+     18.3,
+     18.49,
+     18.5
+    ],
+    "url": "https://stockanalysis.com/quote/egx/FWRY/history/"
+   },
+   {
+    "t": "TMGH",
+    "n": "Talaat Moustafa Group",
+    "sec": "Real estate",
+    "px": 87.65,
+    "d": -0.74,
+    "w": 0.17,
+    "hist": [
+     87.5,
+     87.3,
+     89.89,
+     90.7,
+     88.3,
+     87.65
+    ],
+    "url": "https://stockanalysis.com/quote/egx/TMGH/history/"
+   },
+   {
+    "t": "PHDC",
+    "n": "Palm Hills Developments",
+    "sec": "Real estate",
+    "px": 11.19,
+    "d": -0.97,
+    "w": 0.45,
+    "hist": [
+     11.14,
+     11.1,
+     11.43,
+     11.5,
+     11.3,
+     11.19
+    ],
+    "url": "https://stockanalysis.com/quote/egx/PHDC/history/"
+   },
+   {
+    "t": "EMFD",
+    "n": "Emaar Misr",
+    "sec": "Real estate",
+    "px": 12.33,
+    "d": -0.56,
+    "w": -3.67,
+    "hist": [
+     12.8,
+     12.8,
+     12.85,
+     12.75,
+     12.4,
+     12.33
+    ],
+    "url": "https://stockanalysis.com/quote/egx/EMFD/history/"
+   },
+   {
+    "t": "ETEL",
+    "n": "Telecom Egypt",
+    "sec": "Telecoms",
+    "px": 135.02,
+    "d": -2.15,
+    "w": 3.29,
+    "hist": [
+     130.72,
+     129.5,
+     132.7,
+     134.75,
+     137.99,
+     135.02
+    ],
+    "url": "https://stockanalysis.com/quote/egx/ETEL/history/"
+   },
+   {
+    "t": "SWDY",
+    "n": "Elsewedy Electric",
+    "sec": "Industrials",
+    "px": 114.0,
+    "d": -0.51,
+    "w": -1.69,
+    "hist": [
+     115.96,
+     116.89,
+     116.86,
+     115.87,
+     114.59,
+     114.0
+    ],
+    "url": "https://stockanalysis.com/quote/egx/SWDY/history/"
+   },
+   {
+    "t": "ORAS",
+    "n": "Orascom Construction",
+    "sec": "Construction",
+    "px": 728.0,
+    "d": -0.27,
+    "w": -1.36,
+    "hist": [
+     738.0,
+     722.52,
+     750.0,
+     749.9,
+     730.0,
+     728.0
+    ],
+    "url": "https://stockanalysis.com/quote/egx/ORAS/history/"
+   },
+   {
+    "t": "EGAL",
+    "n": "Egypt Aluminum",
+    "sec": "Basic materials",
+    "px": 288.19,
+    "d": -0.07,
+    "w": -2.81,
+    "hist": [
+     296.51,
+     291.5,
+     294.09,
+     289.29,
+     288.39,
+     288.19
+    ],
+    "url": "https://stockanalysis.com/quote/egx/EGAL/history/"
+   },
+   {
+    "t": "ABUK",
+    "n": "Abu Qir Fertilizers",
+    "sec": "Fertilizers & chemicals",
+    "px": 68.79,
+    "d": 0.98,
+    "w": -0.33,
+    "hist": [
+     69.02,
+     72.45,
+     70.83,
+     68.25,
+     68.12,
+     68.79
+    ],
+    "url": "https://stockanalysis.com/quote/egx/ABUK/history/"
+   },
+   {
+    "t": "MFPC",
+    "n": "Misr Fertilizers (Mopco)",
+    "sec": "Fertilizers & chemicals",
+    "px": 37.05,
+    "d": 1.37,
+    "w": -3.89,
+    "hist": [
+     38.55,
+     39.2,
+     38.2,
+     37.6,
+     36.55,
+     37.05
+    ],
+    "url": "https://stockanalysis.com/quote/egx/MFPC/history/"
+   },
+   {
+    "t": "SKPC",
+    "n": "Sidi Kerir Petrochemicals",
+    "sec": "Fertilizers & chemicals",
+    "px": 14.5,
+    "d": -0.68,
+    "w": -1.83,
+    "hist": [
+     14.77,
+     14.75,
+     14.7,
+     14.67,
+     14.6,
+     14.5
+    ],
+    "url": "https://stockanalysis.com/quote/egx/SKPC/history/"
+   },
+   {
+    "t": "AMOC",
+    "n": "Alexandria Mineral Oils",
+    "sec": "Energy",
+    "px": 11.29,
+    "d": -0.7,
+    "w": -4.24,
+    "hist": [
+     11.79,
+     11.8,
+     11.98,
+     11.5,
+     11.37,
+     11.29
+    ],
+    "url": "https://stockanalysis.com/quote/egx/AMOC/history/"
+   },
+   {
+    "t": "EAST",
+    "n": "Eastern Company",
+    "sec": "Food & consumer",
+    "px": 33.81,
+    "d": -0.59,
+    "w": 0.12,
+    "hist": [
+     33.77,
+     33.48,
+     33.5,
+     34.37,
+     34.01,
+     33.81
+    ],
+    "url": "https://stockanalysis.com/quote/egx/EAST/history/"
+   },
+   {
+    "t": "JUFO",
+    "n": "Juhayna Food Industries",
+    "sec": "Food & consumer",
+    "px": 21.98,
+    "d": 0.96,
+    "w": -0.5,
+    "hist": [
+     22.09,
+     22.09,
+     22.01,
+     22.0,
+     21.77,
+     21.98
+    ],
+    "url": "https://stockanalysis.com/quote/egx/JUFO/history/"
+   },
+   {
+    "t": "EFID",
+    "n": "Edita Food Industries",
+    "sec": "Food & consumer",
+    "px": 21.3,
+    "d": 0.0,
+    "w": 1.43,
+    "hist": [
+     21.0,
+     21.2,
+     20.8,
+     21.41,
+     21.3,
+     21.3
+    ],
+    "url": "https://stockanalysis.com/quote/egx/EFID/history/"
+   }
+  ],
+  "note": "Closes and one-day changes are as reported by StockAnalysis.com (delayed EGX data), opened on Saturday 12 December; Edita shows no change on Thursday. The 5-session change compares Thursday 10 December with Thursday 3 December and is derived. Index closes are from Amwal Al Ghad's 10 December report. 5-session index changes are not shown.",
+  "source": "StockAnalysis.com price history pages, opened 12 Dec; Amwal Al Ghad, 10 Dec"
+ },
+ "gold": {
+  "asOf": "Fri 11 Dec 2026",
+  "iso": "2026-12-11",
+  "source": "Banky",
+  "url": "https://www.bankygate.com/en/gold",
+  "ounceUsd": 3677.15,
+  "note": "jewellers' indicative sell prices, before workmanship",
+  "items": [
+   {
+    "k": "24K",
+    "unit": "per gram (buy 6,715)",
+    "v": 6770,
+    "d": -1.38
+   },
+   {
+    "k": "21K",
+    "unit": "per gram (buy 5,875)",
+    "v": 5925,
+    "d": -1.33
+   },
+   {
+    "k": "18K",
+    "unit": "per gram (buy 5,035)",
+    "v": 5080,
+    "d": -1.26
+   },
+   {
+    "k": "Gold pound",
+    "unit": "8 grams of 21K (buy 47,000)",
+    "v": 47400,
+    "d": -1.33
+   }
+  ]
+ }
+}
