@@ -78,5 +78,21 @@
   "why": "The freeze runs through December; a rise in fuel prices after that would lift costs across industry.",
   "source": "EnterpriseAM AM Edition, 29 Oct 2026",
   "url": "https://enterpriseam.com/egypt/am-edition/"
+ },
+ {
+  "iso": "2027-01-10",
+  "date": "Sun 10 Jan",
+  "event": "US-China trade truce expires",
+  "why": "The truce caps US tariffs on Chinese goods; USTR Greer favours only a short extension.",
+  "source": "Reuters via Investing.com, 15 Dec 2026",
+  "url": "https://www.investing.com/news/commodities-news/us-trade-chief-eyes-shortterm-china-truce-extension-ahead-of-trumpxi-dinner-5088340"
+ },
+ {
+  "iso": "2027-01-27",
+  "date": "Wed 27 Jan",
+  "event": "Fed decision (26-27 Jan meeting)",
+  "why": "Futures price about an 81.5% chance of another 25 bp hike, a headwind for EM currencies.",
+  "source": "Reuters via Investing.com, 16 Dec 2026",
+  "url": "https://www.investing.com/news/economy-news/dollarholds-groundas-traders-brace-for-more-rate-rises-5088739"
  }
 ]
