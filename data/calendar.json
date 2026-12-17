@@ -72,20 +72,20 @@
   "url": "https://finance.yahoo.com/economy/policy/articles/ecb-keeps-rates-unchanged-points-132927008.html"
  },
  {
-  "iso": "2026-12-31",
-  "date": "End-December",
-  "event": "Fuel price freeze ends",
-  "why": "The freeze runs through December; a rise in fuel prices after that would lift costs across industry.",
-  "source": "EnterpriseAM AM Edition, 29 Oct 2026",
-  "url": "https://enterpriseam.com/egypt/am-edition/"
- },
- {
   "iso": "2027-01-10",
   "date": "Sun 10 Jan",
   "event": "US-China trade truce expires",
   "why": "The truce caps US tariffs on Chinese goods; USTR Greer favours only a short extension.",
   "source": "Reuters via Investing.com, 15 Dec 2026",
   "url": "https://www.investing.com/news/commodities-news/us-trade-chief-eyes-shortterm-china-truce-extension-ahead-of-trumpxi-dinner-5088340"
+ },
+ {
+  "iso": "2027-01-14",
+  "date": "Thu 14 Jan",
+  "event": "Arab Energy Fund tender offer for Maridive closes",
+  "why": "Offer of $0.70 a share for up to 21.3% of Maridive; the result shows Gulf appetite for EGX energy services.",
+  "source": "EnterpriseAM, 17 Dec 2026",
+  "url": "https://enterpriseam.com/egypt/2026/12/17/arab-energy-funds-tender-offer-for-up-to-21-3-of-maridive-opens-today-at-usd-0-70-a-share/"
  },
  {
   "iso": "2027-01-27",
