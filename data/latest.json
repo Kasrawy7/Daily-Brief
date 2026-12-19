@@ -1,7 +1,7 @@
 {
  "edition": {
-  "date": "Friday, 18 December 2026",
-  "iso": "2026-12-18",
+  "date": "Saturday, 19 December 2026",
+  "iso": "2026-12-19",
   "place": "Cairo",
   "preparedFor": "Prepared for Abdelrahman · EGP base",
   "cutoffBadge": "Latest EGX close: Thu 17 Dec",
@@ -9,16 +9,25 @@
    "stage": "Weekend",
    "n": 1,
    "at": "09:22",
-   "ts": "2026-12-18T09:22:19+02:00"
+   "ts": "2026-12-19T09:22:22+02:00"
   }
  },
  "notes": {
-  "cutoff": "News to Friday morning Cairo time. The EGX is closed on Friday; the latest close is Thursday 17 December (EGX30 50,029.36) and the next session is Sunday. Oil is Thursday's settlement and Friday's Asian trade. Banky's gold board still carries its Thursday 17 December update. Bullish and bearish tags are directional reads of the news, not trade recommendations.",
-  "unverified": "Not verified and therefore left out: Thursday's investor flow amounts by nationality. Amwal Al Ghad and EnterpriseAM agree that non-Arab foreigners were the only net buyers, but Amwal Al Ghad's figures (foreign net buying of EGP 18.967 bn) exceed EnterpriseAM's reported turnover of EGP 5.1 bn and do not net to zero, so the amounts are not shown. Also left out: the CBE's detailed reasoning, which neither source gives beyond inflation and outlook uncertainty; EnterpriseAM's undated morning table showing the EGX30 at 49,006, which is Wednesday's close; the IRGC's claim of four tankers on fire in Hormuz, which Reuters could not verify.",
-  "sourcesFoot": "All 21 StockAnalysis pages opened on Friday morning show Thursday 17 December as the latest session.",
+  "cutoff": "News to Saturday morning Cairo time. The EGX is closed for the weekend; the latest close is Thursday 17 December (EGX30 50,029.36) and the next session is Sunday 20 December. Oil and Wall Street are Friday's settlement and close. Gold prices in EGP are Banky's Friday 18 December board. Bullish and bearish tags are directional reads of the news, not trade recommendations.",
+  "unverified": "Not verified and therefore left out: Thursday's investor flow amounts by nationality, because Amwal Al Ghad's figures (foreign net buying of EGP 18.967 bn) exceed EnterpriseAM's reported turnover of EGP 5.1 bn and do not net to zero, although both sources agree foreigners were the only net buyers; the dollar index level, which two Reuters and Investing.com articles give at different times of day (106.29 and 106.41); spot gold's Friday close, because the only article opened gives an intraday price; net international reserves and their FX and gold split, which no source opened today reports; the IRGC's claim of two tankers on fire in Hormuz.",
+  "sourcesFoot": "All 21 StockAnalysis pages opened on Saturday morning show Thursday 17 December as the latest session; the EGX does not trade on Friday or Saturday.",
   "previous": "Nothing new today."
  },
  "previous": [
+  {
+   "date": "Friday, 18 December 2026",
+   "items": [
+    "The CBE holds its overnight deposit rate at 20% and lending at 21%, against four of six analysts in EnterpriseAM's poll who expected a 100 bp hike → a hold eases pressure on borrowers and equity valuations, but leaves a thinner real-rate cushion with inflation at 14.3%.",
+    "The EGX30 jumps 2.09% to 50,029.36 on the first day of short selling, as foreigners are the only net buyers → banks and fintech lead a rebound above 50,000.",
+    "Iran hits at least eight tankers in a single day and Brent settles up 4% at $89.66 → higher oil raises Egypt's fuel import bill and threatens Red Sea traffic.",
+    "The ECB and Bank of Japan raise rates while the Bank of England holds in a 5-4 vote → global tightening keeps the dollar strong and EM funding costs high."
+   ]
+  },
   {
    "date": "Thursday, 17 December 2026",
    "items": [
@@ -54,36 +63,27 @@
     "TMG's EGP 1.4 tn The Spine becomes a licensed investment zone with a 12-year delivery window → it gives TMG a clear legal path for its largest project.",
     "Brent rebounds to $85.68 on Houthi threats to Saudi oil sites as the dollar holds near a 21-month high → oil and the dollar drive Egypt's import bill and the pound."
    ]
-  },
-  {
-   "date": "Sunday, 13 December 2026",
-   "items": [
-    "With inflation at 14.3% and fuel prices just raised, the CBE meets on Thursday 17 December; its deposit rate stands at 20% → the decision sets the tone for banks, the pound and EGX valuations into year-end.",
-    "The IMF releases Egypt's last $2.3 bn but lists unfinished reforms, including the state's economic footprint and a current account deficit of 5.1% of GDP → the programme ends on Tuesday with fresh dollars, but reform pressure stays.",
-    "Short selling starts on the EGX on 17 December with ten brokerages cleared, and Dsquares targets a 30% EGX float in 2H 2027 → new tools and listings deepen the market.",
-    "Oil ended last week down 6% on Friday at $84.77 as the US says its blockade has cut off Iran's oil exports to China → cheaper oil helps Egypt's import bill, while Gulf shipping risks persist."
-   ]
   }
  ],
  "top": [
   {
-   "what": "The CBE holds its overnight deposit rate at 20% and lending at 21%, against four of six analysts in EnterpriseAM's poll who expected a 100 bp hike",
-   "why": "a hold eases pressure on borrowers and equity valuations, but leaves a thinner real-rate cushion with inflation at 14.3%.",
+   "what": "After holding rates at 20%, the CBE says it expects inflation to rise further in December and to start easing in Q1 2027",
+   "why": "the hold gives equities relief, but December's print will test whether the CBE must hike in February.",
    "ref": "s-cbe"
   },
   {
-   "what": "The EGX30 jumps 2.09% to 50,029.36 on the first day of short selling, as foreigners are the only net buyers",
-   "why": "banks and fintech lead a rebound above 50,000.",
-   "ref": "s-market"
-  },
-  {
-   "what": "Iran hits at least eight tankers in a single day and Brent settles up 4% at $89.66",
-   "why": "higher oil raises Egypt's fuel import bill and threatens Red Sea traffic.",
+   "what": "Brent posts its best week since September, up 6.8% to $90.50, as Hormuz traffic runs about 80% below pre-war levels",
+   "why": "pricier oil raises Egypt's fuel import bill as the canal's recovery depends on calm shipping lanes.",
    "ref": "s-global"
   },
   {
-   "what": "The ECB and Bank of Japan raise rates while the Bank of England holds in a 5-4 vote",
-   "why": "global tightening keeps the dollar strong and EM funding costs high.",
+   "what": "The EGX enters Sunday after a 2.09% Thursday rally to 50,029.36 led by banks and fintech",
+   "why": "the first full week of short selling will test the rebound.",
+   "ref": "s-market"
+  },
+  {
+   "what": "Wall Street gains for a third day and the dollar heads for an eighth straight weekly rise",
+   "why": "a strong dollar and more Fed hikes keep pressure on EM currencies.",
    "ref": "s-cb"
   }
  ],
@@ -94,10 +94,10 @@
    "v": "20% / 21%",
    "d": "held on 17 December; main operation 20.5%",
    "c": "",
-   "m": "17–18 Dec · Amwal Al Ghad; EnterpriseAM",
+   "m": "17–18 Dec · EnterpriseAM; Amwal Al Ghad",
    "flag": {
-    "t": "Surprise hold",
-    "tone": "bull"
+    "t": "On hold",
+    "tone": "neu"
    },
    "mini": {
     "chart": "c-rates",
@@ -112,8 +112,8 @@
    "c": "up",
    "m": "Thu 17 Dec · Amwal Al Ghad; EnterpriseAM",
    "flag": {
-    "t": "Rebound",
-    "tone": "bull"
+    "t": "Reopens Sunday",
+    "tone": "neu"
    },
    "mini": {
     "chart": "c-egx30",
@@ -122,13 +122,13 @@
   },
   {
    "hero": true,
-   "k": "Brent, Thursday settlement",
-   "v": "$89.66",
-   "d": "+4.04%; about +5% on the week",
+   "k": "Brent, Friday settlement",
+   "v": "$90.50",
+   "d": "+0.9%; +6.8% on the week",
    "c": "up",
-   "m": "17–18 Dec · Reuters via Investing.com",
+   "m": "18 Dec · Investing.com",
    "flag": {
-    "t": "Tanker attacks",
+    "t": "Best week since Sep",
     "tone": "bear"
    },
    "mini": {
@@ -138,39 +138,53 @@
   },
   {
    "hero": true,
-   "k": "Tankers hit in one day",
-   "v": "8+",
-   "d": "record since the war began",
-   "c": "up",
-   "m": "17–18 Dec · Al Jazeera; Reuters",
+   "k": "Hormuz traffic vs pre-war",
+   "v": "~80% lower",
+   "d": "174 crossings in the past week (UKMTO)",
+   "c": "dn",
+   "m": "19 Dec · Investing.com",
    "flag": {
-    "t": "Escalation",
+    "t": "Shipping risk",
     "tone": "bear"
    }
   },
   {
    "hero": true,
    "k": "21K gold in Egypt, sell",
-   "v": "EGP 5,820",
-   "d": "-0.68% (Thursday board); buy 5,780",
-   "c": "dn",
-   "m": "Thu 17 Dec · Banky",
+   "v": "EGP 5,845",
+   "d": "+25 (+0.43%) on Friday; buy 5,805",
+   "c": "up",
+   "m": "Fri 18 Dec · Banky",
    "flag": {
-    "t": "Easing",
+    "t": "Firmer",
     "tone": "neu"
    }
   },
   {
    "hero": true,
-   "k": "ECB deposit rate",
-   "v": "2.75%",
-   "d": "+25 bp; BoE holds at 4.0%, BoJ hikes to 1.5%",
+   "k": "Suez Canal revenue, 2026 estimate",
+   "v": "$6.4 bn",
+   "d": "SCA chairman, as shipping lines return",
    "c": "up",
-   "m": "17–18 Dec · Reuters via Investing.com",
+   "m": "17 Dec · Amwal Al Ghad",
    "flag": {
-    "t": "Tightening",
-    "tone": "bear"
+    "t": "Recovering",
+    "tone": "bull"
    }
+  },
+  {
+   "k": "Urban and core inflation, November",
+   "v": "14.3%",
+   "d": "CBE sees more pressure in December",
+   "c": "up",
+   "m": "17 Dec · Amwal Al Ghad"
+  },
+  {
+   "k": "Real GDP growth, Q3 2026",
+   "v": "4.9%",
+   "d": "preliminary; from 4.7% the quarter before",
+   "c": "up",
+   "m": "17 Dec · Amwal Al Ghad (CBE)"
   },
   {
    "k": "EGX turnover, Thursday",
@@ -187,46 +201,32 @@
    "m": "17 Dec · Amwal Al Ghad"
   },
   {
-   "k": "Urban inflation, November",
-   "v": "14.3%",
-   "d": "real deposit rate about 5.7 points (derived)",
+   "k": "S&P 500, Friday close",
+   "v": "7,301.33",
+   "d": "+1.46%; +3.33% on the week",
    "c": "up",
-   "m": "15 Dec · EnterpriseAM"
-  },
-  {
-   "k": "Net international reserves, end-November",
-   "v": "$57.57 bn",
-   "d": "a record",
-   "c": "up",
-   "m": "15 Dec · EnterpriseAM"
-  },
-  {
-   "k": "S&P 500, Thursday close",
-   "v": "7,196.60",
-   "d": "+3.19%; Nasdaq +4.14%",
-   "c": "up",
-   "m": "17 Dec · Reuters via Investing.com"
-  },
-  {
-   "k": "Spot gold, Thursday",
-   "v": "$3,700.61",
-   "d": "+1.15%",
-   "c": "up",
-   "m": "17 Dec · Reuters via Investing.com"
-  },
-  {
-   "k": "US 10-year Treasury yield",
-   "v": "4.979%",
-   "d": "+8.4 bp on Thursday",
-   "c": "up",
-   "m": "17 Dec · Reuters via Investing.com"
-  },
-  {
-   "k": "Fed funds range",
-   "v": "4.00–4.25%",
-   "d": "unchanged since 9 December",
-   "c": "",
    "m": "18 Dec · Reuters via Investing.com"
+  },
+  {
+   "k": "Bank of Japan policy rate",
+   "v": "1.5%",
+   "d": "+25 bp; highest since 1995",
+   "c": "up",
+   "m": "18 Dec · Reuters via Investing.com; Al Jazeera"
+  },
+  {
+   "k": "Odds of a January Fed hike",
+   "v": "84%",
+   "d": "CME FedWatch",
+   "c": "up",
+   "m": "18 Dec · Reuters via Investing.com"
+  },
+  {
+   "k": "Fitch Brent forecast, 2027 average",
+   "v": "$80",
+   "d": "vs $90 average in 2026",
+   "c": "dn",
+   "m": "19 Dec · Investing.com"
   }
  ],
  "chartGroups": [
@@ -293,86 +293,58 @@
      "tone": "neu"
     }
    ],
-   "cap": "The CBE holds at 20%. The real deposit rate is about 5.7 points (derived) and would narrow if December inflation reaches the 15% some banks expect.",
+   "cap": "The real deposit rate is about 5.7 points (derived). The CBE expects inflation to rise in December on fuel prices before easing from Q1 2027 toward 7% (plus or minus 2) in Q4 2027.",
    "derivedNote": true,
-   "source": "Amwal Al Ghad, 17 Dec; EnterpriseAM, 15 and 18 Dec"
+   "source": "EnterpriseAM, 18 Dec; Amwal Al Ghad, 17 Dec"
   },
   {
-   "id": "c-cb",
+   "id": "c-fitch",
    "group": "context",
-   "title": "Central bank moves this week",
-   "sub": "Policy rate after the decision, per cent",
-   "ref": "s-cb",
+   "title": "Fitch's Brent outlook",
+   "sub": "Average Brent, US$ per barrel",
+   "ref": "s-global",
    "viz": [
     {
-     "type": "hbar",
-     "max": 22,
-     "items": [
-      {
-       "l": "CBE (hold)",
-       "v": 20,
-       "display": "20%",
-       "kind": "hl"
-      },
-      {
-       "l": "Bank of England (hold)",
-       "v": 4.0,
-       "display": "4.0%"
-      },
-      {
-       "l": "ECB (+25 bp)",
-       "v": 2.75,
-       "display": "2.75%"
-      },
-      {
-       "l": "Bank of Japan (+25 bp)",
-       "v": 1.5,
-       "display": "1.5%"
-      }
-     ]
+     "type": "bullet",
+     "v": 80,
+     "display": "$80 (2027)",
+     "ref": 90,
+     "refLabel": "2026 average $90",
+     "tone": "bull"
     }
    ],
-   "cap": "Deposit rate for the CBE and ECB; Bank Rate for the BoE; policy rate for the BoJ. The Fed's range is 4.00 to 4.25%.",
-   "source": "Amwal Al Ghad, 17 Dec; Reuters via Investing.com, 17–18 Dec"
+   "cap": "Fitch expects oil to ease next year even as Hormuz traffic stays far below pre-war levels.",
+   "source": "Investing.com, 19 Dec"
   },
   {
    "id": "c-brent",
    "group": "macro",
-   "title": "Brent at Thursday's settlement against Wednesday's",
+   "title": "Brent at Friday's settlement against Thursday's",
    "sub": "US dollars per barrel",
    "ref": "s-global",
    "viz": [
     {
      "type": "bullet",
-     "v": 89.66,
-     "display": "$89.66",
-     "ref": 86.18,
-     "refLabel": "Wed about $86.18 (derived)",
+     "v": 90.5,
+     "display": "$90.50",
+     "ref": 89.69,
+     "refLabel": "Thu about $89.69 (derived)",
      "tone": "bear"
     }
    ],
-   "cap": "Thursday's settlement is reported; Wednesday's level is derived from it and the reported $3.48 rise. Brent trades at $89.49 early Friday. The budget's oil assumption is not re-verified today.",
+   "cap": "Friday's settlement is reported; Thursday's level is derived from it and the reported 0.9% rise, so it is approximate. The budget's oil assumption is not re-verified today.",
    "derivedNote": true,
-   "source": "Reuters via Investing.com, 17–18 Dec"
+   "source": "Investing.com, 18 Dec"
   },
   {
    "id": "c-res",
    "group": "macro",
    "title": "Net international reserves",
-   "sub": "US$ bn, end-November",
+   "sub": "US$ bn",
    "ref": "s-cbe",
-   "viz": [
-    {
-     "type": "bullet",
-     "v": 57.57,
-     "display": "$57.57 bn",
-     "ref": 57.57,
-     "refLabel": "Record high",
-     "tone": "bull"
-    }
-   ],
-   "cap": "A record level, as EnterpriseAM reports. The FX and gold split is not verified today.",
-   "source": "EnterpriseAM, 15 Dec"
+   "status": "unverified",
+   "viz": [],
+   "cap": "No source opened today reports reserves or their FX and gold split, so the chart is left empty."
   }
  ],
  "board": {
@@ -380,51 +352,44 @@
    {
     "n": "Real estate developers (sector)",
     "drv": "CBE hold",
-    "r": "No hike keeps buyers' financing costs steady.",
+    "r": "Steady rates keep buyers' financing costs unchanged.",
     "c": "Medium",
     "ref": "s-cbe"
    },
    {
-    "n": "Fawry",
-    "drv": "+4.9% on Thursday",
-    "r": "It led the rebound as rate fears eased.",
-    "c": "Low",
-    "ref": "s-market"
-   },
-   {
     "n": "Commercial International Bank",
     "drv": "+3.11% on Thursday",
-    "r": "Foreign buying returned to the blue chip.",
+    "r": "Foreign buying lifted the blue chip.",
     "c": "Low",
     "ref": "s-market"
    },
    {
-    "n": "Telecom Egypt",
-    "drv": "+4.0% on Thursday",
-    "r": "It hit a new high in the six-session window.",
+    "n": "Canal-linked services (sector)",
+    "drv": "$6.4 bn revenue estimate",
+    "r": "Shipping lines are returning to the canal.",
     "c": "Low",
-    "ref": "s-market"
+    "ref": "s-region"
    }
   ],
   "bear": [
    {
     "n": "Fuel-intensive industry (sector)",
-    "drv": "Brent near $90",
-    "r": "Higher oil raises energy import costs.",
+    "drv": "Brent above $90",
+    "r": "Higher oil raises energy costs.",
     "c": "Medium",
     "ref": "s-global"
    },
    {
-    "n": "Juhayna",
-    "drv": "-2.0% on Thursday",
-    "r": "Consumer staples lag as inflation bites.",
-    "c": "Low",
-    "ref": "s-market"
+    "n": "Consumer goods (sector)",
+    "drv": "December inflation risk",
+    "r": "The CBE flags more price pressure from fuel.",
+    "c": "Medium",
+    "ref": "s-cbe"
    },
    {
     "n": "Shipping and logistics (sector)",
-    "drv": "Record tanker strikes",
-    "r": "Gulf and Red Sea risk raises insurance costs.",
+    "drv": "Hormuz traffic down ~80%",
+    "r": "Gulf shipping risk raises freight and insurance costs.",
     "c": "Medium",
     "ref": "s-global"
    }
@@ -432,32 +397,32 @@
  },
  "chains": [
   {
-   "t": "CBE hold to the EGX",
+   "t": "Fuel prices to the next CBE move",
    "steps": [
-    "most analysts expected a hike",
-    "the CBE holds at 20%",
-    "borrowing costs stay put",
-    "equity valuations get relief"
+    "fuel prices rose on 10 December",
+    "the CBE expects higher December inflation",
+    "the real rate narrows",
+    "a February hike stays possible"
    ],
-   "so": "Bullish for property and consumer stocks."
+   "so": "Bearish risk for consumer and property stocks."
   },
   {
-   "t": "Tanker strikes to Egypt's bill",
+   "t": "Hormuz to Egypt",
    "steps": [
-    "Iran hits eight tankers in a day",
-    "Brent rises 4% to $89.66",
-    "fuel imports cost more",
-    "pressure on the budget and the pound"
+    "Iran strikes tankers to break the blockade",
+    "Hormuz traffic falls about 80%",
+    "Brent tops $90",
+    "Egypt's fuel import bill rises"
    ],
    "so": "Bearish for fuel-intensive sectors."
   },
   {
-   "t": "Global tightening to EM",
+   "t": "Strong dollar to the pound",
    "steps": [
-    "the ECB and BoJ hike",
-    "the BoE signals February",
-    "global funding costs rise",
-    "EM carry trades face competition"
+    "the Fed signals more hikes",
+    "the dollar heads for an eighth weekly gain",
+    "EM currencies weaken",
+    "pressure on the pound"
    ],
    "so": "Neutral to bearish for foreign flows."
   }
@@ -476,21 +441,21 @@
   {
    "id": "s-cbe",
    "cat": "Egypt Economy",
-   "imp": "Bullish",
+   "imp": "Neutral",
    "key": {
     "v": "20%",
     "l": "CBE deposit rate, held"
    },
-   "h": "CBE holds rates despite expectations of a hike",
+   "h": "CBE holds rates and expects inflation to ease from Q1 2027",
    "src": "Amwal Al Ghad; EnterpriseAM",
-   "url": "https://en.amwalalghad.com/urgent-egypts-central-bank-keeps-key-interest-rates-unchanged-2/",
+   "url": "https://en.amwalalghad.com/explainer-why-egypts-central-bank-is-keeping-interest-rates-high/",
    "date": "17–18 Dec 2026",
-   "what": "The CBE's Monetary Policy Committee keeps the overnight deposit rate at 20%, the lending rate at 21% and the main operation rate at 20.5%. It cites recent inflation trends and uncertainty about the outlook. Four of six analysts in EnterpriseAM's pre-meeting poll had expected a 100 bp hike, while Deutsche Bank, Emirates NBD and NBK expected a hold. November urban inflation is 14.3% and net international reserves are a record $57.57 bn.",
-   "why": "The CBE weighs fuel-driven inflation against growth and a steady pound.",
-   "aff": "Borrowing costs, bank margins and equity valuations.",
-   "eg": "A hold supports borrowers and stocks, but a narrower real rate may test the pound.",
-   "egx": "Bullish for property and consumer stocks.",
-   "names": "Talaat Moustafa Group, real estate developers (bullish)."
+   "what": "The CBE keeps the overnight deposit rate at 20%, lending at 21% and the main operation at 20.5%, while four of six analysts polled by EnterpriseAM had expected a hike. Headline and core inflation both reached 14.3% in November. The CBE expects fuel price rises and base effects to push December inflation up, then expects disinflation to resume in Q1 2027 and reach 7%, plus or minus 2 points, in Q4 2027. Growth reaches a preliminary 4.9% in Q3 2026, and the CBE expects about 5.1% in FY2026/27.",
+   "why": "The CBE balances fuel-driven inflation against growth and recent tightening.",
+   "aff": "Rates, borrowing costs and consumer demand.",
+   "eg": "The hold helps borrowers now, but December's inflation print could revive hike talk.",
+   "egx": "Neutral; mildly bullish for property near term.",
+   "names": "Real estate developers (bullish); consumer goods (bearish)."
   },
   {
    "id": "s-market",
@@ -500,15 +465,15 @@
     "v": "+2.09%",
     "l": "EGX30 on Thursday"
    },
-   "h": "EGX30 jumps back above 50,000 as short selling starts",
+   "h": "EGX30 closes the week back above 50,000",
    "src": "Amwal Al Ghad; EnterpriseAM",
    "url": "https://en.amwalalghad.com/egyptian-stocks-close-week-mixed-17-dec-2026/",
    "date": "17 Dec 2026",
-   "what": "The EGX30 rises 2.09% to 50,029.36, while the EGX70 slips 0.82% and the EGX100 0.29%. Turnover is EGP 5.1 bn, 50.3% below the 90-day average, and non-Arab foreigners are the only net buyers. Fawry gains 4.9%, ADIB 4.4% and Telecom Egypt 4.0%; GB Corp, Juhayna and Orascom Construction lead losers. The FRA launches short selling on 80 EGX100 stocks after more than 20 live tests, and June futures list on the EGX30, CIB and TMG.",
-   "why": "Foreign buyers return to blue chips as new market tools launch.",
-   "aff": "Large caps, brokers and liquidity.",
-   "eg": "New hedging tools could draw more institutional money over time.",
-   "egx": "Bullish for blue chips and brokers.",
+   "what": "The EGX30 rises 2.09% to 50,029.36 on Thursday and is up 19.6% this year, while the EGX70 slips 0.82%. Turnover is EGP 5.1 bn, half the 90-day average, and foreigners are the only net buyers. Fawry gains 4.9%, ADIB 4.4% and Telecom Egypt 4.0%, while GB Corp and Juhayna lead losers. Short selling went live on 80 EGX100 securities the same day.",
+   "why": "The CBE decision and foreign buying lift blue chips.",
+   "aff": "Large caps and liquidity.",
+   "eg": "Sunday's session prices the hold and the first full week of short selling.",
+   "egx": "Bullish for blue chips.",
    "names": "Fawry, Commercial International Bank, Telecom Egypt (bullish)."
   },
   {
@@ -516,17 +481,17 @@
    "cat": "Commodities",
    "imp": "Bearish",
    "key": {
-    "v": "$89.66",
-    "l": "Brent at Thursday's settlement"
+    "v": "$90.50",
+    "l": "Brent at Friday's settlement"
    },
-   "h": "Iran hits a record eight tankers in a day; Brent nears $90",
-   "src": "Al Jazeera; Investing.com",
-   "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
-   "date": "17–18 Dec 2026",
-   "what": "Iran strikes at least eight oil tankers across the Gulf in 24 hours, six of them carrying crude, in retaliation for the US blockade; drones hit three tankers near Fujairah. Brent settles 4.04% higher at $89.66 and trades at $89.49 early Friday, on track for a weekly gain of more than 5%. Wall Street surges, with the S&P 500 up 3.19% to 7,196.60 on an AI rally.",
-   "why": "Iran is escalating attacks on shipping to break the US blockade.",
-   "aff": "Oil, freight insurance and Gulf shipping.",
-   "eg": "Higher oil raises Egypt's fuel import bill and threatens Suez traffic.",
+   "h": "Brent posts its best week since September as Hormuz traffic collapses",
+   "src": "Investing.com; Al Jazeera",
+   "url": "https://www.investing.com/news/commodities-news/oil-steady-after-twoday-rally-as-iran-tanker-attacks-threaten-supply-5094053",
+   "date": "18–19 Dec 2026",
+   "what": "Brent settles 0.9% higher at $90.50 and gains 6.8% on the week after Iran strikes at least eight tankers in a day. UKMTO says Hormuz traffic is about 80% below pre-war levels, with 174 crossings in the past week, and the US tightens sanctions on Iran's energy trade. Iran says it will seek compensation from Bahrain, Saudi Arabia, Qatar, the UAE and Jordan. Fitch still expects Brent to average $80 in 2027.",
+   "why": "Iran is targeting shipping to break the US naval blockade.",
+   "aff": "Oil, Gulf shipping and freight costs.",
+   "eg": "Higher oil raises Egypt's import bill and risks spilling into Red Sea traffic.",
    "egx": "Bearish for fuel-intensive sectors and shipping.",
    "names": "Shipping and logistics, fuel-intensive industry (sector)."
   },
@@ -535,17 +500,17 @@
    "cat": "Global",
    "imp": "Neutral",
    "key": {
-    "v": "2.75%",
-    "l": "ECB deposit rate after its hike"
+    "v": "+3.33%",
+    "l": "S&P 500 this week"
    },
-   "h": "ECB and Bank of Japan hike; Bank of England holds in a 5-4 vote",
-   "src": "Investing.com",
-   "url": "https://www.investing.com/news/economy-news/ecb-raises-rates-and-opens-door-to-further-hike-as-inflation-rises-5093243",
-   "date": "17–18 Dec 2026",
-   "what": "The ECB raises its deposit rate 25 bp to 2.75% and pushes its 2% inflation target back to 2029. The Bank of England holds at 4.0% in a 5-4 vote but says a February hike is possible. The Bank of Japan raises its rate to 1.5%, a 31-year high, with the yen near 161 per dollar. The US 10-year yield rises to 4.979%.",
-   "why": "War-driven energy costs push inflation up across major economies.",
-   "aff": "Global yields, the dollar and EM capital flows.",
-   "eg": "Higher global rates compete with Egyptian debt for foreign money.",
+   "h": "Wall Street rallies for a third day as the dollar extends its winning streak",
+   "src": "Investing.com; Al Jazeera",
+   "url": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535",
+   "date": "18 Dec 2026",
+   "what": "The S&P 500 rises 1.46% to 7,301.33 on Friday and 3.33% on the week. The Bank of Japan raises its rate to 1.5%, the highest since 1995, yet the yen stays near 161.7 per dollar and the dollar heads for an eighth weekly gain. Futures price an 84% chance of a January Fed hike. The US adds 47 entities to its trade blacklist over chip diversion to China.",
+   "why": "AI stocks recover while central banks keep tightening.",
+   "aff": "Global equities, the dollar and EM flows.",
+   "eg": "A strong dollar keeps pressure on the pound and on foreign appetite for EM.",
    "egx": "Neutral.",
    "names": "None directly."
   },
@@ -554,19 +519,19 @@
    "cat": "Middle East",
    "imp": "Neutral",
    "key": {
-    "v": "~400",
-    "l": "Gaza police recruits to train in Egypt"
+    "v": "$6.4 bn",
+    "l": "Suez Canal revenue expected in 2026"
    },
-   "h": "Egypt agrees to train a new Gaza police force; Israeli strike kills UN peacekeepers in Syria",
-   "src": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training",
+   "h": "Suez Canal expects $6.4 bn this year; Israel plans a long stay in Gaza",
+   "src": "Amwal Al Ghad; Al Jazeera",
+   "url": "https://en.amwalalghad.com/suez-canal-expects-6-4-bln-in-revenue-by-end-2026/",
    "date": "17–18 Dec 2026",
-   "what": "Egypt signs an agreement with the US-backed Board of Peace and Gaza's administration committee to train a new Palestinian police force, with nearly 400 recruits due in a 10-week programme from January. Qatar funds 2.7 million litres of fuel for Gaza. UN envoys demand Israel withdraw from southern Syria after an Israeli strike kills four Nepalese peacekeepers.",
-   "why": "Egypt deepens its role in Gaza's post-war security.",
-   "aff": "Regional stability and Gaza reconstruction.",
-   "eg": "A bigger role in Gaza could position Egyptian firms for reconstruction work.",
-   "egx": "Neutral; watch contractors.",
-   "names": "Contractors (sector)."
+   "what": "The Suez Canal Authority's chairman expects revenue to reach $6.4 bn by the end of 2026 as shipping lines resume transits. Israeli Prime Minister Eisenkot says troops will stay in Gaza for a very long time and sets an 18-month goal to destroy Hamas's capabilities. The UN Security Council approves a phased UNIFIL withdrawal from Lebanon in 2027 and extends the Golan observer mission after an Israeli shell killed four peacekeepers in Syria.",
+   "why": "Canal traffic recovers while regional conflicts remain unresolved.",
+   "aff": "FX inflows and regional risk.",
+   "eg": "Canal revenue supports dollar inflows, but Gaza and Gulf risks persist.",
+   "egx": "Neutral.",
+   "names": "Canal-linked services (sector)."
   }
  ],
  "week": [
@@ -574,7 +539,7 @@
    "date": "Sun 20 Dec",
    "iso": "2026-12-20",
    "event": "EGX reopens after the CBE hold",
-   "why": "First full session to price the decision and short selling."
+   "why": "First full week of short selling."
   },
   {
    "date": "Tue 22 Dec",
@@ -591,8 +556,8 @@
  ],
  "sources": [
   [
-   "Amwal Al Ghad, Egypt's central bank keeps key interest rates unchanged",
-   "https://en.amwalalghad.com/urgent-egypts-central-bank-keeps-key-interest-rates-unchanged-2/",
+   "Amwal Al Ghad, Explainer: Why Egypt's central bank is keeping interest rates high",
+   "https://en.amwalalghad.com/explainer-why-egypts-central-bank-is-keeping-interest-rates-high/",
    "17 Dec 2026"
   ],
   [
@@ -601,19 +566,14 @@
    "18 Dec 2026"
   ],
   [
-   "EnterpriseAM, Analysts are split on a second CBE hike",
-   "https://enterpriseam.com/egypt/2026/12/15/analysts-are-split-on-a-second-cbe-hike-after-inflation-jumped-to-14-3-and-fuel-prices-rose-about-10/",
-   "15 Dec 2026"
+   "EnterpriseAM, Weekend edition, 18 December 2026",
+   "https://enterpriseam.com/egypt/weekend",
+   "18 Dec 2026"
   ],
   [
-   "Amwal Al Ghad, Egyptian stocks close week mixed, 17 Dec 2026",
-   "https://en.amwalalghad.com/egyptian-stocks-close-week-mixed-17-dec-2026/",
-   "17 Dec 2026"
-  ],
-  [
-   "Amwal Al Ghad, Egypt launches short-selling mechanism covering 80 EGX100 stocks",
-   "https://en.amwalalghad.com/egypt-launches-short-selling-mechanism-covering-80-egx100-stocks/",
-   "17 Dec 2026"
+   "EnterpriseAM, Egypt homepage",
+   "https://enterpriseam.com/egypt/",
+   "19 Dec 2026"
   ],
   [
    "EnterpriseAM, What the markets are doing on 17 December 2026",
@@ -621,29 +581,34 @@
    "17 Dec 2026"
   ],
   [
-   "EnterpriseAM, AM edition, 17 December 2026",
-   "https://enterpriseam.com/egypt/am-edition/",
+   "Amwal Al Ghad, Egyptian stocks close week mixed, 17 Dec 2026",
+   "https://en.amwalalghad.com/egyptian-stocks-close-week-mixed-17-dec-2026/",
    "17 Dec 2026"
   ],
   [
-   "EnterpriseAM, PM edition, 17 December 2026",
-   "https://enterpriseam.com/egypt/pm-edition/",
+   "Amwal Al Ghad, Suez Canal expects $6.4 bln in revenue by end-2026",
+   "https://en.amwalalghad.com/suez-canal-expects-6-4-bln-in-revenue-by-end-2026/",
    "17 Dec 2026"
   ],
   [
-   "EnterpriseAM, Egypt homepage",
-   "https://enterpriseam.com/egypt/",
+   "Amwal Al Ghad, homepage",
+   "https://en.amwalalghad.com/",
+   "19 Dec 2026"
+  ],
+  [
+   "Investing.com, Brent posts best weekly advance since September",
+   "https://www.investing.com/news/commodities-news/oil-steady-after-twoday-rally-as-iran-tanker-attacks-threaten-supply-5094053",
    "18 Dec 2026"
   ],
   [
-   "Investing.com (Reuters), Bank of England holds rates but could move in February",
-   "https://www.investing.com/news/economy-news/bank-of-england-wrongfoots-investors-by-holding-rates-but-could-move-in-february-5092380",
-   "17 Dec 2026"
+   "Investing.com, Gold drops about 2% for the week as dollar surges",
+   "https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025",
+   "18 Dec 2026"
   ],
   [
-   "Investing.com (Reuters), ECB raises rates and opens door to further hike",
-   "https://www.investing.com/news/economy-news/ecb-raises-rates-and-opens-door-to-further-hike-as-inflation-rises-5093243",
-   "17 Dec 2026"
+   "Investing.com (Reuters), Stocks close higher for third day",
+   "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535",
+   "18 Dec 2026"
   ],
   [
    "Investing.com (Reuters), Bank of Japan raises rates to 31-year high",
@@ -651,54 +616,54 @@
    "18 Dec 2026"
   ],
   [
-   "Investing.com (Reuters), Oil prices settle up 4% as tanker attacks fan supply concerns",
-   "https://www.investing.com/news/commodities-news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns-5091414",
-   "17 Dec 2026"
-  ],
-  [
-   "Investing.com (Reuters), Oil heads for 5% weekly gain",
-   "https://www.investing.com/news/commodities-news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium-5094046",
+   "Investing.com (Reuters), Yen lower after BOJ hike, dollar on best run since 2023",
+   "https://www.investing.com/news/economy-news/yen-sags-as-markets-brace-for-boj-hike-dollar-eyes-best-run-since-2023-5093988",
    "18 Dec 2026"
   ],
   [
-   "Investing.com (Reuters), Nasdaq rises 4% as AI-linked shares rally",
-   "https://www.investing.com/news/economy-news/tech-bounce-lifts-stocks-ahead-of-ecb-boe-rate-decisions-5092134",
-   "17 Dec 2026"
+   "Investing.com, Iran war threatens Gulf recovery as U.S. tightens oil sanctions",
+   "https://www.investing.com/news/economy-news/iran-war-threatens-gulf-recovery-as-us-tightens-oil-sanctions-5096270",
+   "19 Dec 2026"
   ],
   [
-   "Al Jazeera, Iran war live: eight oil tankers hit in record single-day toll",
+   "Al Jazeera, Iran war updates: IRGC says 2 tankers on fire in Hormuz",
    "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll",
    "18 Dec 2026"
   ],
   [
-   "Al Jazeera, Iran attacks most tankers in single day since start of war",
-   "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
-   "17 Dec 2026"
-  ],
-  [
-   "Al Jazeera, UN envoys demand Israeli withdrawal from Syria",
-   "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed",
-   "17 Dec 2026"
-  ],
-  [
-   "Al Jazeera, Egypt signs agreement with Board of Peace Gaza body for police training",
-   "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training",
+   "Al Jazeera, Why Iran is demanding compensation from five Arab countries",
+   "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war",
    "18 Dec 2026"
   ],
   [
-   "Al Jazeera, Lutnick says indictment of Alice Huang very soon",
-   "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal",
-   "17 Dec 2026"
+   "Al Jazeera, Israeli military to remain in Gaza a very long time: Eisenkot",
+   "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot",
+   "18 Dec 2026"
   ],
   [
-   "Al Jazeera, Qatar grant aims to ease Gaza's fuel crisis",
-   "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis",
-   "17 Dec 2026"
+   "Al Jazeera, Israel strike on peacekeepers in Syria: what the investigation shows",
+   "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far",
+   "18 Dec 2026"
+  ],
+  [
+   "Al Jazeera, Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
+   "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal",
+   "18 Dec 2026"
+  ],
+  [
+   "Al Jazeera, US adds 47 entities to trade blacklist",
+   "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary",
+   "18 Dec 2026"
+  ],
+  [
+   "Al Jazeera, Japan hikes interest rates to highest level since 1995",
+   "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995",
+   "18 Dec 2026"
   ],
   [
    "Banky, Gold prices today in Egypt",
    "https://www.bankygate.com/en/gold",
-   "17 Dec 2026"
+   "18 Dec 2026"
   ],
   [
    "StockAnalysis.com, EGX price history pages for the 21 stocks in the EGX table",
@@ -1113,40 +1078,40 @@
     "url": "https://stockanalysis.com/quote/egx/EFID/history/"
    }
   ],
-  "note": "Closes and one-day changes are as reported by StockAnalysis.com (delayed EGX data), opened on Friday 18 December; Emaar Misr shows no change on Thursday. The 5-session change compares Thursday 17 December with Thursday 10 December and is derived. Index closes are from Amwal Al Ghad's 17 December report. 5-session index changes are not shown.",
-  "source": "StockAnalysis.com price history pages, opened 18 Dec; Amwal Al Ghad, 17 Dec"
+  "note": "Closes and one-day changes are as reported by StockAnalysis.com (delayed EGX data), opened on Saturday 19 December; Emaar Misr shows no change on Thursday. The 5-session change compares Thursday 17 December with Thursday 10 December and is derived. Index closes are from Amwal Al Ghad's 17 December report. 5-session index changes are not shown.",
+  "source": "StockAnalysis.com price history pages, opened 19 Dec; Amwal Al Ghad, 17 Dec"
  },
  "gold": {
-  "asOf": "Thu 17 Dec 2026",
-  "iso": "2026-12-17",
+  "asOf": "Fri 18 Dec 2026",
+  "iso": "2026-12-18",
   "source": "Banky",
   "url": "https://www.bankygate.com/en/gold",
-  "ounceUsd": 3680.8,
-  "note": "jewellers' indicative sell prices, before workmanship; Banky's latest board is dated Thursday 17 December, and the change is against its previous publication",
+  "ounceUsd": 3670.26,
+  "note": "jewellers' indicative sell prices, before workmanship; Banky's latest board is dated Friday 18 December, and the change is against its previous publication",
   "items": [
    {
     "k": "24K",
-    "unit": "per gram (buy 6,605)",
-    "v": 6650,
-    "d": -0.67
+    "unit": "per gram (buy 6,635)",
+    "v": 6680,
+    "d": 0.45
    },
    {
     "k": "21K",
-    "unit": "per gram (buy 5,780)",
-    "v": 5820,
-    "d": -0.68
+    "unit": "per gram (buy 5,805)",
+    "v": 5845,
+    "d": 0.43
    },
    {
     "k": "18K",
-    "unit": "per gram (buy 4,955)",
-    "v": 4990,
-    "d": -0.7
+    "unit": "per gram (buy 4,975)",
+    "v": 5010,
+    "d": 0.4
    },
    {
     "k": "Gold pound",
-    "unit": "8 grams of 21K (buy 46,240)",
-    "v": 46560,
-    "d": -0.68
+    "unit": "8 grams of 21K (buy 46,440)",
+    "v": 46760,
+    "d": 0.43
    }
   ]
  }
