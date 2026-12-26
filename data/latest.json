@@ -1,24 +1,33 @@
 {
  "edition": {
-  "date": "Friday, 25 December 2026",
-  "iso": "2026-12-25",
+  "date": "Saturday, 26 December 2026",
+  "iso": "2026-12-26",
   "place": "Cairo",
   "preparedFor": "Prepared for Abdelrahman · EGP base",
   "cutoffBadge": "Latest EGX close: Thu 24 Dec",
   "update": {
    "stage": "Weekend",
    "n": 1,
-   "at": "09:22",
-   "ts": "2026-12-25T09:22:14+02:00"
+   "at": "09:23",
+   "ts": "2026-12-26T09:23:25+02:00"
   }
  },
  "notes": {
-  "cutoff": "News to Friday morning Cairo time. The EGX is closed on Friday; the latest close is Thursday 24 December (EGX30 50,760.76). Oil and Wall Street are Thursday's Christmas Eve settlement and close; US markets are shut today. Gold prices in EGP are Banky's Thursday 24 December board. Bullish and bearish tags are directional reads of the news, not trade recommendations.",
-  "unverified": "Not verified and therefore left out: Thursday's investor flow amounts, because Amwal Al Ghad's figures (Arab net selling of about EGP 32.1 bn) far exceed EnterpriseAM's reported turnover of EGP 4.2 bn, though both agree Arab investors were the only net sellers; the starting points for the economic programme's targets, which differ between sources (5.1% or 5.4% growth, 58% or 60.8% private investment share); programme targets that appear only in a summarised part of EnterpriseAM's report, such as the current account deficit, interest-to-revenue and tax-to-GDP goals; a February Brent price of $88.23 quoted intraday, which does not match the $90.80 settlement for an unnamed contract; Iran's claim of 14 mine incidents, which the US Treasury rejects; net international reserves, which no source opened today reports.",
-  "sourcesFoot": "All 21 StockAnalysis pages opened on Friday morning show Thursday 24 December as the latest session.",
+  "cutoff": "News to Saturday morning Cairo time. The EGX is closed for the weekend; the latest close is Thursday 24 December (EGX30 50,760.76) and the next session is Sunday. Oil and Wall Street are Thursday's Christmas Eve settlement and close. Gold prices in EGP are Banky's Friday 25 December board. Bullish and bearish tags are directional reads of the news, not trade recommendations.",
+  "unverified": "Not verified and therefore left out: Thursday's investor flow amounts, because Amwal Al Ghad's figures (Arab net selling of about EGP 32.1 bn) far exceed EnterpriseAM's EGP 4.2 bn turnover, though both agree Arabs were the only net sellers; the economic programme's starting points, which differ between sources (5.1% or 5.4% growth, 58% or 60.8% private investment share), and its growth target, given as 6.8% by 2029/30 by Amwal Al Ghad and about 7% by 2030 by EnterpriseAM; the current account and interest-to-revenue targets, reported by EnterpriseAM only; CBE policy rates and net international reserves, which no source opened today reports.",
+  "sourcesFoot": "All 21 StockAnalysis pages opened on Saturday morning show Thursday 24 December as the latest session.",
   "previous": "Nothing new today."
  },
  "previous": [
+  {
+   "date": "Friday, 25 December 2026",
+   "items": [
+    "Egypt's 2027 to 2030 programme targets growth of 6.8% by 2029/30, inflation of 7% and a 67% private share of investment → it sets the post-IMF policy path, with more room for private firms and the Sovereign Fund.",
+    "The EGX30 slips 0.09% to 50,760.76 while fertiliser stocks lead, with MOPCO up 3.0% → the index holds a 21.4% gain for the year into the holiday weekend.",
+    "Tanker attacks off Oman leave two Indian crew missing while the US says Iran is lying about mine strikes → Gulf shipping risk keeps oil near $91 and threatens trade routes.",
+    "Trump says he will sign the chip export bill and China threatens resolute countermeasures → US-China tech tension persists despite the trade truce extension."
+   ]
+  },
   {
    "date": "Thursday, 24 December 2026",
    "items": [
@@ -54,36 +63,27 @@
     "The EGX30 rises 0.55% to 50,302.88 while small caps jump, with the EGX70 up 2.26% → the post-CBE rally broadens beyond blue chips.",
     "The coalition says the Houthis hit a gas facility in Jeddah after threatening Saudi Red Sea ports → the Red Sea risk to Suez traffic is rising again."
    ]
-  },
-  {
-   "date": "Sunday, 20 December 2026",
-   "items": [
-    "The CBE says October's pre-emptive hike keeps policy tight enough to absorb the fuel increase, and sets its next meeting for 28 January → the pound has firmed to 54.20 from 56.09 in late October and reserves are a record, giving the CBE room to wait.",
-    "The Houthis tell shipping to leave Saudi Red Sea ports and Iran says four more tankers hit mines in Hormuz → a wider Red Sea threat could undo the Suez Canal's recovery.",
-    "The AfDB approves a $500 mn concessional loan for Egypt's budget and Omterra signs a EUR 2.7 bn deal to run three big power plants → fresh external money supports the budget after the IMF exit.",
-    "Brent posts its best week since September, up 6.8% to $90.50 → pricier oil raises Egypt's fuel import bill."
-   ]
   }
  ],
  "top": [
   {
-   "what": "Egypt's 2027 to 2030 programme targets growth of 6.8% by 2029/30, inflation of 7% and a 67% private share of investment",
-   "why": "it sets the post-IMF policy path, with more room for private firms and the Sovereign Fund.",
+   "what": "Egypt's 2027 to 2030 programme targets 7% inflation, a 67% private share of investment, 3 mn jobs and a EGP 15,000 public-sector minimum wage",
+   "why": "the targets set expectations for policy and privatisation when the EGX reopens on Sunday.",
    "ref": "s-netp"
   },
   {
-   "what": "The EGX30 slips 0.09% to 50,760.76 while fertiliser stocks lead, with MOPCO up 3.0%",
-   "why": "the index holds a 21.4% gain for the year into the holiday weekend.",
-   "ref": "s-market"
+   "what": "China warns of resolute countermeasures, possibly including rare-earth curbs, as Trump says he will sign the chip export bill",
+   "why": "a new US-China front could hit global trade despite the truce extension.",
+   "ref": "s-global"
   },
   {
-   "what": "Tanker attacks off Oman leave two Indian crew missing while the US says Iran is lying about mine strikes",
-   "why": "Gulf shipping risk keeps oil near $91 and threatens trade routes.",
+   "what": "An air strike hits a vessel at Yemen's Ras Isa port and Sudan says RSF fighters crossed from Ethiopia",
+   "why": "conflicts on the Red Sea and Egypt's southern flank are intensifying.",
    "ref": "s-region"
   },
   {
-   "what": "Trump says he will sign the chip export bill and China threatens resolute countermeasures",
-   "why": "US-China tech tension persists despite the trade truce extension.",
+   "what": "Brent ends a holiday-shortened week at $90.80 and is set for a 48% gain in 2026",
+   "why": "a much higher oil bill has weighed on Egypt's external accounts this year.",
    "ref": "s-global"
   }
  ],
@@ -96,7 +96,7 @@
    "c": "dn",
    "m": "Thu 24 Dec · Amwal Al Ghad; EnterpriseAM",
    "flag": {
-    "t": "Flat",
+    "t": "Reopens Sunday",
     "tone": "neu"
    },
    "mini": {
@@ -106,25 +106,9 @@
   },
   {
    "hero": true,
-   "k": "Growth target, FY2029/30",
-   "v": "6.8%",
-   "d": "from 5.1% in FY2025/26",
-   "c": "up",
-   "m": "24 Dec · Amwal Al Ghad",
-   "flag": {
-    "t": "Post-IMF plan",
-    "tone": "bull"
-   },
-   "mini": {
-    "chart": "c-netp",
-    "block": 0
-   }
-  },
-  {
-   "hero": true,
    "k": "Inflation target, by 2030",
    "v": "7%",
-   "d": "from about 13% to 14% now",
+   "d": "under the 2027 to 2030 programme",
    "c": "dn",
    "m": "24 Dec · Amwal Al Ghad; EnterpriseAM",
    "flag": {
@@ -134,14 +118,26 @@
   },
   {
    "hero": true,
+   "k": "Private share of investment, target",
+   "v": "67%",
+   "d": "both outlets report the same target",
+   "c": "up",
+   "m": "24 Dec · Amwal Al Ghad; EnterpriseAM",
+   "flag": {
+    "t": "Private sector",
+    "tone": "bull"
+   }
+  },
+  {
+   "hero": true,
    "k": "Brent, Thursday settlement",
    "v": "$90.80",
-   "d": "+0.17%; +0.9% on the week",
+   "d": "+0.9% on the week; set for +48% in 2026",
    "c": "up",
    "m": "24 Dec · Reuters via Investing.com",
    "flag": {
-    "t": "Holding near $91",
-    "tone": "neu"
+    "t": "Costly year",
+    "tone": "bear"
    },
    "mini": {
     "chart": "c-brent",
@@ -151,40 +147,40 @@
   {
    "hero": true,
    "k": "21K gold in Egypt, sell",
-   "v": "EGP 5,630",
-   "d": "-5 (-0.09%); buy 5,600",
+   "v": "EGP 5,620",
+   "d": "-10 (-0.18%); buy 5,590",
    "c": "dn",
-   "m": "Thu 24 Dec · Banky",
+   "m": "Fri 25 Dec · Banky",
    "flag": {
-    "t": "Steady",
+    "t": "Easing",
     "tone": "neu"
    }
   },
   {
    "hero": true,
-   "k": "Public-sector minimum wage target",
-   "v": "EGP 15,000",
-   "d": "by FY2029/30",
-   "c": "up",
-   "m": "24 Dec · Amwal Al Ghad",
-   "flag": {
-    "t": "Consumer boost",
-    "tone": "bull"
-   }
-  },
-  {
    "k": "Jobs target",
    "v": "3 mn",
    "d": "unemployment to 5.5% by 2030",
    "c": "up",
+   "m": "24 Dec · Amwal Al Ghad",
+   "flag": {
+    "t": "Post-IMF plan",
+    "tone": "bull"
+   }
+  },
+  {
+   "k": "Public-sector minimum wage target",
+   "v": "EGP 15,000",
+   "d": "by 2030",
+   "c": "up",
    "m": "24 Dec · Amwal Al Ghad"
   },
   {
-   "k": "Private share of investment, target",
-   "v": "67%",
-   "d": "by 2030",
+   "k": "Housing units planned",
+   "v": "400k + 700k",
+   "d": "units in two housing targets",
    "c": "up",
-   "m": "24 Dec · Amwal Al Ghad; EnterpriseAM"
+   "m": "24 Dec · Amwal Al Ghad"
   },
   {
    "k": "EGX turnover, Thursday",
@@ -194,13 +190,6 @@
    "m": "24 Dec · EnterpriseAM"
   },
   {
-   "k": "EGX market capitalisation",
-   "v": "EGP 4.03 tn",
-   "d": "Thursday close",
-   "c": "up",
-   "m": "24 Dec · Amwal Al Ghad"
-  },
-  {
    "k": "EGP per dollar, mid-December",
    "v": "~54",
    "d": "against about 47.5 a year earlier",
@@ -208,23 +197,30 @@
    "m": "25 Dec · EnterpriseAM"
   },
   {
-   "k": "Dollar index",
-   "v": "106.05",
-   "d": "on course for a 7.9% gain in 2026",
+   "k": "Iran seaborne crude exports",
+   "v": "effectively halted",
+   "d": "from 1.7-1.8 mn bpd before the war, per the IMF",
+   "c": "dn",
+   "m": "25 Dec · Al Jazeera"
+  },
+  {
+   "k": "Dollar index, 2026",
+   "v": "+7.9%",
+   "d": "best year since 2022; 106.05",
    "c": "up",
    "m": "24 Dec · Reuters via Investing.com"
   },
   {
-   "k": "S&P 500, Christmas Eve close",
-   "v": "7,430.92",
-   "d": "+0.71%; +1.78% on the week",
+   "k": "S&P 500, week",
+   "v": "+1.78%",
+   "d": "Christmas Eve close 7,430.92",
    "c": "up",
    "m": "24 Dec · Reuters via Investing.com"
   },
   {
    "k": "Spot gold, Thursday",
    "v": "$3,632",
-   "d": "+0.2%; weakest year since 2013 in sight",
+   "d": "+0.2%; dollar index 106.04",
    "c": "up",
    "m": "24 Dec · Investing.com"
   }
@@ -280,59 +276,59 @@
   {
    "id": "c-rates",
    "group": "macro",
-   "title": "Policy rate against inflation",
+   "title": "CBE policy rates",
    "sub": "Per cent",
    "ref": "s-netp",
-   "viz": [
-    {
-     "type": "bullet",
-     "v": 20,
-     "display": "20%",
-     "ref": 14.3,
-     "refLabel": "Inflation 14.3%",
-     "tone": "neu"
-    }
-   ],
-   "cap": "EnterpriseAM refers to a 20% policy rate and 14.3% inflation. The real rate is about 5.7 points (derived). The programme targets 7% inflation by 2030.",
-   "derivedNote": true,
-   "source": "EnterpriseAM, 24–25 Dec"
+   "status": "unverified",
+   "viz": [],
+   "cap": "No source opened today states the CBE's current rates, so the chart is left empty."
   },
   {
-   "id": "c-netp",
+   "id": "c-pce",
    "group": "context",
-   "title": "Growth target in the 2027 to 2030 programme",
-   "sub": "Real GDP growth, per cent",
-   "ref": "s-netp",
+   "title": "Brent and the dollar in 2026",
+   "sub": "Per cent change this year",
+   "ref": "s-global",
    "viz": [
     {
-     "type": "bullet",
-     "v": 6.8,
-     "display": "6.8% (FY2029/30 target)",
-     "ref": 5.1,
-     "refLabel": "FY2025/26: 5.1%",
-     "tone": "bull"
+     "type": "hbar",
+     "max": 50,
+     "items": [
+      {
+       "l": "Brent",
+       "v": 48,
+       "display": "+48%",
+       "kind": "hl"
+      },
+      {
+       "l": "Dollar index",
+       "v": 7.9,
+       "display": "+7.9%"
+      }
+     ]
     }
    ],
-   "cap": "Planning minister's figures as reported by Amwal Al Ghad. EnterpriseAM reports the target as about 7% by 2030.",
-   "source": "Amwal Al Ghad, 24 Dec; EnterpriseAM, 24 Dec"
+   "cap": "Both are year-to-date moves reported by Reuters on 24 December.",
+   "source": "Reuters via Investing.com, 24 Dec"
   },
   {
    "id": "c-brent",
    "group": "macro",
-   "title": "Brent at Thursday's settlement against Wednesday's",
+   "title": "Brent at Thursday's settlement",
    "sub": "US dollars per barrel",
-   "ref": "s-region",
+   "ref": "s-global",
    "viz": [
     {
      "type": "bullet",
      "v": 90.8,
      "display": "$90.80",
      "ref": 90.65,
-     "refLabel": "Wed settlement $90.65",
+     "refLabel": "Wed about $90.65 (derived)",
      "tone": "neu"
     }
    ],
-   "cap": "Both settlements are reported by Reuters via Investing.com; Brent is set to rise 48% in 2026. The contract month is not named, and the budget's oil assumption is not re-verified today.",
+   "cap": "Thursday's settlement is reported; Wednesday's level is derived from it and the reported 15-cent rise. The contract month is not named, and the budget's oil assumption is not re-verified today.",
+   "derivedNote": true,
    "source": "Reuters via Investing.com, 24 Dec"
   },
   {
@@ -349,18 +345,11 @@
  "board": {
   "bull": [
    {
-    "n": "Misr Fertilizers Production (MOPCO)",
-    "drv": "+3.0% on Thursday",
-    "r": "It led Thursday's gainers.",
+    "n": "Real estate developers (sector)",
+    "drv": "housing unit targets",
+    "r": "The programme includes large housing targets.",
     "c": "Low",
-    "ref": "s-market"
-   },
-   {
-    "n": "Orascom Construction",
-    "drv": "+2.7% on Thursday",
-    "r": "It ranked among Thursday's top gainers.",
-    "c": "Low",
-    "ref": "s-market"
+    "ref": "s-netp"
    },
    {
     "n": "Consumer goods (sector)",
@@ -370,67 +359,67 @@
     "ref": "s-netp"
    },
    {
-    "n": "Real estate developers (sector)",
-    "drv": "1.1 mn housing units planned",
-    "r": "The programme includes large housing targets.",
+    "n": "Misr Fertilizers Production (MOPCO)",
+    "drv": "+3.0% on Thursday",
+    "r": "It led Thursday's gainers.",
     "c": "Low",
-    "ref": "s-netp"
+    "ref": "s-market"
    }
   ],
   "bear": [
    {
-    "n": "Commercial International Bank",
-    "drv": "-1.7% on Thursday",
-    "r": "It led Thursday's losers after Wednesday's rally.",
-    "c": "Low",
-    "ref": "s-market"
-   },
-   {
-    "n": "State-linked firms (sector)",
-    "drv": "State withdrawal plan",
-    "r": "The state aims to exit sectors where private firms do better.",
-    "c": "Low",
-    "ref": "s-netp"
-   },
-   {
     "n": "Shipping and logistics (sector)",
-    "drv": "Tanker attacks off Oman",
-    "r": "Gulf shipping risk raises insurance costs.",
+    "drv": "Ras Isa strike and a tanker hit off Saudi Arabia",
+    "r": "Red Sea risk keeps freight and insurance costs high.",
     "c": "Medium",
     "ref": "s-region"
+   },
+   {
+    "n": "Tech-linked exporters (sector)",
+    "drv": "US-China chip dispute",
+    "r": "Possible rare-earth curbs could disrupt supply chains.",
+    "c": "Low",
+    "ref": "s-global"
+   },
+   {
+    "n": "Commercial International Bank",
+    "drv": "-1.7% on Thursday",
+    "r": "It led Thursday's losers.",
+    "c": "Low",
+    "ref": "s-market"
    }
   ]
  },
  "chains": [
   {
-   "t": "Economic programme to markets",
+   "t": "Programme targets to the EGX",
    "steps": [
-    "the programme targets 6.8% growth",
-    "the private share of investment rises to 67%",
-    "the state exits some sectors",
-    "privatisation and private investment pick up"
+    "the plan targets 7% inflation and a 67% private investment share",
+    "the state plans to exit some sectors",
+    "investors look for privatisation details",
+    "Sunday's session prices the plan"
    ],
    "so": "Bullish for private-sector names if delivered."
   },
   {
-   "t": "Higher wages to consumption",
+   "t": "Chip curbs to trade",
    "steps": [
-    "the public minimum wage target is EGP 15,000",
-    "3 mn jobs are targeted",
-    "household income rises",
-    "consumer demand improves"
+    "Trump will sign the chip export bill",
+    "China threatens countermeasures",
+    "rare-earth curbs are considered",
+    "global supply chains face new risk"
    ],
-   "so": "Bullish for consumer stocks over time; adds to wage costs."
+   "so": "Mildly bearish for global risk appetite."
   },
   {
-   "t": "Gulf attacks to oil",
+   "t": "Red Sea strikes to the canal",
    "steps": [
-    "tankers are hit off Oman and Iraq",
-    "the US disputes Iran's mine claims",
-    "Brent holds near $91",
-    "Egypt's fuel bill stays high"
+    "an air strike hits a vessel at Ras Isa",
+    "a projectile hits a tanker off Saudi Arabia",
+    "Red Sea shipping risk stays high",
+    "Suez traffic recovery is at risk"
    ],
-   "so": "Bearish for fuel-intensive sectors."
+   "so": "Bearish for canal-linked and shipping names."
   }
  ],
  "categories": [
@@ -449,19 +438,57 @@
    "cat": "Egypt Economy",
    "imp": "Bullish",
    "key": {
-    "v": "6.8%",
-    "l": "growth target for FY2029/30"
+    "v": "67%",
+    "l": "private share of investment targeted by 2030"
    },
-   "h": "Egypt's post-IMF programme targets 6.8% growth, 7% inflation and 3 mn jobs",
+   "h": "Egypt's 2027 to 2030 programme bets on private investment, jobs and wages",
    "src": "Amwal Al Ghad; EnterpriseAM",
    "url": "https://en.amwalalghad.com/egypt-targets-egp-15000-minimum-wage-by-2030-under-economic-programme/",
-   "date": "24 Dec 2026",
-   "what": "The government's 2027 to 2030 National Economic Transformation Programme targets real growth of 6.8% by FY2029/30 from 5.1% in FY2025/26, inflation down to 7%, and a 67% private share of investment. It aims for 3 mn jobs, unemployment of 5.5%, a public-sector minimum wage of EGP 15,000 and 1.1 mn housing units. EnterpriseAM reports that the state will withdraw from sectors where private firms are more efficient and move underused assets to the Sovereign Fund and the Future of Egypt Authority. The programme sets ceilings for public debt, guarantees and public investment, without figures in the reports read.",
-   "why": "Egypt needs a policy anchor after the IMF programme ended on 15 December.",
-   "aff": "Privatisation, public finances, wages and investment.",
-   "eg": "Credible delivery could draw private and foreign investment.",
-   "egx": "Bullish for private-sector and consumer names if delivered.",
-   "names": "Consumer goods, real estate developers (sector)."
+   "date": "24–25 Dec 2026",
+   "what": "The government's economic programme to 2030 targets inflation of 7%, a 67% private share of investment, 3 mn jobs and unemployment of 5.5%. Amwal Al Ghad reports a minimum wage target of EGP 15,000 by 2030, support for 4.7 mn families and housing targets of 400,000 and 700,000 units. EnterpriseAM reports plans for tax revenue to rise from 13% to 15% of GDP, a state withdrawal from some activities and the transfer of assets to the Sovereign Fund and the Future of Egypt Authority.",
+   "why": "EnterpriseAM describes it as Egypt's post-IMF plan, so it sets the policy path ahead.",
+   "aff": "Privatisation, public finances, wages and housing.",
+   "eg": "Delivery on private-sector targets could draw investment; slippage would hurt credibility.",
+   "egx": "Bullish for private-sector, property and consumer names if delivered.",
+   "names": "Real estate developers, consumer goods (sector)."
+  },
+  {
+   "id": "s-global",
+   "cat": "Global",
+   "imp": "Bearish",
+   "key": {
+    "v": "+48%",
+    "l": "Brent in 2026, per Reuters"
+   },
+   "h": "China threatens countermeasures as Trump moves to sign chip export curbs",
+   "src": "Investing.com; Al Jazeera",
+   "url": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
+   "date": "24–25 Dec 2026",
+   "what": "Trump says he will sign the chip export controls bill into law, and China threatens resolute countermeasures, with a rare-earth ban among the possibilities reported. China plans higher fiscal spending in 2027 but gave no figures. Brent settled at $90.80 on Christmas Eve, up 0.9% on the week and set for a 48% gain in 2026, while the dollar index heads for a 7.9% annual gain, its best year since 2022.",
+   "why": "Tech rivalry continues outside the tariff truce.",
+   "aff": "Tech supply chains, commodities and the dollar.",
+   "eg": "A strong dollar and high oil weighed on Egypt this year; a new trade fight adds risk.",
+   "egx": "Mildly bearish for global risk appetite.",
+   "names": "Tech-linked exporters (sector)."
+  },
+  {
+   "id": "s-region",
+   "cat": "Middle East",
+   "imp": "Bearish",
+   "key": {
+    "v": "2",
+    "l": "killed in strike on a tanker at Ras Isa"
+   },
+   "h": "Air strike hits a vessel at a Yemeni fuel port; Sudan reports RSF crossing from Ethiopia",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
+   "date": "25–26 Dec 2026",
+   "what": "An air attack on Yemen's Ras Isa fuel port kills two and wounds 10, and UKMTO reports a projectile hit a tanker off Saudi Arabia's Gulf coast. Sudan says its army is clashing with RSF fighters who crossed the border from Ethiopia into Gedaref. Iran's foreign minister Araghchi says there are no serious ceasefire talks, and Al Jazeera reports Iran's seaborne crude exports have effectively halted, against 1.7 to 1.8 mn bpd before the war per the IMF.",
+   "why": "The Iran war and Sudan's conflict are spreading along Egypt's sea routes and southern border.",
+   "aff": "Red Sea shipping, regional security and oil.",
+   "eg": "Red Sea and Sudan escalation threaten Suez revenue and border stability.",
+   "egx": "Bearish for shipping and canal-linked names.",
+   "names": "Shipping and logistics (sector)."
   },
   {
    "id": "s-market",
@@ -471,54 +498,16 @@
     "v": "+21.4%",
     "l": "EGX30 this year"
    },
-   "h": "EGX30 dips slightly as fertiliser stocks and small caps gain",
+   "h": "EGX30 holds near 50,760 into the weekend as small caps gain",
    "src": "Amwal Al Ghad; EnterpriseAM",
    "url": "https://en.amwalalghad.com/egx-closes-mostly-green-on-24-december/",
    "date": "24 Dec 2026",
-   "what": "The EGX30 slips 0.09% to 50,760.76, while the EGX70 rises 0.71% and the EGX100 0.70%. Turnover is EGP 4.2 bn, 56.4% below the 90-day average, and Arab investors are the only net sellers. MOPCO gains 3.0%, Heliopolis Housing 2.8% and Orascom Construction 2.7%, while CIB falls 1.7%. NBE raises more than $480 mn from African lenders, and Origin Group plans to assemble Chinese robots from early 2027.",
-   "why": "Small caps outperform on the day the programme is unveiled.",
-   "aff": "Fertilisers, construction and small caps.",
-   "eg": "Broad gains outside the EGX30 show local appetite into year-end.",
-   "egx": "Neutral for the index; bullish for small caps.",
-   "names": "Misr Fertilizers Production, Orascom Construction (bullish); CIB (bearish)."
-  },
-  {
-   "id": "s-region",
-   "cat": "Middle East",
-   "imp": "Bearish",
-   "key": {
-    "v": "2",
-    "l": "Indian crew missing after tanker attack off Oman"
-   },
-   "h": "Tanker attacks off Oman as the US says Iran is lying about mine strikes",
-   "src": "Al Jazeera; Investing.com",
-   "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
-   "date": "24–25 Dec 2026",
-   "what": "Two tankers are attacked off Oman, with two Indian crew missing and three injured, according to India and UKMTO. Iran's army says more tankers hit mines near Hormuz, but US Treasury Secretary Bessent says the Revolutionary Guards are lying about mine strikes. Brent settles at $90.80 on Christmas Eve and is set for a 48% rise this year. Libya reopens Tripoli's international airport after 12 years, and Ethiopia's Abiy warns Sudan's RSF to stay away from the border.",
-   "why": "The Iran war keeps spreading along Gulf shipping lanes.",
-   "aff": "Oil, shipping insurance and regional trade.",
-   "eg": "Higher oil and shipping risk raise Egypt's import costs.",
-   "egx": "Bearish for fuel-intensive sectors and shipping.",
-   "names": "Shipping and logistics (sector)."
-  },
-  {
-   "id": "s-global",
-   "cat": "Global",
-   "imp": "Neutral",
-   "key": {
-    "v": "+7.9%",
-    "l": "dollar index gain in 2026"
-   },
-   "h": "Trump to sign chip export curbs; the dollar heads for its best year since 2022",
-   "src": "Al Jazeera; Investing.com",
-   "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
-   "date": "24–25 Dec 2026",
-   "what": "Trump says he will sign the Export Controls Modernization Act, which bars Blackwell-class chip sales to China for at least 18 months, and China warns of resolute countermeasures. The dollar index is on course for a 7.9% gain in 2026, while the euro is set for its worst year since 2015. Wall Street ends Christmas Eve higher, with the S&P 500 up 0.71% to 7,430.92, and futures price a January Fed hike.",
-   "why": "US tech curbs and Fed tightening shape global markets into 2027.",
-   "aff": "Tech stocks, the dollar and EM currencies.",
-   "eg": "A strong dollar keeps pressure on EM currencies, including the pound.",
+   "what": "The EGX30 slipped 0.09% to 50,760.76 on Thursday, while the EGX70 rose 0.71% and the EGX100 0.70%. Turnover was EGP 4.2 bn, 56.4% below the 90-day average, and Arab investors were the only net sellers. MOPCO, Heliopolis Housing and Orascom Construction led gainers, while CIB led losers. The index is up 21.4% this year.",
+   "why": "Investors wait for detail on the post-IMF plan.",
+   "aff": "Blue chips and small caps.",
+   "eg": "Sunday's session is the first to trade on the full programme.",
    "egx": "Neutral.",
-   "names": "None directly."
+   "names": "Misr Fertilizers Production (bullish); CIB (bearish)."
   }
  ],
  "week": [
@@ -542,19 +531,14 @@
    "24 Dec 2026"
   ],
   [
-   "Amwal Al Ghad, Egypt targets 3 million jobs, 5.5% unemployment by 2030",
-   "https://en.amwalalghad.com/egypt-targets-3-million-jobs-5-5-unemployment-by-2030/",
-   "24 Dec 2026"
-  ],
-  [
-   "Amwal Al Ghad, Can Egypt make public money work twice?",
-   "https://en.amwalalghad.com/can-egypt-make-public-money-work-twice/",
-   "24 Dec 2026"
-  ],
-  [
    "Amwal Al Ghad, EGX closes mostly green on 24 December",
    "https://en.amwalalghad.com/egx-closes-mostly-green-on-24-december/",
    "24 Dec 2026"
+  ],
+  [
+   "Amwal Al Ghad, homepage",
+   "https://en.amwalalghad.com/",
+   "26 Dec 2026"
   ],
   [
    "EnterpriseAM, Egypt's post-IMF plan targets 7% growth by 2030",
@@ -567,104 +551,84 @@
    "24 Dec 2026"
   ],
   [
-   "EnterpriseAM, NBE raises over USD 480 mn from African lenders",
-   "https://enterpriseam.com/egypt/2026/12/24/nbe-raises-over-usd-480-mn-from-african-lenders-in-afc-arranged-syndication/",
-   "24 Dec 2026"
-  ],
-  [
-   "EnterpriseAM, Origin Group to assemble Chinese robots here from early 2027",
-   "https://enterpriseam.com/egypt/2026/12/24/origin-group-to-assemble-chinese-robots-here-from-early-2027-targeting-50-local-content-by-2030/",
-   "24 Dec 2026"
-  ],
-  [
-   "EnterpriseAM, Season's pricings: a look at Egypt's Christmas economy",
-   "https://enterpriseam.com/egypt/2026/12/25/seasons-pricings-a-look-at-egypts-christmas-economy/",
-   "25 Dec 2026"
-  ],
-  [
-   "EnterpriseAM, Egypt homepage",
-   "https://enterpriseam.com/egypt/",
-   "25 Dec 2026"
-  ],
-  [
-   "EnterpriseAM, PM edition, 24 December 2026",
-   "https://enterpriseam.com/egypt/pm-edition/",
-   "24 Dec 2026"
-  ],
-  [
    "EnterpriseAM, Weekend edition, 25 December 2026",
    "https://enterpriseam.com/egypt/weekend",
    "25 Dec 2026"
   ],
   [
-   "Investing.com (Reuters), Oil steady as Iran fears ease; crude set for 40% annual gain",
+   "EnterpriseAM, Egypt homepage",
+   "https://enterpriseam.com/egypt/",
+   "26 Dec 2026"
+  ],
+  [
+   "Investing.com (Reuters), Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
    "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
    "24 Dec 2026"
   ],
   [
-   "Investing.com, Oil extends losses as resilient Hormuz flows offset shipping risks",
-   "https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605",
-   "24 Dec 2026"
-  ],
-  [
-   "Investing.com, Gold prices rise as dollar retreats",
+   "Investing.com, Gold prices mixed as US spending data, Fed rate outlook keep investors cautious",
    "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-us-spending-data-fed-rate-outlook-keep-investors-cautious-5103650",
    "24 Dec 2026"
   ],
   [
-   "Investing.com (Reuters), Wall Street ends higher on Christmas Eve",
+   "Investing.com (Reuters), US stock futures edge higher as US-China trade truce lifts sentiment",
    "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment-5103746",
    "24 Dec 2026"
   ],
   [
-   "Investing.com (Reuters), Dollar heads for best year since 2022",
+   "Investing.com (Reuters), Dollar eyes best year since 2022, yuan rises on trade truce",
    "https://www.investing.com/news/economy-news/dollar-eyes-best-year-since-2022-yuan-rises-on-trade-truce-5103904",
    "24 Dec 2026"
   ],
   [
-   "Investing.com, Nikkei falls as chipmaking shares track US declines",
-   "https://www.investing.com/news/stock-market-news/nikkei-falls-as-chipmaking-shares-track-us-declines-china-stocks-retreat-5104059",
+   "Investing.com, China plans higher fiscal spending in 2027",
+   "https://www.investing.com/news/stock-market-news/china-plans-higher-fiscal-spending-in-2027-to-support-economic-growth-93CH-5104069",
    "25 Dec 2026"
   ],
   [
-   "Al Jazeera, Iran war live: US says Iran lying about tankers hitting mines",
-   "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
+   "Investing.com (Reuters), Trump to sign chip export controls into law soon, NBC News reports",
+   "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
    "25 Dec 2026"
   ],
   [
-   "Al Jazeera, Two Indian crew missing after tankers struck off Oman coast",
-   "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
-   "24 Dec 2026"
+   "Al Jazeera, Iran war live: air strike hits vessel at Yemen's Ras Isa port",
+   "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port",
+   "26 Dec 2026"
   ],
   [
-   "Al Jazeera, China accuses US of weaponising trade as Trump to sign chip bill",
+   "Al Jazeera, How is Iran exporting oil despite the US naval blockade?",
+   "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade",
+   "25 Dec 2026"
+  ],
+  [
+   "Al Jazeera, Air attack kills two at Yemen fuel port",
+   "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
+   "25 Dec 2026"
+  ],
+  [
+   "Al Jazeera, Government versus Hezbollah: can Lebanon's political system change?",
+   "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change",
+   "26 Dec 2026"
+  ],
+  [
+   "Al Jazeera, Israeli army probe finds it killed its own soldier in Gaza",
+   "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza",
+   "25 Dec 2026"
+  ],
+  [
+   "Al Jazeera, Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+   "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia",
+   "25 Dec 2026"
+  ],
+  [
+   "Al Jazeera, China accuses US of weaponising trade as Trump to sign chip export bill",
    "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
-   "25 Dec 2026"
-  ],
-  [
-   "Al Jazeera, Libya reopens Tripoli International Airport after 12 years",
-   "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure",
-   "25 Dec 2026"
-  ],
-  [
-   "Al Jazeera, Ethiopia's Abiy warns Sudan's RSF to stay away from border",
-   "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border",
-   "24 Dec 2026"
-  ],
-  [
-   "Al Jazeera, Hezbollah pauses protests for Christmas",
-   "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters",
-   "24 Dec 2026"
-  ],
-  [
-   "Al Jazeera, Eisenkot talks with top US Democrats",
-   "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel",
    "25 Dec 2026"
   ],
   [
    "Banky, Gold prices today in Egypt",
    "https://www.bankygate.com/en/gold",
-   "24 Dec 2026"
+   "25 Dec 2026"
   ],
   [
    "StockAnalysis.com, EGX price history pages for the 21 stocks in the EGX table",
@@ -1079,40 +1043,40 @@
     "url": "https://stockanalysis.com/quote/egx/EFID/history/"
    }
   ],
-  "note": "Closes and one-day changes are as reported by StockAnalysis.com (delayed EGX data), opened on Friday 25 December; Credit Agricole Egypt's Thursday change is shown blank on the page and Sidi Kerir shows no change. The 5-session change compares Thursday 24 December with Thursday 17 December and is derived. Index closes are from Amwal Al Ghad's 24 December report. 5-session index changes are not shown.",
-  "source": "StockAnalysis.com price history pages, opened 25 Dec; Amwal Al Ghad, 24 Dec"
+  "note": "Closes and one-day changes are as reported by StockAnalysis.com (delayed EGX data), opened on Saturday 26 December; Credit Agricole Egypt's Thursday change is shown blank on the page and Sidi Kerir shows no change. The 5-session change compares Thursday 24 December with Thursday 17 December and is derived. Index closes are from Amwal Al Ghad's 24 December report. 5-session index changes are not shown.",
+  "source": "StockAnalysis.com price history pages, opened 26 Dec; Amwal Al Ghad, 24 Dec"
  },
  "gold": {
-  "asOf": "Thu 24 Dec 2026",
-  "iso": "2026-12-24",
+  "asOf": "Fri 25 Dec 2026",
+  "iso": "2026-12-25",
   "source": "Banky",
   "url": "https://www.bankygate.com/en/gold",
-  "ounceUsd": 3654.3,
-  "note": "jewellers' indicative sell prices, before workmanship; Banky's latest board is dated Thursday 24 December, and the change is against its previous publication",
+  "ounceUsd": 3639.67,
+  "note": "jewellers' indicative sell prices, before workmanship; Banky's latest board is dated Friday 25 December, and the change is against its previous publication",
   "items": [
    {
     "k": "24K",
-    "unit": "per gram (buy 6,400)",
-    "v": 6435,
-    "d": -0.08
+    "unit": "per gram (buy 6,390)",
+    "v": 6425,
+    "d": -0.16
    },
    {
     "k": "21K",
-    "unit": "per gram (buy 5,600)",
-    "v": 5630,
-    "d": -0.09
+    "unit": "per gram (buy 5,590)",
+    "v": 5620,
+    "d": -0.18
    },
    {
     "k": "18K",
-    "unit": "per gram (buy 4,800)",
-    "v": 4825,
-    "d": -0.1
+    "unit": "per gram (buy 4,790)",
+    "v": 4815,
+    "d": -0.21
    },
    {
     "k": "Gold pound",
-    "unit": "8 grams of 21K (buy 44,800)",
-    "v": 45040,
-    "d": -0.09
+    "unit": "8 grams of 21K (buy 44,720)",
+    "v": 44960,
+    "d": -0.18
    }
   ]
  }
