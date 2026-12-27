@@ -1,0 +1,1165 @@
+{
+ "edition": {
+  "date": "Sunday, 27 December 2026",
+  "iso": "2026-12-27",
+  "place": "Cairo",
+  "preparedFor": "Prepared for Abdelrahman · EGP base",
+  "cutoffBadge": "Latest EGX close: Thu 24 Dec",
+  "update": {
+   "stage": "Pre-open",
+   "n": 1,
+   "at": "09:23",
+   "ts": "2026-12-27T09:23:09+02:00"
+  }
+ },
+ "notes": {
+  "cutoff": "News from Thursday evening to Sunday morning Cairo time. The EGX reopens today; the latest close is Thursday 24 December (EGX30 50,760.76). US markets were shut for Christmas on Friday, and no dated oil settlement after Thursday was found. Gold prices in EGP are Banky's Sunday 27 December board. Bullish and bearish tags are directional reads of the news, not trade recommendations.",
+  "unverified": "Not verified and therefore left out: the programme's inflation target, given as 5% (plus or minus 2 points) by EnterpriseAM and 7% by Amwal Al Ghad; Thursday's investor flow amounts, because Amwal Al Ghad's figures (Arab net selling of about EGP 32.1 bn) far exceed the EGP 4.2 bn turnover EnterpriseAM reported, though Arabs were the only net sellers in both; Brent's annual gain, given as 40% in a Reuters headline opened today against 48% in an article opened yesterday; Brent, gold and US index levels after Thursday, which appear only in undated price boxes; the CBE overnight deposit and lending rates, as today's sources give only the 20% policy rate; the FX and gold split of reserves; the Sudanese army's claim of more than 30 RSF vehicles destroyed, which is one side's account.",
+  "sourcesFoot": "All 21 StockAnalysis pages opened on Sunday morning show Thursday 24 December as the latest session. Investing.com's economy news page returned an error and was not used.",
+  "previous": "Nothing new today."
+ },
+ "previous": [
+  {
+   "date": "Saturday, 26 December 2026",
+   "items": [
+    "Egypt's 2027 to 2030 programme targets 7% inflation, a 67% private share of investment, 3 mn jobs and a EGP 15,000 public-sector minimum wage → the targets set expectations for policy and privatisation when the EGX reopens on Sunday.",
+    "China warns of resolute countermeasures, possibly including rare-earth curbs, as Trump says he will sign the chip export bill → a new US-China front could hit global trade despite the truce extension.",
+    "An air strike hits a vessel at Yemen's Ras Isa port and Sudan says RSF fighters crossed from Ethiopia → conflicts on the Red Sea and Egypt's southern flank are intensifying.",
+    "Brent ends a holiday-shortened week at $90.80 and is set for a 48% gain in 2026 → a much higher oil bill has weighed on Egypt's external accounts this year."
+   ]
+  },
+  {
+   "date": "Friday, 25 December 2026",
+   "items": [
+    "Egypt's 2027 to 2030 programme targets growth of 6.8% by 2029/30, inflation of 7% and a 67% private share of investment → it sets the post-IMF policy path, with more room for private firms and the Sovereign Fund.",
+    "The EGX30 slips 0.09% to 50,760.76 while fertiliser stocks lead, with MOPCO up 3.0% → the index holds a 21.4% gain for the year into the holiday weekend.",
+    "Tanker attacks off Oman leave two Indian crew missing while the US says Iran is lying about mine strikes → Gulf shipping risk keeps oil near $91 and threatens trade routes.",
+    "Trump says he will sign the chip export bill and China threatens resolute countermeasures → US-China tech tension persists despite the trade truce extension."
+   ]
+  },
+  {
+   "date": "Thursday, 24 December 2026",
+   "items": [
+    "The government presents its 2027 to 2030 National Economic Transformation Programme today, its first plan after the IMF programme → its targets on privatisation, the budget and investment set the policy frame for EGX valuations next year.",
+    "The US and China extend their trade truce by six months to 10 July 2027 → it removes a January tariff cliff that threatened global trade and EM risk appetite.",
+    "NBE raises more than $480 mn from African lenders, beating a $400 mn target, a day after Banque Misr's $500 mn AFC loan → state banks are tapping new dollar funding sources.",
+    "The EGX30 rises 0.39% to 50,806.14 and is up 21.5% this year, led by Heliopolis Housing and CIB → light turnover means a few large stocks are carrying the gains."
+   ]
+  },
+  {
+   "date": "Wednesday, 23 December 2026",
+   "items": [
+    "Brent jumps 3.6% to settle at $93.90 as the Houthis claim attacks on Saudi energy sites and Iran says four tankers are on fire in Hormuz → pricier oil raises Egypt's fuel import bill and Red Sea risk threatens canal traffic.",
+    "The EBRD agrees to buy all EGP 15 bn of QNB Egypt's sustainability bonds, its largest local-currency investment in Egypt → it signals foreign appetite for EGP assets and deepens the corporate bond market.",
+    "The EGX30 rises 0.39% to 50,609.29, up 21% this year, ahead of Thursday's 2027 to 2030 economic programme → foreign buying and steady rates support the market into year-end.",
+    "Social insurance contributions and the wage ceiling rise from January, alongside an EGP 8,500 private-sector minimum wage → higher labour costs squeeze margins for labour-heavy companies."
+   ]
+  },
+  {
+   "date": "Tuesday, 22 December 2026",
+   "items": [
+    "Qalaa doubles its indirect stake in the Egyptian Refining Company to 27.1% and leads Monday's gainers, up 4.7% → a bigger share of ERC's refining margins could lift Qalaa's earnings.",
+    "Egypt signs $2 bn of desalination MoUs with Scatec, Veolia and NanoH2O, and HSBC counts $109.5 bn of unawarded regional infrastructure → energy and water projects form a long pipeline for Egyptian contractors and equipment makers.",
+    "The EGX30 edges up 0.22% to 50,414.01 as breadth turns negative → the index holds above 50,000 ahead of Thursday's 2027 to 2030 economic programme.",
+    "Congress passes sweeping US chip export curbs on China and Asian tech stocks fall → US-China tension and a 5% US 10-year yield weigh on EM risk appetite."
+   ]
+  }
+ ],
+ "top": [
+  {
+   "what": "Egypt's post-IMF programme caps debt at 69.5% of GDP by 2030, limits commercial borrowing to USD 3-4 bn a year and raises the private-sector minimum wage 21% to EGP 8,500 on 1 January",
+   "why": "the debt rules set the funding path the EGX reprices from today.",
+   "ref": "s-netp"
+  },
+  {
+   "what": "The Suez Canal raises temporary surcharges on 12 vessel classes from 15 March, with loaded crude tankers paying 47% above the normal toll",
+   "why": "higher fees could lift canal revenue after USD 780 mn in November.",
+   "ref": "s-suez"
+  },
+  {
+   "what": "Israel kills Hezbollah's chief of staff near Beirut, and missile debris kills an Egyptian woman in Riyadh",
+   "why": "the regional war is widening into Lebanon, Iraq and the Gulf.",
+   "ref": "s-region"
+  },
+  {
+   "what": "Sudan calls alleged Ethiopian aggression through the RSF a declaration of war; the UN Security Council meets on Monday",
+   "why": "a Sudan-Ethiopia conflict would sit on Egypt's southern flank.",
+   "ref": "s-region"
+  },
+  {
+   "what": "China weighs rare-earth curbs as Trump says he will sign the chip export bill",
+   "why": "it is a new front outside the US-China truce, which now runs to 10 July 2027.",
+   "ref": "s-global"
+  }
+ ],
+ "kpis": [
+  {
+   "hero": true,
+   "k": "EGX30 close",
+   "v": "50,760.76",
+   "d": "-0.09% on Thursday; reopens today",
+   "c": "dn",
+   "m": "Thu 24 Dec · Amwal Al Ghad",
+   "flag": {
+    "t": "Reopens Sunday",
+    "tone": "neu"
+   },
+   "mini": {
+    "chart": "c-egx30",
+    "block": 0
+   }
+  },
+  {
+   "hero": true,
+   "k": "Debt ceiling by June 2030",
+   "v": "69.5% of GDP",
+   "d": "from 81.9% (budget-sector debt)",
+   "c": "dn",
+   "m": "27 Dec · EnterpriseAM",
+   "flag": {
+    "t": "Fiscal anchor",
+    "tone": "bull"
+   }
+  },
+  {
+   "hero": true,
+   "k": "Private minimum wage, 1 Jan",
+   "v": "EGP 8,500",
+   "d": "+21% from EGP 7,000; about 26.5 mn workers",
+   "c": "up",
+   "m": "27 Dec · EnterpriseAM",
+   "flag": {
+    "t": "Costs and spending",
+    "tone": "neu"
+   }
+  },
+  {
+   "hero": true,
+   "k": "Suez surcharge, loaded crude tankers",
+   "v": "47%",
+   "d": "of normal toll from 15 Mar, up from 37%",
+   "c": "up",
+   "m": "27 Dec · EnterpriseAM",
+   "flag": {
+    "t": "Canal revenue",
+    "tone": "bull"
+   },
+   "mini": {
+    "chart": "c-suez",
+    "block": 0
+   }
+  },
+  {
+   "hero": true,
+   "k": "21K gold in Egypt, sell",
+   "v": "EGP 5,640",
+   "d": "buy 5,605; 0.00% vs previous board",
+   "c": "",
+   "m": "Sun 27 Dec · Banky",
+   "flag": {
+    "t": "Flat",
+    "tone": "neu"
+   }
+  },
+  {
+   "hero": true,
+   "k": "Urban inflation, November",
+   "v": "14.3%",
+   "d": "from 12.7% in October",
+   "c": "up",
+   "m": "27 Dec · EnterpriseAM",
+   "flag": {
+    "t": "Above target",
+    "tone": "bear"
+   }
+  },
+  {
+   "k": "Growth target, FY2029/30",
+   "v": "6.8%",
+   "d": "from 5.1% in FY2025/26",
+   "c": "up",
+   "m": "24-27 Dec · Amwal Al Ghad; EnterpriseAM"
+  },
+  {
+   "k": "Commercial debt issuance cap",
+   "v": "USD 3-4 bn a year",
+   "d": "external debt cut by USD 1-2 bn a year",
+   "c": "dn",
+   "m": "27 Dec · EnterpriseAM"
+  },
+  {
+   "k": "CBE policy rate",
+   "v": "20%",
+   "d": "after a 100 bp hike this year",
+   "c": "up",
+   "m": "27 Dec · EnterpriseAM"
+  },
+  {
+   "k": "Net international reserves, end-Nov",
+   "v": "USD 57.57 bn",
+   "d": "FX and gold split not given",
+   "c": "up",
+   "m": "27 Dec · EnterpriseAM"
+  },
+  {
+   "k": "EGP per USD, CBE",
+   "v": "53.93",
+   "d": "on 24 December; budget assumes 47",
+   "c": "",
+   "m": "27 Dec · EnterpriseAM"
+  },
+  {
+   "k": "Suez Canal revenue, November",
+   "v": "USD 780 mn",
+   "d": "USD 6.4 bn expected for 2026",
+   "c": "",
+   "m": "27 Dec · EnterpriseAM"
+  },
+  {
+   "k": "Mining blocks awarded",
+   "v": "65",
+   "d": "12 more in round three, seven for kaolin",
+   "c": "up",
+   "m": "27 Dec · EnterpriseAM"
+  },
+  {
+   "k": "January fuel prices",
+   "v": "No rise",
+   "d": "pricing committee meets end of March",
+   "c": "",
+   "m": "27 Dec · EnterpriseAM"
+  }
+ ],
+ "chartGroups": [
+  {
+   "id": "pulse",
+   "title": "Market pulse",
+   "sub": "How the EGX traded"
+  },
+  {
+   "id": "macro",
+   "title": "Macro pressure",
+   "sub": "Rates, oil, the IMF and the FX cushion"
+  },
+  {
+   "id": "context",
+   "title": "Story context",
+   "sub": "The numbers behind today's stories"
+  }
+ ],
+ "charts": [
+  {
+   "id": "c-egx30",
+   "group": "pulse",
+   "title": "EGX30: Thursday's close",
+   "sub": "Index points at close",
+   "ref": "s-market",
+   "viz": [
+    {
+     "type": "bullet",
+     "v": 50760.76,
+     "display": "50,760.76",
+     "ref": 50806.5,
+     "refLabel": "Wed about 50,806 (derived)",
+     "tone": "neu"
+    }
+   ],
+   "cap": "Thursday's close is reported by Amwal Al Ghad; Wednesday's level is derived from it and the reported 0.09% fall, so it is approximate.",
+   "derivedNote": true,
+   "source": "Amwal Al Ghad, 24 Dec"
+  },
+  {
+   "id": "c-flows",
+   "group": "pulse",
+   "title": "Who bought and who sold EGX stocks",
+   "sub": "Net equity flows by nationality, Thursday 24 Dec",
+   "ref": "s-market",
+   "status": "unverified",
+   "viz": [],
+   "cap": "Arab investors were the only net sellers, but Amwal Al Ghad's amounts far exceed the day's reported turnover, so no figures are charted."
+  },
+  {
+   "id": "c-rates",
+   "group": "macro",
+   "title": "CBE overnight rates",
+   "sub": "Per cent",
+   "ref": "s-netp",
+   "status": "unverified",
+   "viz": [],
+   "cap": "Today's sources give only the 20% policy rate, not the overnight deposit and lending pair, so the chart is left empty."
+  },
+  {
+   "id": "c-suez",
+   "group": "context",
+   "title": "Suez Canal surcharges from 15 March 2027",
+   "sub": "Per cent of the normal toll, by vessel type",
+   "ref": "s-suez",
+   "viz": [
+    {
+     "type": "bullet",
+     "v": 47,
+     "display": "Loaded crude tankers 47%",
+     "ref": 37,
+     "refLabel": "Empty crude tankers 37%",
+     "tone": "bull"
+    },
+    {
+     "type": "hbar",
+     "max": 50,
+     "items": [
+      {
+       "l": "Loaded crude and product tankers",
+       "v": 47,
+       "display": "47%",
+       "kind": "hl"
+      },
+      {
+       "l": "LPG and chemical tankers",
+       "v": 42,
+       "display": "42%"
+      },
+      {
+       "l": "Most other vessels",
+       "v": 31,
+       "display": "31%"
+      },
+      {
+       "l": "LNG carriers",
+       "v": 29,
+       "display": "29%"
+      },
+      {
+       "l": "Dry bulk",
+       "v": 27,
+       "display": "27%"
+      },
+      {
+       "l": "Containerships",
+       "v": 17,
+       "display": "17%"
+      }
+     ]
+    }
+   ],
+   "cap": "Surcharge rates as reported from 12 Suez Canal Authority circulars dated 23 December.",
+   "source": "EnterpriseAM, 27 Dec"
+  },
+  {
+   "id": "c-brent",
+   "group": "macro",
+   "title": "Brent against the budget assumption",
+   "sub": "US dollars per barrel",
+   "ref": "s-global",
+   "status": "unverified",
+   "viz": [],
+   "cap": "No dated Brent settlement after Thursday was found today; the budget assumes USD 75 a barrel, per EnterpriseAM."
+  },
+  {
+   "id": "c-res",
+   "group": "macro",
+   "title": "Net international reserves",
+   "sub": "US$ bn",
+   "ref": "s-netp",
+   "viz": [
+    {
+     "type": "bullet",
+     "v": 57.57,
+     "display": "USD 57.57 bn, end-November",
+     "ref": 57.57,
+     "refLabel": "End-November",
+     "tone": "neu"
+    }
+   ],
+   "cap": "EnterpriseAM reports reserves at USD 57.57 bn at end-November; the FX and gold split is not given.",
+   "source": "EnterpriseAM, 27 Dec"
+  }
+ ],
+ "board": {
+  "bull": [
+   {
+    "n": "Consumer goods and retailers (sector)",
+    "drv": "Private minimum wage +21% on 1 January",
+    "r": "Higher pay for about 26.5 mn workers supports spending.",
+    "c": "Medium",
+    "ref": "s-netp"
+   },
+   {
+    "n": "Banks (sector)",
+    "drv": "Debt ceilings and caps on commercial borrowing",
+    "r": "A clearer fiscal path could ease sovereign risk.",
+    "c": "Low",
+    "ref": "s-netp"
+   },
+   {
+    "n": "NBFIs and fintech (sector)",
+    "drv": "FRA clears four more firms for e-KYC",
+    "r": "Digital onboarding cuts customer acquisition costs.",
+    "c": "Low",
+    "ref": "s-fra"
+   }
+  ],
+  "bear": [
+   {
+    "n": "Labour-intensive manufacturers (sector)",
+    "drv": "Minimum wage rises to EGP 8,500",
+    "r": "Payroll costs rise from January.",
+    "c": "Medium",
+    "ref": "s-netp"
+   },
+   {
+    "n": "Shipping and logistics (sector)",
+    "drv": "Higher Suez surcharges and Gulf attacks",
+    "r": "Transit costs and regional risk both rise.",
+    "c": "Low",
+    "ref": "s-suez"
+   },
+   {
+    "n": "Exporters to Sudan (sector)",
+    "drv": "Sudan-Ethiopia escalation",
+    "r": "Border closures and fighting disrupt trade routes.",
+    "c": "Low",
+    "ref": "s-region"
+   }
+  ]
+ },
+ "chains": [
+  {
+   "t": "Debt rules to Egyptian assets",
+   "steps": [
+    "the programme caps commercial borrowing at USD 3-4 bn a year",
+    "at least 60% of new foreign borrowing must be concessional",
+    "debt is set to fall to 69.5% of GDP by 2030",
+    "sovereign risk could ease if delivered"
+   ],
+   "so": "Bullish for banks and the wider market if delivered."
+  },
+  {
+   "t": "Minimum wage to company margins",
+   "steps": [
+    "the private minimum wage rises 21% on 1 January",
+    "about 26.5 mn workers are covered",
+    "household spending rises",
+    "labour-heavy firms face higher costs"
+   ],
+   "so": "Bullish for consumer names, bearish for labour-intensive margins."
+  },
+  {
+   "t": "Suez surcharges to canal revenue",
+   "steps": [
+    "12 circulars raise surcharges from 15 March",
+    "tankers pay 10 points more of the toll",
+    "revenue per transit rises",
+    "traffic may stay low while regional attacks continue"
+   ],
+   "so": "Supportive for FX inflows; mixed for shipping names."
+  }
+ ],
+ "categories": [
+  "Global",
+  "Middle East",
+  "Egypt Economy",
+  "Egypt Politics",
+  "EGX Market",
+  "Sectors & Companies",
+  "Commodities",
+  "Regulation"
+ ],
+ "stories": [
+  {
+   "id": "s-netp",
+   "cat": "Egypt Economy",
+   "imp": "Bullish",
+   "key": {
+    "v": "69.5%",
+    "l": "debt-to-GDP ceiling by June 2030"
+   },
+   "h": "Post-IMF programme sets debt ceilings and lifts the private minimum wage to EGP 8,500",
+   "src": "EnterpriseAM; Amwal Al Ghad",
+   "url": "https://enterpriseam.com/egypt/2026/12/27/govts-post-imf-program-6-8-growth-by-2030-a-egp-15k-wage-floor-and-debt-ceilings/",
+   "date": "24-27 Dec 2026",
+   "what": "The 2027 to 2030 National Economic Transformation Programme, launched nine days after the IMF facility expired on 15 December, targets 6.8% growth by FY2029/30 and budget-sector debt of 69.5% of GDP by June 2030, from 81.9%. External debt is to fall by USD 1-2 bn a year, commercial issuance is capped at USD 3-4 bn a year and at least 60% of new foreign borrowing must be concessional or semi-concessional. The private-sector minimum wage rises 21% to EGP 8,500 on 1 January, and the public-sector floor is set to reach EGP 15,000 by FY2029/30. The prime minister says fuel prices will not rise in January.",
+   "why": "Egypt needs a policy anchor now that IMF disbursements, about USD 9.5 bn in total, have ended.",
+   "aff": "Public debt, wages, fuel subsidies and the private sector.",
+   "eg": "Tighter borrowing rules could cut financing costs; the wage rise lifts both spending and payroll costs.",
+   "egx": "Bullish for banks and consumer names; mildly bearish for labour-intensive manufacturers.",
+   "names": "Banks, consumer goods (sector)."
+  },
+  {
+   "id": "s-suez",
+   "cat": "Sectors & Companies",
+   "imp": "Neutral",
+   "key": {
+    "v": "+10 pts",
+    "l": "extra surcharge for tankers from 15 March"
+   },
+   "h": "Suez Canal raises temporary surcharges on 12 vessel classes",
+   "src": "EnterpriseAM",
+   "url": "https://enterpriseam.com/egypt/2026/12/27/suez-canal-raises-temporary-surcharges-on-12-vessel-classes-from-15-march-2027/",
+   "date": "27 Dec 2026",
+   "what": "Twelve Suez Canal Authority circulars dated 23 December raise temporary surcharges from 15 March 2027: oil, gas and chemical tankers by 10 points of the normal toll and other vessels by 5 points. Loaded crude and product tankers will pay 47%, LPG and chemical tankers 42% and containerships 17%. The canal earned USD 780 mn in November, and its chairman expects USD 6.4 bn for 2026.",
+   "why": "The authority is raising revenue per ship while traffic stays below normal.",
+   "aff": "Shipping costs, tanker routes and Egypt's FX earnings.",
+   "eg": "More revenue per transit supports dollar inflows if traffic holds.",
+   "egx": "Neutral overall; mildly bearish for shipping and logistics costs.",
+   "names": "Shipping and logistics (sector)."
+  },
+  {
+   "id": "s-region",
+   "cat": "Middle East",
+   "imp": "Bearish",
+   "key": {
+    "v": "24",
+    "l": "injured by missile debris in Riyadh"
+   },
+   "h": "Israel kills Hezbollah's chief of staff; Gulf and Sudan tensions rise",
+   "src": "Al Jazeera; Reuters via Investing.com",
+   "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut",
+   "date": "26-27 Dec 2026",
+   "what": "Hezbollah confirms Israel killed its chief of staff, Bilal Abu Issa, in a strike in Mount Lebanon on Saturday. In Riyadh, debris from an intercepted missile kills two women, an Egyptian and a Syrian, and injures 24 after the Houthis say they attacked two power stations. Iraq puts forces on its highest alert after Kataib Hezbollah warns residents near the US embassy in Baghdad. Sudan's foreign minister calls alleged Ethiopian aggression through the RSF a declaration of war, which Ethiopia rejects, and the UN Security Council holds an emergency briefing on Monday.",
+   "why": "The Iran war keeps spreading to Lebanon, Iraq, the Gulf and the Horn of Africa.",
+   "aff": "Gulf security, oil supply, Red Sea trade and Sudan.",
+   "eg": "Escalation near Egypt's borders and in the Gulf raises risk for trade, remittances and tourism.",
+   "egx": "Bearish for risk appetite, especially tourism and trade-exposed names.",
+   "names": "Exporters to Sudan, shipping and logistics (sector)."
+  },
+  {
+   "id": "s-global",
+   "cat": "Global",
+   "imp": "Bearish",
+   "key": {
+    "v": "10 Jul 2027",
+    "l": "new expiry of the US-China trade truce"
+   },
+   "h": "China weighs rare-earth curbs as Trump moves to sign the chip export bill",
+   "src": "Reuters via Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
+   "date": "24-25 Dec 2026",
+   "what": "Congress passed the chip export bill unanimously, and Trump says he will sign it. It tightens controls on advanced chips and chipmaking equipment, including for US allies. China's commerce ministry says it will take resolute countermeasures, and Reuters reports Beijing is considering new rare-earth export restrictions. Chinese rare-earth shares rallied, with China Rare Earth Resources up as much as 10%. The trade truce, extended by six months to 10 July 2027, does not cover export controls.",
+   "why": "Tech rivalry continues outside the tariff truce.",
+   "aff": "Chips, rare earths and global supply chains.",
+   "eg": "Trade friction adds to global risk aversion, which weighs on emerging-market flows.",
+   "egx": "Mildly bearish for global risk appetite.",
+   "names": "No single EGX company is directly exposed."
+  },
+  {
+   "id": "s-fra",
+   "cat": "Regulation",
+   "imp": "Bullish",
+   "key": {
+    "v": "4",
+    "l": "more NBFIs cleared for e-KYC"
+   },
+   "h": "FRA clears four more non-bank firms for digital onboarding",
+   "src": "EnterpriseAM",
+   "url": "https://enterpriseam.com/egypt/2026/12/27/fra-clears-four-non-banking-financial-firms-to-run-e-kyc-contracting-and-record-keeping/",
+   "date": "27 Dec 2026",
+   "what": "The Financial Regulatory Authority cleared Ostoul Capital Group, Ostoul Securities Brokerage, Aman Consumer Finance and Lime Consumer Finance to run e-KYC, e-contracting and digital record-keeping. It follows 10 firms cleared on 12 November and two on 29 November.",
+   "why": "The FRA is pushing non-bank finance onto digital channels.",
+   "aff": "Consumer finance and brokerage.",
+   "eg": "Digital onboarding widens access to non-bank finance.",
+   "egx": "Mildly bullish for NBFIs and fintech.",
+   "names": "NBFIs and fintech (sector)."
+  },
+  {
+   "id": "s-market",
+   "cat": "EGX Market",
+   "imp": "Neutral",
+   "key": {
+    "v": "50,760.76",
+    "l": "EGX30 at Thursday's close"
+   },
+   "h": "EGX reopens after a flat Thursday for the EGX30 and gains for small caps",
+   "src": "Amwal Al Ghad",
+   "url": "https://en.amwalalghad.com/egx-closes-mostly-green-on-24-december/",
+   "date": "24 Dec 2026",
+   "what": "The EGX30 slipped 0.09% to 50,760.76 on Thursday, while the EGX70 rose 0.71%, the EGX100 0.70% and the EGX33 Shariah index 0.54%. Market capitalisation was about EGP 4.03 tn. Arab investors were the only net sellers. MOPCO and Orascom Construction rose about 3% each, while CIB fell 1.7%.",
+   "why": "Today's session is the first to price the programme's debt and wage details.",
+   "aff": "Blue chips and small caps.",
+   "eg": "Policy detail, not new data, drives today's open.",
+   "egx": "Neutral.",
+   "names": "Misr Fertilizers Production, Orascom Construction (bullish); CIB (bearish)."
+  }
+ ],
+ "week": [
+  {
+   "date": "Sun 27 Dec",
+   "iso": "2026-12-27",
+   "event": "EGX reopens",
+   "why": "First session to price the programme's debt and wage details."
+  },
+  {
+   "date": "Mon 28 Dec",
+   "iso": "2026-12-28",
+   "event": "Parliament debates customs law amendments",
+   "why": "Cabinet approved the draft on 23 December."
+  },
+  {
+   "date": "Mon 28 Dec",
+   "iso": "2026-12-28",
+   "event": "UN Security Council emergency briefing on Sudan",
+   "why": "Requested by Sudan over alleged Ethiopian aggression."
+  },
+  {
+   "date": "Fri 1 Jan",
+   "iso": "2027-01-01",
+   "event": "Private-sector minimum wage rises to EGP 8,500",
+   "why": "About 26.5 mn workers covered; payroll costs rise."
+  }
+ ],
+ "sources": [
+  [
+   "EnterpriseAM, Govt's post-IMF program: 6.8% growth by 2030, a EGP 15k wage floor and debt ceilings",
+   "https://enterpriseam.com/egypt/2026/12/27/govts-post-imf-program-6-8-growth-by-2030-a-egp-15k-wage-floor-and-debt-ceilings/",
+   "27 Dec 2026"
+  ],
+  [
+   "EnterpriseAM, Suez Canal raises temporary surcharges on 12 vessel classes from 15 March 2027",
+   "https://enterpriseam.com/egypt/2026/12/27/suez-canal-raises-temporary-surcharges-on-12-vessel-classes-from-15-march-2027/",
+   "27 Dec 2026"
+  ],
+  [
+   "EnterpriseAM, FRA clears four non-banking financial firms to run e-KYC",
+   "https://enterpriseam.com/egypt/2026/12/27/fra-clears-four-non-banking-financial-firms-to-run-e-kyc-contracting-and-record-keeping/",
+   "27 Dec 2026"
+  ],
+  [
+   "EnterpriseAM, Mining authority awards 12 more blocks to six investors",
+   "https://enterpriseam.com/egypt/2026/12/27/mining-authority-awards-12-more-blocks-to-six-investors-seven-of-them-for-kaolin/",
+   "27 Dec 2026"
+  ],
+  [
+   "EnterpriseAM, Egypt sat out the war in 2026 and still paid in pounds, gas and a rate hike",
+   "https://enterpriseam.com/egypt/2026/12/27/egypt-sat-out-the-war-in-2026-and-still-paid-in-pounds-gas-and-a-rate-hike/",
+   "27 Dec 2026"
+  ],
+  [
+   "EnterpriseAM, AM Edition, 27 December 2026",
+   "https://enterpriseam.com/egypt/am-edition",
+   "27 Dec 2026"
+  ],
+  [
+   "EnterpriseAM, Egypt homepage",
+   "https://enterpriseam.com/egypt/",
+   "27 Dec 2026"
+  ],
+  [
+   "Amwal Al Ghad, EGX closes mostly green on 24 December",
+   "https://en.amwalalghad.com/egx-closes-mostly-green-on-24-december/",
+   "24 Dec 2026"
+  ],
+  [
+   "Amwal Al Ghad, Egypt targets EGP 15,000 minimum wage by 2030 under economic programme",
+   "https://en.amwalalghad.com/egypt-targets-egp-15000-minimum-wage-by-2030-under-economic-programme/",
+   "24 Dec 2026"
+  ],
+  [
+   "Amwal Al Ghad, Egypt targets 3 million jobs, 5.5% unemployment by 2030",
+   "https://en.amwalalghad.com/egypt-targets-3-million-jobs-5-5-unemployment-by-2030/",
+   "24 Dec 2026"
+  ],
+  [
+   "Amwal Al Ghad, homepage",
+   "https://en.amwalalghad.com/",
+   "27 Dec 2026"
+  ],
+  [
+   "Investing.com (Reuters), Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+   "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
+   "25 Dec 2026"
+  ],
+  [
+   "Investing.com (Reuters), Chinese rare earth stocks rally as US chip curbs raise retaliation risk",
+   "https://www.investing.com/news/stock-market-news/chinese-rare-earth-stocks-rally-as-us-chip-curbs-raise-retaliation-risk-5104061",
+   "24 Dec 2026"
+  ],
+  [
+   "Investing.com (Reuters), Iraq puts security forces on highest alert after militia threat",
+   "https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away-5104146",
+   "26 Dec 2026"
+  ],
+  [
+   "Investing.com (Reuters), Oil settles flat after Trump rules out immediate Iran action",
+   "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
+   "24 Dec 2026"
+  ],
+  [
+   "Al Jazeera, Israel says Hezbollah's chief of staff targeted in strike near Beirut",
+   "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut",
+   "27 Dec 2026"
+  ],
+  [
+   "Al Jazeera, Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut",
+   "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert",
+   "27 Dec 2026"
+  ],
+  [
+   "Al Jazeera, Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+   "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies",
+   "26 Dec 2026"
+  ],
+  [
+   "Al Jazeera, Sudan says Ethiopian aggression through RSF is a declaration of war",
+   "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of",
+   "26 Dec 2026"
+  ],
+  [
+   "Al Jazeera, Israeli attacks on Gaza kill at least 11 Palestinians, including child",
+   "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl",
+   "26 Dec 2026"
+  ],
+  [
+   "Banky, Gold prices today in Egypt",
+   "https://www.bankygate.com/en/gold",
+   "27 Dec 2026"
+  ],
+  [
+   "StockAnalysis.com, EGX price history pages for the 21 stocks in the EGX table",
+   "https://stockanalysis.com/quote/egx/COMI/history/",
+   "24 Dec 2026"
+  ]
+ ],
+ "stocks": {
+  "asOf": "Thu 24 Dec 2026",
+  "iso": "2026-12-24",
+  "histLabels": [
+   "Thu 17 Dec",
+   "Sun 20 Dec",
+   "Mon 21 Dec",
+   "Tue 22 Dec",
+   "Wed 23 Dec",
+   "Thu 24 Dec"
+  ],
+  "indices": [
+   {
+    "n": "EGX30",
+    "sub": "Blue chips",
+    "v": 50760.76,
+    "d": -0.09,
+    "w": null
+   },
+   {
+    "n": "EGX70 EWI",
+    "sub": "Small and mid caps",
+    "v": 16673.32,
+    "d": 0.71,
+    "w": null
+   },
+   {
+    "n": "EGX100 EWI",
+    "sub": "Broad market",
+    "v": 22305.17,
+    "d": 0.7,
+    "w": null
+   },
+   {
+    "n": "EGX33 Shariah",
+    "sub": "Shariah compliant",
+    "v": 6067.52,
+    "d": 0.54,
+    "w": null
+   },
+   {
+    "n": "EGX35-LV",
+    "sub": "Low volatility",
+    "v": 5618.33,
+    "d": 0.57,
+    "w": null
+   }
+  ],
+  "equities": [
+   {
+    "t": "COMI",
+    "n": "Commercial International Bank (CIB)",
+    "sec": "Banks",
+    "px": 127.75,
+    "d": -1.71,
+    "w": 1.01,
+    "hist": [
+     126.47,
+     125.5,
+     126.49,
+     127.99,
+     129.97,
+     127.75
+    ],
+    "url": "https://stockanalysis.com/quote/egx/COMI/history/"
+   },
+   {
+    "t": "QNBE",
+    "n": "QNB Egypt",
+    "sec": "Banks",
+    "px": 56.39,
+    "d": -0.14,
+    "w": 0.04,
+    "hist": [
+     56.37,
+     56.0,
+     55.3,
+     56.5,
+     56.47,
+     56.39
+    ],
+    "url": "https://stockanalysis.com/quote/egx/QNBE/history/"
+   },
+   {
+    "t": "HDBK",
+    "n": "Housing and Development Bank",
+    "sec": "Banks",
+    "px": 97.0,
+    "d": -1.02,
+    "w": 4.18,
+    "hist": [
+     93.11,
+     94.69,
+     94.05,
+     94.39,
+     98.0,
+     97.0
+    ],
+    "url": "https://stockanalysis.com/quote/egx/HDBK/history/"
+   },
+   {
+    "t": "CIEB",
+    "n": "Credit Agricole Egypt",
+    "sec": "Banks",
+    "px": 22.99,
+    "d": null,
+    "w": 0.97,
+    "hist": [
+     22.77,
+     23.28,
+     22.91,
+     23.06,
+     22.99,
+     22.99
+    ],
+    "url": "https://stockanalysis.com/quote/egx/CIEB/history/"
+   },
+   {
+    "t": "HRHO",
+    "n": "EFG Holding",
+    "sec": "NBFIs & fintech",
+    "px": 25.51,
+    "d": 0.87,
+    "w": 2.53,
+    "hist": [
+     24.88,
+     25.08,
+     24.9,
+     24.92,
+     25.29,
+     25.51
+    ],
+    "url": "https://stockanalysis.com/quote/egx/HRHO/history/"
+   },
+   {
+    "t": "EFIH",
+    "n": "e-finance",
+    "sec": "NBFIs & fintech",
+    "px": 24.04,
+    "d": 0.12,
+    "w": 0.8,
+    "hist": [
+     23.85,
+     24.02,
+     24.01,
+     24.25,
+     24.01,
+     24.04
+    ],
+    "url": "https://stockanalysis.com/quote/egx/EFIH/history/"
+   },
+   {
+    "t": "FWRY",
+    "n": "Fawry",
+    "sec": "NBFIs & fintech",
+    "px": 17.98,
+    "d": 0.95,
+    "w": 0.45,
+    "hist": [
+     17.9,
+     18.07,
+     17.92,
+     17.86,
+     17.81,
+     17.98
+    ],
+    "url": "https://stockanalysis.com/quote/egx/FWRY/history/"
+   },
+   {
+    "t": "TMGH",
+    "n": "Talaat Moustafa Group",
+    "sec": "Real estate",
+    "px": 85.05,
+    "d": 0.18,
+    "w": 1.49,
+    "hist": [
+     83.8,
+     85.5,
+     84.99,
+     84.34,
+     84.9,
+     85.05
+    ],
+    "url": "https://stockanalysis.com/quote/egx/TMGH/history/"
+   },
+   {
+    "t": "PHDC",
+    "n": "Palm Hills Developments",
+    "sec": "Real estate",
+    "px": 11.18,
+    "d": 0.36,
+    "w": 2.95,
+    "hist": [
+     10.86,
+     11.16,
+     11.08,
+     11.05,
+     11.14,
+     11.18
+    ],
+    "url": "https://stockanalysis.com/quote/egx/PHDC/history/"
+   },
+   {
+    "t": "EMFD",
+    "n": "Emaar Misr",
+    "sec": "Real estate",
+    "px": 11.95,
+    "d": 0.42,
+    "w": -0.42,
+    "hist": [
+     12.0,
+     12.2,
+     12.05,
+     12.06,
+     11.9,
+     11.95
+    ],
+    "url": "https://stockanalysis.com/quote/egx/EMFD/history/"
+   },
+   {
+    "t": "ETEL",
+    "n": "Telecom Egypt",
+    "sec": "Telecoms",
+    "px": 144.85,
+    "d": -0.45,
+    "w": 1.29,
+    "hist": [
+     143.0,
+     145.51,
+     145.85,
+     146.22,
+     145.5,
+     144.85
+    ],
+    "url": "https://stockanalysis.com/quote/egx/ETEL/history/"
+   },
+   {
+    "t": "SWDY",
+    "n": "Elsewedy Electric",
+    "sec": "Industrials",
+    "px": 110.99,
+    "d": 0.33,
+    "w": -0.01,
+    "hist": [
+     111.0,
+     112.94,
+     110.0,
+     111.0,
+     110.62,
+     110.99
+    ],
+    "url": "https://stockanalysis.com/quote/egx/SWDY/history/"
+   },
+   {
+    "t": "ORAS",
+    "n": "Orascom Construction",
+    "sec": "Construction",
+    "px": 729.32,
+    "d": 2.72,
+    "w": 3.45,
+    "hist": [
+     705.0,
+     712.0,
+     717.99,
+     710.5,
+     710.01,
+     729.32
+    ],
+    "url": "https://stockanalysis.com/quote/egx/ORAS/history/"
+   },
+   {
+    "t": "EGAL",
+    "n": "Egypt Aluminum",
+    "sec": "Basic materials",
+    "px": 276.39,
+    "d": 0.47,
+    "w": 2.47,
+    "hist": [
+     269.73,
+     275.0,
+     279.0,
+     278.2,
+     275.09,
+     276.39
+    ],
+    "url": "https://stockanalysis.com/quote/egx/EGAL/history/"
+   },
+   {
+    "t": "ABUK",
+    "n": "Abu Qir Fertilizers",
+    "sec": "Fertilizers & chemicals",
+    "px": 71.01,
+    "d": 2.72,
+    "w": 3.06,
+    "hist": [
+     68.9,
+     69.59,
+     69.0,
+     69.29,
+     69.13,
+     71.01
+    ],
+    "url": "https://stockanalysis.com/quote/egx/ABUK/history/"
+   },
+   {
+    "t": "MFPC",
+    "n": "Misr Fertilizers (Mopco)",
+    "sec": "Fertilizers & chemicals",
+    "px": 36.29,
+    "d": 3.04,
+    "w": 3.18,
+    "hist": [
+     35.17,
+     35.61,
+     35.3,
+     35.27,
+     35.22,
+     36.29
+    ],
+    "url": "https://stockanalysis.com/quote/egx/MFPC/history/"
+   },
+   {
+    "t": "SKPC",
+    "n": "Sidi Kerir Petrochemicals",
+    "sec": "Fertilizers & chemicals",
+    "px": 14.5,
+    "d": 0.0,
+    "w": 0.55,
+    "hist": [
+     14.42,
+     14.6,
+     14.46,
+     14.42,
+     14.5,
+     14.5
+    ],
+    "url": "https://stockanalysis.com/quote/egx/SKPC/history/"
+   },
+   {
+    "t": "AMOC",
+    "n": "Alexandria Mineral Oils",
+    "sec": "Energy",
+    "px": 11.0,
+    "d": -0.81,
+    "w": 4.76,
+    "hist": [
+     10.5,
+     10.72,
+     10.87,
+     11.04,
+     11.09,
+     11.0
+    ],
+    "url": "https://stockanalysis.com/quote/egx/AMOC/history/"
+   },
+   {
+    "t": "EAST",
+    "n": "Eastern Company",
+    "sec": "Food & consumer",
+    "px": 33.0,
+    "d": -0.36,
+    "w": -0.33,
+    "hist": [
+     33.11,
+     33.29,
+     33.5,
+     33.53,
+     33.12,
+     33.0
+    ],
+    "url": "https://stockanalysis.com/quote/egx/EAST/history/"
+   },
+   {
+    "t": "JUFO",
+    "n": "Juhayna Food Industries",
+    "sec": "Food & consumer",
+    "px": 20.21,
+    "d": 1.05,
+    "w": 1.81,
+    "hist": [
+     19.85,
+     20.0,
+     19.71,
+     19.75,
+     20.0,
+     20.21
+    ],
+    "url": "https://stockanalysis.com/quote/egx/JUFO/history/"
+   },
+   {
+    "t": "EFID",
+    "n": "Edita Food Industries",
+    "sec": "Food & consumer",
+    "px": 22.14,
+    "d": 2.07,
+    "w": 2.5,
+    "hist": [
+     21.6,
+     21.6,
+     21.29,
+     21.56,
+     21.69,
+     22.14
+    ],
+    "url": "https://stockanalysis.com/quote/egx/EFID/history/"
+   }
+  ],
+  "note": "Closes and one-day changes are as reported by StockAnalysis.com (delayed EGX data), opened on Sunday 27 December; Credit Agricole Egypt's Thursday change is shown blank on the page and Sidi Kerir shows no change. The 5-session change compares Thursday 24 December with Thursday 17 December and is derived. Index closes are from Amwal Al Ghad's 24 December report. 5-session index changes are not shown.",
+  "source": "StockAnalysis.com price history pages, opened 27 Dec; Amwal Al Ghad, 24 Dec"
+ },
+ "gold": {
+  "asOf": "Sun 27 Dec 2026",
+  "iso": "2026-12-27",
+  "source": "Banky",
+  "url": "https://www.bankygate.com/en/gold",
+  "ounceUsd": 3639.72,
+  "note": "jewellers' indicative sell prices, before workmanship; Banky's board is dated Sunday 27 December and shows no change against its previous publication",
+  "items": [
+   {
+    "k": "24K",
+    "unit": "per gram (buy 6,405)",
+    "v": 6445,
+    "d": 0.0
+   },
+   {
+    "k": "21K",
+    "unit": "per gram (buy 5,605)",
+    "v": 5640,
+    "d": 0.0
+   },
+   {
+    "k": "18K",
+    "unit": "per gram (buy 4,805)",
+    "v": 4835,
+    "d": 0.0
+   },
+   {
+    "k": "Gold pound",
+    "unit": "8 grams of 21K (buy 44,840)",
+    "v": 45120,
+    "d": 0.0
+   }
+  ]
+ }
+}
